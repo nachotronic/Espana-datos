@@ -1,0 +1,72 @@
+{
+ "aeat": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "conjuntura": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "geometria": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "ine": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "mitma": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "padro": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "provincia": {
+  "estat": "error",
+  "intent": "2026-12-09T20:58:16Z",
+  "ok": null,
+  "durada": 32,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/provincia.py\", line 75, in ejecutar\n    from .territorio import municipios\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/territorio.py\", line 9, in <module>\n    from .ambito import en_ambito\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "territorio": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "tributs": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 0,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\nValueError: AMBITO con provincias no configuradas: ['todas']\n"
+ },
+ "urbans": {
+  "estat": "error",
+  "intent": "2026-12-09T20:54:23Z",
+  "ok": null,
+  "durada": 233,
+  "resum": " call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 187, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/urbans.py\", line 74, in ejecutar\n    raise RuntimeError(\"; \".join(errors) or \"sin datos\")\nRuntimeError: municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451; municipios 69331: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69331?tip=AM&tv=18:451; municipios 69332: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69332?tip=AM&tv=18:451; municipios 69333: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69333?tip=AM&tv=18:451; municipios 69334: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69334?tip=AM&tv=18:451; municipios 69335: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69335?tip=AM&tv=18:451\n"
+ }
+}
