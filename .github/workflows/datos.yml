@@ -1,0 +1,137 @@
+name: Actualizar datos y publicar la web
+
+on:
+  workflow_dispatch:
+    inputs:
+      fuentes:
+        description: "Fuentes a ejecutar, separadas por espacios (vacío = las de España)"
+        required: false
+        default: ""
+      codi_ref:
+        description: "Rama o commit de nachotronic/girona-dades con el código"
+        required: false
+        default: "main"
+  # Cada cambio en ejecutar.env lanza una ejecución con las fuentes que dice
+  push:
+    paths: [".github/ejecutar.env"]
+  schedule:
+    - cron: "30 5 * * 2"  # martes a las 05:30 UTC (Girona los lunes, Cataluña el martes a las 03:30)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+env:
+  AMBITO: "todas"
+  # Primera versión: solo fuentes estatales
+  FUENTES_ES: "territorio geometria padro ine mitma tributs aeat conjuntura urbans provincia"
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer la petición (ejecutar.env)
+        if: github.event_name == 'push'
+        run: grep -v "^#" .github/ejecutar.env | grep "=" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          repository: nachotronic/girona-dades
+          ref: ${{ inputs.codi_ref || env.CODI_REF || 'main' }}
+          path: _codi
+          sparse-checkout: |
+            fuentes
+            scripts
+            web
+            requirements.txt
+            fuentes.yml
+      - name: Copiar el código de girona-dades
+        run: |
+          cp -r _codi/fuentes _codi/scripts _codi/web _codi/requirements.txt _codi/fuentes.yml .
+          echo "codi: $(git -C _codi rev-parse --short HEAD)"
+          rm -rf _codi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Descargar y procesar
+        timeout-minutes: 300
+        if: (inputs.fuentes || env.FUENTES || env.FUENTES_ES) != 'cap'
+        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || env.FUENTES_ES }}
+      - name: Guardar resultados
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed data/estado.md data/estado.json
+          git commit -m "Actualizar datos" || { echo "Sin cambios"; exit 0; }
+          git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME"
+
+  # Web: el código de girona-dades con los datos de este repositorio y la configuración de España
+  web:
+    needs: actualizar
+    if: always()
+    runs-on: ubuntu-latest
+    outputs:
+      codi: ${{ steps.codi.outputs.ref }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # con los datos que acaba de guardar el trabajo anterior
+      - name: Leer la petición (ejecutar.env)
+        run: grep -v "^#" .github/ejecutar.env | grep "=" >> "$GITHUB_ENV" 2>/dev/null || true
+      - uses: actions/checkout@v4
+        with:
+          repository: nachotronic/girona-dades
+          ref: ${{ inputs.codi_ref || env.CODI_REF || 'main' }}
+          path: _codi
+      - id: codi
+        name: Copiar el código de girona-dades
+        run: |
+          cp -r _codi/fuentes _codi/scripts _codi/web _codi/requirements.txt _codi/fuentes.yml .
+          echo "ref=$(git -C _codi rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+          rm -rf _codi web/datos
+          cp web/territoris/espana.js web/territori.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/construir_web.py
+      # Los datos de 8.000 municipios no caben en un solo fichero: se parten por indicador y por municipio
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Partir los datos
+        run: |
+          npm install --no-save --prefix /tmp/pw playwright@1.49.1
+          /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
+          NODE_PATH=/tmp/pw/node_modules node scripts/partir/compila.js web
+      - name: Textos fijos de la página
+        run: |
+          sed -i 's/Girona en xifres/España en cifras/g; s/dels 221 municipis de la província de Girona/dels municipis d'"'"'Espanya/g; s/com és cada poble de Girona/cómo es cada pueblo de España/g; s#nachotronic.github.io/girona-dades#nachotronic.github.io/Espana-datos#g; s#github.com/nachotronic/girona-dades#github.com/nachotronic/Espana-datos#g' web/*.html
+          sed -i -E "s/(href|src)=\"([a-z0-9-]+\.(css|js))\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" web/*.html
+          sed -i -E "s/fetch\(([\"\`])(datos\/[^\"\`?]+)\1/fetch(\1\2?v=${GITHUB_SHA::8}\1/g" web/*.js
+          du -sh web web/datos
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  publicar:
+    needs: web
+    # Solo se publica desde main: las ramas de prueba guardan los datos sin tocar la web
+    if: always() && needs.web.result == 'success' && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
