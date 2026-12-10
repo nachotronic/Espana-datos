@@ -82,11 +82,11 @@
  },
  "eurostat": {
   "estat": "ok",
-  "intent": "2026-12-10T14:41:16Z",
-  "ok": "2026-12-10T14:41:16Z",
+  "intent": "2026-12-10T17:33:25Z",
+  "ok": "2026-12-10T17:33:25Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 6,
+  "durada": 11,
   "resum": "nama_10r_3gdp: 94326 filas, 1346 regiones, 2000–2024\nnama_10r_3gva: 1518 filas, 6 regiones, 2000–2024\nnama_10r_3empers: 1518 filas, 6 regiones, 2000–2024\ntour_occ_nin3: 17055 filas, 1312 regiones, 2020–2025\ndemo_r_gind3: 201056 filas, 1619 regiones, 2000–2026"
  },
  "exportacions": {
@@ -153,13 +153,13 @@
   "resum": "e los Reyes, San Vicente del Raspeig/Sant Vicent del Raspeig, Sanlúcar de Barrameda, Sant Adrià de Besòs, Sant Andreu de la Barca, Sant Antoni de Portmany, Sant Boi de Llobregat, Sant Cugat del Vallès, Sant Feliu de Guíxols, Sant Feliu de Llobregat, Sant Joan Despí, Sant Joan d'Alacant, Sant Josep de sa Talaia, Sant Just Desvern, Sant Pere de Ribes, Sant Quirze del Vallès, Sant Vicenç dels Horts, Santa Coloma de Gramenet, Santa Cruz de Tenerife, Santa Eulària des Riu, Santa Lucía de Tirajana, Santa Perpètua de Mogoda, Santa Pola, Santander, Santiago de Compostela, Santurtzi, Segovia, Seseña, Sestao, Sevilla, Siero, Silla, Sitges, Soria, Sueca, Tacoronte, Talavera de la Reina, Tarragona, Teguise, Telde, Terrassa, Teruel, Toledo, Tolosa, Tomares, Tomelloso, Torre-Pacheco, Torrejón de Ardoz, Torrelavega, Torrelodones, Torremolinos, Torrent, Torres de Cotillas (Las), Torrevieja, Torrox, Tortosa, Totana, Tres Cantos, Tudela, Tías, Utrera, Valdemoro, Valdepeñas, Valencia, Vall d'Uixó (la), Valladolid, Valle de Egüés/Eguesibar, Valls, Vendrell (El), Vera, Vic, Vigo, Vila-real, Vila-seca, Viladecans, Vilafranca del Penedès, Vilagarcía de Arousa, Vilanova i la Geltrú, Vilassar de Mar, Villajoyosa/Vila Joiosa (la), Villanueva de la Cañada, Villanueva de la Serena, Villarrobledo, Villaviciosa de Odón, Villena, Vinaròs, Vitoria-Gasteiz, Vélez-Málaga, Vícar, Xirivella, Xàtiva, Yecla, Zamora, Zaragoza, Zarautz, Zubia, La, Águilas, Ávila, Écija, Úbeda; años 2018-2026; último periodo: 2026T2"
  },
  "liquidacions": {
-  "estat": "avís",
-  "intent": "2026-12-10T14:53:05Z",
-  "ok": null,
-  "falla": 1,
-  "falla_des": "2026-12-10T14:53:05Z",
-  "durada": 0,
-  "resum": "ERROR: falta mdbtools (mdb-export)"
+  "estat": "ok",
+  "intent": "2026-12-10T16:28:40Z",
+  "ok": "2026-12-10T16:28:40Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 3885,
+  "resum": "anys 2010-2025 (avanç); 6336 ajuntaments el 2025, 4865 amb taxa d'escombraries"
  },
  "mitma": {
   "estat": "ok",
