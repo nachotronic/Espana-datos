@@ -1,12 +1,12 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 11:34 UTC
+Última ejecución: 2026-12-10 13:00 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-10 08:23 | 2026-12-10 08:23 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | ok | 2026-12-10 10:43 | 2026-12-10 10:43 | anual |
+| ine — INE, Atlas de distribució de renda | avís | 2026-12-10 10:43 | 2026-12-10 11:49 | anual |
 | mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-10 08:51 | 2026-12-10 08:51 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | — | — | — | semestral |
@@ -78,18 +78,39 @@
 
 ## Detalle de la última ejecución
 
-### ine: ok (3023 s)
+### ine: avís (4263 s)
 
 ```
-503 tablas del Atlas (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52)
-31016 Indicadores de renta media y mediana: 3348444 filas de 52 provincias
-31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 4940055 filas de 50 provincias
-31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 14820165 filas de 50 provincias
-31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 9880110 filas de 50 provincias
-31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 9880110 filas de 50 provincias
-31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 29640330 filas de 50 provincias
-31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 19759500 filas de 50 provincias
-31017 Distribución por fuente de ingresos: 2755345 filas de 51 provincias
-31024 Indicadores demográficos: 3871980 filas de 50 provincias
-37697 Índice de Gini y Distribución de la renta P80/P20: 1110078 filas de 50 provincias
+540 tablas del Atlas
+53687: ERROR KeyError: 'Municipios'
+53688: ERROR KeyError: 'Municipios'
+53689: ERROR KeyError: 'Municipios'
+53690: ERROR KeyError: 'Municipios'
+53692: ERROR KeyError: 'Municipios'
+53693: ERROR KeyError: 'Municipios'
+53694: ERROR KeyError: 'Municipios'
+53695: ERROR KeyError: 'Municipios'
+53696: ERROR KeyError: 'Municipios'
+53776: ERROR KeyError: 'Municipios'
+31016: 52 provincias
+31017: 52 provincias
+31018: 52 provincias
+31019: 52 provincias
+31020: 52 provincias
+31021: 52 provincias
+31022: 52 provincias
+31023: 52 provincias
+31024: 52 provincias
+37697: 52 provincias
+
+Ficheros restaurados (habrían perdido más de la mitad):
+data/processed/ine/atlas_renta/31016_40.csv.gz: 650 KB -> 215 KB, restaurat
+data/processed/ine/atlas_renta/31020_40.csv.gz: 1003 KB -> 410 KB, restaurat
+data/processed/ine/atlas_renta/31017_40.csv.gz: 453 KB -> 157 KB, restaurat
+data/processed/ine/atlas_renta/31018_40.csv.gz: 831 KB -> 247 KB, restaurat
+data/processed/ine/atlas_renta/31021_40.csv.gz: 1643 KB -> 491 KB, restaurat
+data/processed/ine/atlas_renta/31024_40.csv.gz: 632 KB -> 232 KB, restaurat
+data/processed/ine/atlas_renta/31019_40.csv.gz: 1689 KB -> 624 KB, restaurat
+data/processed/ine/atlas_renta/31022_40.csv.gz: 3286 KB -> 1218 KB, restaurat
+data/processed/ine/atlas_renta/31023_40.csv.gz: 1926 KB -> 799 KB, restaurat
 ```
