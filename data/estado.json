@@ -37,12 +37,12 @@
  },
  "ine": {
   "estat": "avís",
-  "intent": "2026-12-10T11:49:00Z",
+  "intent": "2026-12-10T13:08:33Z",
   "ok": "2026-12-10T10:43:47Z",
-  "falla": 1,
+  "falla": 2,
   "falla_des": "2026-12-10T11:49:00Z",
-  "durada": 4263,
-  "resum": "540 tablas del Atlas\n53687: ERROR KeyError: 'Municipios'\n53688: ERROR KeyError: 'Municipios'\n53689: ERROR KeyError: 'Municipios'\n53690: ERROR KeyError: 'Municipios'\n53692: ERROR KeyError: 'Municipios'\n53693: ERROR KeyError: 'Municipios'\n53694: ERROR KeyError: 'Municipios'\n53695: ERROR KeyError: 'Municipios'\n53696: ERROR KeyError: 'Municipios'\n53776: ERROR KeyError: 'Municipios'\n31016: 52 provincias\n31017: 52 provincias\n31018: 52 provincias\n31019: 52 provincias\n31020: 52 provincias\n31021: 52 provincias\n31022: 52 provincias\n31023: 52 provincias\n31024: 52 provincias\n37697: 52 provincias\n\nFicheros restaurados (habrían perdido más de la mitad):\ndata/processed/ine/atlas_renta/31016_40.csv.gz: 650 KB -> 215 KB, restaurat\ndata/processed/ine/atlas_renta/31020_40.csv.gz: 1003 KB -> 410 KB, restaurat\ndata/processed/ine/atlas_renta/31017_40.csv.gz: 453 KB -> 157 KB, restaurat\ndata/processed/ine/atlas_renta/31018_40.csv.gz: 831 KB -> 247 KB, restaurat\ndata/processed/ine/atlas_renta/31021_40.csv.gz: 1643 KB -> 491 KB, restaurat\ndata/processed/ine/atlas_renta/31024_40.csv.gz: 632 KB -> 232 KB, restaurat\ndata/processed/ine/atlas_renta/31019_40.csv.gz: 1689 KB -> 624 KB, restaurat\ndata/processed/ine/atlas_renta/31022_40.csv.gz: 3286 KB -> 1218 KB, restaurat\ndata/processed/ine/atlas_renta/31023_40.csv.gz: 1926 KB -> 799 KB, restaurat"
+  "durada": 4255,
+  "resum": "540 tablas del Atlas\n53687: ERROR KeyError: 'Municipios'\n53688: ERROR KeyError: 'Municipios'\n53689: ERROR KeyError: 'Municipios'\n53690: ERROR KeyError: 'Municipios'\n53692: ERROR KeyError: 'Municipios'\n53693: ERROR KeyError: 'Municipios'\n53694: ERROR KeyError: 'Municipios'\n53695: ERROR KeyError: 'Municipios'\n53696: ERROR KeyError: 'Municipios'\n53776: ERROR KeyError: 'Municipios'\n31016: 52 provincias\n31017: 52 provincias\n31018: 52 provincias\n31019: 52 provincias\n31020: 52 provincias\n31021: 52 provincias\n31022: 52 provincias\n31023: 52 provincias\n31024: 52 provincias\n37697: 52 provincias"
  },
  "mitma": {
   "estat": "ok",

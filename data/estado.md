@@ -1,12 +1,12 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 13:00 UTC
+Última ejecución: 2026-12-10 14:19 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-10 08:23 | 2026-12-10 08:23 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | avís | 2026-12-10 10:43 | 2026-12-10 11:49 | anual |
+| ine — INE, Atlas de distribució de renda | avís | 2026-12-10 10:43 | 2026-12-10 13:08 | anual |
 | mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-10 08:51 | 2026-12-10 08:51 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | — | — | — | semestral |
@@ -78,7 +78,7 @@
 
 ## Detalle de la última ejecución
 
-### ine: avís (4263 s)
+### ine: avís (4255 s)
 
 ```
 540 tablas del Atlas
@@ -102,15 +102,4 @@
 31023: 52 provincias
 31024: 52 provincias
 37697: 52 provincias
-
-Ficheros restaurados (habrían perdido más de la mitad):
-data/processed/ine/atlas_renta/31016_40.csv.gz: 650 KB -> 215 KB, restaurat
-data/processed/ine/atlas_renta/31020_40.csv.gz: 1003 KB -> 410 KB, restaurat
-data/processed/ine/atlas_renta/31017_40.csv.gz: 453 KB -> 157 KB, restaurat
-data/processed/ine/atlas_renta/31018_40.csv.gz: 831 KB -> 247 KB, restaurat
-data/processed/ine/atlas_renta/31021_40.csv.gz: 1643 KB -> 491 KB, restaurat
-data/processed/ine/atlas_renta/31024_40.csv.gz: 632 KB -> 232 KB, restaurat
-data/processed/ine/atlas_renta/31019_40.csv.gz: 1689 KB -> 624 KB, restaurat
-data/processed/ine/atlas_renta/31022_40.csv.gz: 3286 KB -> 1218 KB, restaurat
-data/processed/ine/atlas_renta/31023_40.csv.gz: 1926 KB -> 799 KB, restaurat
 ```
