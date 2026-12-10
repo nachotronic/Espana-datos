@@ -1,0 +1,33 @@
+AXIS-VERSION="2000";
+CREATION-DATE="20100928 12:27";
+CHARSET="ANSI";
+SUBJECT-AREA="Series temporales";
+SUBJECT-CODE="H1";
+MATRIX="H1M151";
+TITLE="Ceuta por Municipios, Años y Catastro urbano. ";
+CONTENTS="Ceuta";
+DECIMALS=2;
+SHOWDECIMALS=0;
+STUB="Municipios";
+HEADING="Años","Catastro urbano";
+UNITS="?";
+CONTACT="area.estadistica@catastro.meh.es                 ";
+VALUES("Municipios")="Ceuta";
+VALUES("Años")="1990","1991","1992","1993","1994","1995","1996","1997",
+"1998","1999","2000","2001","2002","2003","2004","2005","2006","2007",
+"2008","2009";
+VALUES("Catastro urbano")="Parcelas","Bienes inmuebles",
+"Valor catastral";
+CODES("Municipios")="51001";
+DOUBLECOLUMN("Municipios")=YES;
+PRECISION("Catastro urbano","Parcelas")=0;
+PRECISION("Catastro urbano","Bienes inmuebles")=0;
+PRECISION("Catastro urbano","Valor catastral")=2;
+SOURCE="Área de Estadística. Dirección General del Catastro. Ministerio de "
+"Economía y Hacienda                   ";
+COPYRIGHT=YES;
+VALUENOTE("Catastro urbano","Parcelas")="unidades    ";
+VALUENOTE("Catastro urbano","Bienes inmuebles")="unidades    ";
+VALUENOTE("Catastro urbano","Valor catastral")="miles de euros    ";
+DATA=
+".." 14863.00 277295.93 ".." 16397.00 319262.26 ".." 16761.00 356355.57 ".." 18091.00 391753.89 7076.00 18919.00 420608.52 7052.00 19400.00 446094.50 7047.00 20145.00 475724.26 7107.00 20539.00 504050.95 7121.00 21552.00 526851.49 7137.00 22139.00 554217.40 7139.00 22843.00 579718.82 7099.00 24506.00 782862.69 8167.00 25183.00 647285.00 8166.00 27649.00 739654.00 8059.00 29216.00 1980031.00 8060.00 29594.00 2030955.00 7722.00 29970.00 2004043.86 7726.00 30913.00 2056197.58 7737.00 32278.00 2151621.53 7793.00 33759.00 2237570.82 ;

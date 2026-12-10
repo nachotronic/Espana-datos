@@ -1,0 +1,32 @@
+AXIS-VERSION="2000";
+CREATION-DATE="20101018 13:03";
+CHARSET="ANSI";
+SUBJECT-AREA="Series temporales";
+SUBJECT-CODE="H1";
+MATRIX="H1M352";
+TITLE="Melilla por Municipios, Catastro, Años y Datos IBI. ";
+CONTENTS="Melilla";
+DECIMALS=2;
+SHOWDECIMALS=2;
+STUB="Municipios";
+HEADING="Catastro","Años","Datos IBI";
+UNITS="?";
+CONTACT="area.estadistica@catastro.meh.es              ";
+VALUES("Municipios")="Melilla";
+VALUES("Catastro")="Urbano","Rústico";
+VALUES("Años")="1990","1991","1992","1993","1994","1995","1996","1997",
+"1998","1999","2000","2001","2002","2003","2004","2005","2006","2007",
+"2008","2009";
+VALUES("Datos IBI")="Base imponible","Base Liquidable","Cuota íntegra",
+"Cuota líquida";
+CODES("Municipios")="52001";
+DOUBLECOLUMN("Municipios")=YES;
+SOURCE="Área de Estadística. Dirección General del Catastro. Ministerio de "
+"Economía y Hacienda                ";
+COPYRIGHT=YES;
+VALUENOTE("Datos IBI","Base imponible")="miles de euros   ";
+VALUENOTE("Datos IBI","Base Liquidable")="miles de euros   ";
+VALUENOTE("Datos IBI","Cuota íntegra")="euros   ";
+VALUENOTE("Datos IBI","Cuota líquida")="euros   ";
+DATA=
+133119.11 ".." 1064951.38 506172.39 130902.69 ".." 523613.77 523469.52 154485.87 ".." 617918.57 583300.28 177360.23 ".." 709398.63 702565.12 178411.44 ".." 713605.71 706718.11 200797.43 ".." 803192.58 793005.42 228646.68 ".." 1429044.51 1374809.18 241055.14 241055.14 1506593.10 1484277.52 625770.74 326196.42 1696182.37 1477359.87 672277.72 386945.52 2011731.76 1663397.16 774312.66 536264.47 5362644.69 2338514.06 784352.34 532733.44 5327330.00 2646864.00 747066.00 618485.00 6184848.00 2735430.00 803872.00 613741.00 6244704.00 3122352.00 844841.00 730509.00 7305090.00 3306505.00 863352.00 770715.00 7707150.00 3600188.00 974213.84 743827.98 7438280.00 4585500.00 1148189.95 1148189.95 11481899.00 4859325.00 2656478.20 1347470.05 13741951.00 6180780.00 2770123.75 1622537.93 16225379.00 7660656.00 ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 0.00 ".." ".." 0.00 0.00 ".." ".." 0.00 0.00 0.00 ".." 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 ;

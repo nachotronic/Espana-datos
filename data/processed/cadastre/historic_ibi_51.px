@@ -1,0 +1,32 @@
+AXIS-VERSION="2000";
+CREATION-DATE="20101018 13:02";
+CHARSET="ANSI";
+SUBJECT-AREA="Series temporales";
+SUBJECT-CODE="H1";
+MATRIX="H1M351";
+TITLE="Ceuta por Municipios, Catastro, Años y Datos IBI. ";
+CONTENTS="Ceuta";
+DECIMALS=2;
+SHOWDECIMALS=2;
+STUB="Municipios";
+HEADING="Catastro","Años","Datos IBI";
+UNITS="?";
+CONTACT="area.estadistica@catastro.meh.es                    ";
+VALUES("Municipios")="Ceuta";
+VALUES("Catastro")="Urbano","Rústico";
+VALUES("Años")="1990","1991","1992","1993","1994","1995","1996","1997",
+"1998","1999","2000","2001","2002","2003","2004","2005","2006","2007",
+"2008","2009";
+VALUES("Datos IBI")="Base imponible","Base Liquidable","Cuota íntegra",
+"Cuota líquida";
+CODES("Municipios")="51001";
+DOUBLECOLUMN("Municipios")=YES;
+SOURCE="Área de Estadística. Dirección General del Catastro. Ministerio de "
+"Economía y Hacienda                      ";
+COPYRIGHT=YES;
+VALUENOTE("Datos IBI","Base imponible")="miles de euros     ";
+VALUENOTE("Datos IBI","Base Liquidable")="miles de euros     ";
+VALUENOTE("Datos IBI","Cuota íntegra")="euros     ";
+VALUENOTE("Datos IBI","Cuota líquida")="euros     ";
+DATA=
+277295.93 ".." 2218365.73 891349.03 274481.27 ".." 1097922.90 959022.99 312518.61 ".." 1250075.13 1050214.56 333441.78 ".." 1333766.06 1142914.67 360004.13 ".." 1440018.99 1266206.29 389163.59 ".." 1556651.40 1370283.56 418576.75 ".." 2197534.65 1942302.84 445452.67 445452.67 2338628.25 2079495.87 462635.01 462635.01 2428834.16 2138533.29 477213.40 477213.40 1670248.70 1471908.69 501856.40 501856.40 1756499.95 1553958.87 539545.35 539545.35 1880408.71 1639795.42 566798.00 566798.00 1983793.00 1727125.00 644791.00 644791.00 2256768.00 1939378.00 1980031.00 1477391.00 10341737.00 8581360.00 1821627.00 986720.00 6907040.00 5870984.00 1764917.08 1164393.20 5705527.00 2738045.00 2165145.33 1240381.06 6449981.00 3087083.00 2151621.53 1232633.46 6409694.00 3087083.00 2237570.83 1729307.12 9511189.00 4580847.00 ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 ".." ".." ".." 0.00 0.00 ".." ".." 0.00 0.00 ".." ".." 0.00 0.00 0.00 ".." 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 ;

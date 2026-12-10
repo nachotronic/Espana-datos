@@ -1,0 +1,33 @@
+AXIS-VERSION="2000";
+CREATION-DATE="20100928 12:28";
+CHARSET="ANSI";
+SUBJECT-AREA="Series temporales";
+SUBJECT-CODE="H1";
+MATRIX="H1M152";
+TITLE="Melilla por Municipios, Años y Catastro urbano. ";
+CONTENTS="Melilla";
+DECIMALS=2;
+SHOWDECIMALS=0;
+STUB="Municipios";
+HEADING="Años","Catastro urbano";
+UNITS="?";
+CONTACT="area.estadistica@catastro.meh.es             ";
+VALUES("Municipios")="Melilla";
+VALUES("Años")="1990","1991","1992","1993","1994","1995","1996","1997",
+"1998","1999","2000","2001","2002","2003","2004","2005","2006","2007",
+"2008","2009";
+VALUES("Catastro urbano")="Parcelas","Bienes inmuebles",
+"Valor catastral";
+CODES("Municipios")="52001";
+DOUBLECOLUMN("Municipios")=YES;
+PRECISION("Catastro urbano","Parcelas")=0;
+PRECISION("Catastro urbano","Bienes inmuebles")=0;
+PRECISION("Catastro urbano","Valor catastral")=2;
+SOURCE="Área de Estadística. Dirección General del Catastro. Ministerio de "
+"Economía y Hacienda               ";
+COPYRIGHT=YES;
+VALUENOTE("Catastro urbano","Parcelas")="unidades    ";
+VALUENOTE("Catastro urbano","Bienes inmuebles")="unidades    ";
+VALUENOTE("Catastro urbano","Valor catastral")="miles de euros    ";
+DATA=
+".." 12107.00 154155.30 ".." 13418.00 156049.81 ".." 13026.00 174619.63 ".." 13545.00 195025.33 8874.00 13518.00 201681.22 8944.00 14157.00 223589.54 9163.00 15126.00 253546.70 9208.00 15455.00 265167.20 9264.00 17594.00 640796.04 9305.00 18650.00 687301.30 9346.00 21859.00 789630.74 9496.00 21859.00 789630.00 9656.00 23117.00 844582.00 9653.00 24402.00 886452.00 9667.00 25612.00 931630.00 10242.00 26477.00 982526.00 10228.00 28155.00 1087052.34 10192.00 29574.00 1142201.37 10195.00 30161.00 2917020.25 10210.00 31116.00 3048954.61 ;
