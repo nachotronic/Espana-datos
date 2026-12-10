@@ -29,7 +29,7 @@ concurrency:
 env:
   AMBITO: "todas"
   # Primera versión: solo fuentes estatales
-  FUENTES_ES: "territorio geometria padro ine mitma tributs aeat conjuntura urbans provincia"
+  FUENTES_ES: "territorio geometria padro ine mitma tributs anuari_aeat conjuntura urbans provincia"
 
 jobs:
   actualizar:
