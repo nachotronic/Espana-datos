@@ -29,7 +29,7 @@ concurrency:
 env:
   AMBITO: "todas"
   # Primera versión: solo fuentes estatales
-  FUENTES_ES: "territorio geometria padro ine mitma tributs anuari_aeat conjuntura urbans provincia"
+  FUENTES_ES: "territorio geometria padro ine mitma tributs anuari_aeat conjuntura urbans provincia imv pensions demografia eurostat banca notariado exportacions interior condemnats cgpj liquidacions ine_cens hospitals vehicles dgt cadastre"
 
 jobs:
   actualizar:
@@ -56,6 +56,7 @@ jobs:
           cp -r _codi/fuentes _codi/scripts _codi/web _codi/requirements.txt _codi/fuentes.yml .
           echo "codi: $(git -C _codi rev-parse --short HEAD)"
           rm -rf _codi
+      - run: for i in 1 2 3; do sudo apt-get update -q && sudo apt-get install -y -q mdbtools && break; sleep 30; done; true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
