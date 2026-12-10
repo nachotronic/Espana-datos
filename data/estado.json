@@ -8,85 +8,94 @@
   "durada": 29,
   "resum": "2022: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?\n2023: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?\n2024: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?"
  },
- "conjuntura": {
+ "anuari_aeat": {
   "estat": "ok",
-  "intent": "2026-12-10T08:15:34Z",
-  "ok": "2026-12-10T08:15:34Z",
+  "intent": "2026-12-10T09:28:53Z",
+  "ok": "2026-12-10T09:28:53Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 45,
-  "resum": "paro 2019: 97524 filas de Girona, meses 201901-201912\nparo 2020: 89446 filas de Girona, meses 202001-202011\nparo 2021: 97608 filas de Girona, meses 202101-202112\nparo 2022: 97608 filas de Girona, meses 202201-202212\nparo 2023: 97608 filas de Girona, meses 202301-202312\nparo 2024: 97608 filas de Girona, meses 202401-202412\nparo 2025: 97620 filas de Girona, meses 202501-202512\nparo 2026: 89485 filas de Girona, meses 202601-202611\ncontratos 2020: 89446 filas de Girona, meses 202001-202011\ncontratos 2021: 97608 filas de Girona, meses 202101-202112\ncontratos 2022: 97608 filas de Girona, meses 202201-202212\ncontratos 2023: 97608 filas de Girona, meses 202301-202312\ncontratos 2024: 97608 filas de Girona, meses 202401-202412\ncontratos 2025: 97620 filas de Girona, meses 202501-202512\ncontratos 2026: 89485 filas de Girona, meses 202601-202611\ndtes 2019: 97524 filas de Girona, meses 201901-201912\ndtes 2020: 89446 filas de Girona, meses 202001-202011\ndtes 2021: 97608 filas de Girona, meses 202101-202112\ndtes 2022: 97608 filas de Girona, meses 202201-202212\ndtes 2023: 97608 filas de Girona, meses 202301-202312\ndtes 2024: 26 filas de Girona, meses 202401-202401\ndtes 2025: 97620 filas de Girona, meses 202501-202512\ndtes 2026: 89485 filas de Girona, meses 202601-202611"
+  "durada": 68,
+  "resum": "IRPF provincial: años 2009-2024\nsalarios: años 2009-2025\npensiones: años 2009-2025\nIRPF municipal: 3021 municipios de Girona, años 2013-2024 (74 filas de España sin código)"
+ },
+ "conjuntura": {
+  "estat": "ok",
+  "intent": "2026-12-10T09:30:00Z",
+  "ok": "2026-12-10T09:30:00Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 8,
+  "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 89485 filas de Girona, meses 202601-202611\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 89485 filas de Girona, meses 202601-202611\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 89485 filas de Girona, meses 202601-202611"
  },
  "geometria": {
   "estat": "error",
-  "intent": "2026-12-10T08:12:37Z",
+  "intent": "2026-12-10T08:23:58Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-09T20:54:23Z",
   "durada": 0,
   "resum": "MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py\", line 51, in ejecutar\n    secc = _lee_secciones()\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py\", line 30, in _lee_secciones\n    z = descargar(URL, RAW / \"geo\" / \"seccionado_2024.zip\", timeout=900)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
  },
  "ine": {
   "estat": "error",
-  "intent": "2026-12-10T08:13:06Z",
+  "intent": "2026-12-10T08:51:23Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 28,
-  "resum": "ile \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 75, in ejecutar\n    tablas = _tablas(salida)\n             ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 28, in _tablas\n    mun = municipios()\n          ^^^^^^^^^^^^\nRuntimeError: diccionario de municipios del INE: 2026: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario26.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2025: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario25.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2024: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario24.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2023: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario23.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "durada": 8,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 75, in ejecutar\n    tablas = _tablas(salida)\n             ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 32, in _tablas\n    tablas = get(f\"{API}/TABLAS_OPERACION/ADRH\").json()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ADRH\n"
  },
  "mitma": {
-  "estat": "error",
-  "intent": "2026-12-10T08:13:35Z",
-  "ok": null,
-  "falla": 2,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 28,
-  "resum": "unner/work/Espana-datos/Espana-datos/fuentes/mitma.py\", line 73, in ejecutar\n    nombres = set(municipios()[\"nom_normalitzat\"]) - {\"\"}\n                  ^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/territorio.py\", line 36, in municipios\n    ejecutar()\nRuntimeError: diccionario de municipios del INE: 2026: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario26.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2025: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario25.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2024: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario24.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2023: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario23.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "estat": "ok",
+  "intent": "2026-12-10T08:51:31Z",
+  "ok": "2026-12-10T08:51:31Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 50,
+  "resum": "incia): 5 hojas, 363 filas\n34010130 (provincia): 5 hojas, 364 filas\n34010140 (provincia): 5 hojas, 363 filas\n34010150 (provincia): 5 hojas, 366 filas\n34010160 (provincia): 5 hojas, 365 filas\n34010170 (provincia): 5 hojas, 364 filas\n34010180 (provincia): 5 hojas, 363 filas\n34010190 (provincia): 5 hojas, 364 filas\n340101a0 (provincia): 86 hojas, 6038 filas\n340101d0 (provincia): 78 hojas, 5612 filas\n340101f0 (provincia): 78 hojas, 4762 filas\n340101h0 (provincia): 78 hojas, 4763 filas\n340101l0 (provincia): 64 hojas, 1024 filas\n34020110 (provincia): 6 hojas, 436 filas\n34020150 (provincia): 6 hojas, 437 filas\n34020160 (provincia): 6 hojas, 437 filas\n34020170 (provincia): 6 hojas, 439 filas\n34020180 (provincia): 30 hojas, 2165 filas\n36100500 (provincia): 1 hojas, 71 filas\n36101000 (provincia): 1 hojas, 72 filas\n36101500 (provincia): 1 hojas, 72 filas\n36200500 (provincia): 1 hojas, 72 filas\n36201000 (provincia): 1 hojas, 73 filas\n36201500 (provincia): 1 hojas, 73 filas\n36300500 (provincia): 1 hojas, 72 filas\n36301000 (provincia): 1 hojas, 73 filas\n36301500 (provincia): 1 hojas, 73 filas\n36400500 (provincia): 1 hojas, 70 filas\n35101000 (provincia): 8 hojas, 581 filas\n35101500 (provincia): 4 hojas, 290 filas\n35102000 (provincia): 4 hojas, 287 filas\n35102500 (provincia): 6 hojas, 439 filas\n35103000 (provincia): 5 hojas, 366 filas\n32100500 (provincia): 1 hojas, 72 filas\n32101000 (provincia): 1 hojas, 71 filas\n32200500 (provincia): 1 hojas, 70 filas\n32201000 (provincia): 1 hojas, 70 filas"
  },
  "padro": {
-  "estat": "error",
-  "intent": "2026-12-10T08:12:38Z",
+  "estat": "avís",
+  "intent": "2026-12-10T08:23:58Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 29,
-  "resum": "\", line 107, in ejecutar\n    _esperanca(sal, lineas)\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/padro.py\", line 86, in _esperanca\n    noms = set(municipios()[\"nom\"]) | set(nombres_provincia()) | {\"Cataluña\", \"Total Nacional\", \"Total\"}\n               ^^^^^^^^^^^^\nRuntimeError: diccionario de municipios del INE: 2026: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario26.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2025: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario25.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2024: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario24.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2023: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario23.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "durada": 1645,
+  "resum": "erver Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Zaragoza\nop 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22\nop PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Ceuta\nop 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22\nop PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Melilla"
  },
  "provincia": {
-  "estat": "error",
-  "intent": "2026-12-10T08:20:22Z",
+  "estat": "avís",
+  "intent": "2026-12-10T09:33:59Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-09T20:58:16Z",
-  "durada": 63,
-  "resum": "ava\", \"Pirineu\", \"Girona\", \"Platja d\", \"Escala\", \"Tossa\", \"Sant Feliu\", \"Palam\", \"Calonge\", \"Torroella\", \"Empuriabrava\", \"Castell\")\n                     ^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/territorio.py\", line 36, in municipios\n    ejecutar()\nRuntimeError: diccionario de municipios del INE: 2026: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario26.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2025: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario25.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2024: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario24.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2023: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario23.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "durada": 202,
+  "resum": "Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6454?nult=400\n6464 Sociedades disueltas por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6464?nult=400\n6295 Sociedades constituidas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6295?nult=400\n6305 Sociedades disueltas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6305?nult=400\n76417 Sociedades por provincias (base nueva): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76417?nult=400\n65335 EPA, tasas de paro por sexo y CCAA: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65335?nult=400\n2078 Hoteles por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2078?nult=400\n2039 Hoteles por zonas turísticas: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2039?nult=400\n2076 Hoteles: plazas y ocupación por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2076?nult=400"
  },
  "territorio": {
-  "estat": "error",
-  "intent": "2026-12-10T08:12:09Z",
-  "ok": null,
-  "falla": 2,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 29,
-  "resum": "/Espana-datos/Espana-datos/fuentes/territorio.py\", line 72, in ejecutar\n    df = _ine()\n         ^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/territorio.py\", line 66, in _ine\n    raise RuntimeError(\"diccionario de municipios del INE: \" + \"; \".join(errores))\nRuntimeError: diccionario de municipios del INE: 2026: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario26.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2025: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario25.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2024: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario24.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))); 2023: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /daco/daco42/codmun/diccionario23.xlsx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "estat": "ok",
+  "intent": "2026-12-10T08:23:56Z",
+  "ok": "2026-12-10T08:23:56Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 2,
+  "resum": "8132 municipios (INE), 52 provincias"
  },
  "tributs": {
-  "estat": "avís",
-  "intent": "2026-12-10T08:14:03Z",
-  "ok": null,
-  "falla": 2,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 61,
-  "resum": " argument is empty\n2001: ERROR ValueError: max() iterable argument is empty\n2002: ERROR ValueError: max() iterable argument is empty\n2003: ERROR ValueError: max() iterable argument is empty\n2004: ERROR ValueError: max() iterable argument is empty\n2005: ERROR ValueError: max() iterable argument is empty\n2006: ERROR ValueError: max() iterable argument is empty\n2007: ERROR ValueError: max() iterable argument is empty\n2008: ERROR ValueError: max() iterable argument is empty\n2009: ERROR ValueError: max() iterable argument is empty\n2010: ERROR ValueError: max() iterable argument is empty\n2011: ERROR ValueError: max() iterable argument is empty\n2012: ERROR ValueError: max() iterable argument is empty\n2013: ERROR ValueError: max() iterable argument is empty\n2014: ERROR ValueError: max() iterable argument is empty\n2015: ERROR ValueError: max() iterable argument is empty\n2016: ERROR ValueError: max() iterable argument is empty\n2017: ERROR ValueError: max() iterable argument is empty\n2018: ERROR ValueError: max() iterable argument is empty\n2019: ERROR ValueError: max() iterable argument is empty\n2020: ERROR ValueError: max() iterable argument is empty\n2021: ERROR ValueError: max() iterable argument is empty\n2022: ERROR ValueError: max() iterable argument is empty\n2023: ERROR ValueError: max() iterable argument is empty\n2024: ERROR ValueError: max() iterable argument is empty\n2025: ERROR ValueError: max() iterable argument is empty\n2026: ERROR ValueError: max() iterable argument is empty"
+  "estat": "ok",
+  "intent": "2026-12-10T08:52:22Z",
+  "ok": "2026-12-10T08:52:22Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 2191,
+  "resum": "2000: 7581 municipios de Girona, 7581 de España\n2001: 7585 municipios de Girona, 7585 de España\n2002: 7586 municipios de Girona, 7586 de España\n2003: 7586 municipios de Girona, 7586 de España\n2004: 7499 municipios de Girona, 7499 de España\n2005: 7452 municipios de Girona, 7452 de España\n2006: 7396 municipios de Girona, 7396 de España\n2007: 7474 municipios de Girona, 7474 de España\n2008: 7425 municipios de Girona, 7425 de España\n2009: 7528 municipios de Girona, 7528 de España\n2010: 7574 municipios de Girona, 7574 de España\n2011: 7536 municipios de Girona, 7536 de España\n2012: 7541 municipios de Girona, 7541 de España\n2013: 7567 municipios de Girona, 7567 de España\n2014: 7563 municipios de Girona, 7563 de España\n2015: 7591 municipios de Girona, 7591 de España\n2016: 7583 municipios de Girona, 7583 de España\n2017: 7596 municipios de Girona, 7596 de España\n2018: 7601 municipios de Girona, 7601 de España\n2019: 7607 municipios de Girona, 7607 de España\n2020: 7608 municipios de Girona, 7608 de España\n2021: 7608 municipios de Girona, 7608 de España\n2022: 7486 municipios de Girona, 7486 de España\n2023: 7491 municipios de Girona, 7491 de España\n2024: 7516 municipios de Girona, 7516 de España\n2025: 7399 municipios de Girona, 7399 de España\n2026: 7391 municipios de Girona, 7391 de España"
  },
  "urbans": {
   "estat": "error",
-  "intent": "2026-12-10T08:16:19Z",
+  "intent": "2026-12-10T09:30:08Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 243,
+  "durada": 231,
   "resum": " call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/urbans.py\", line 74, in ejecutar\n    raise RuntimeError(\"; \".join(errors) or \"sin datos\")\nRuntimeError: municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451; municipios 69331: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69331?tip=AM&tv=18:451; municipios 69332: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69332?tip=AM&tv=18:451; municipios 69333: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69333?tip=AM&tv=18:451; municipios 69334: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69334?tip=AM&tv=18:451; municipios 69335: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69335?tip=AM&tv=18:451\n"
  }
 }
