@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 17:33 UTC
+Última ejecución: 2026-12-10 22:28 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@
 | ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | ok | 2026-12-10 14:53 | 2026-12-10 14:53 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | — | — | — | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-10 14:27 | 2026-12-10 14:27 | mensual |
-| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-10 17:33 | 2026-12-10 17:33 | anual |
+| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-10 22:28 | 2026-12-10 22:28 | anual |
 | banca — Banco de España (crèdits i dipòsits per província) i Banc Central Europeu (Euríbor) | ok | 2026-12-10 14:41 | 2026-12-10 14:41 | trimestral/mensual |
 | pensions — Seguridad Social: pensions contributives en vigor per província, classe, sexe i import | ok | 2026-12-10 14:29 | 2026-12-10 14:29 | mensual |
 | hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | ok | 2026-12-10 15:20 | 2026-12-10 15:20 | anual |
@@ -78,13 +78,7 @@
 
 ## Detalle de la última ejecución
 
-### liquidacions: ok (3885 s)
-
-```
-anys 2010-2025 (avanç); 6336 ajuntaments el 2025, 4865 amb taxa d'escombraries
-```
-
-### eurostat: ok (11 s)
+### eurostat: ok (13 s)
 
 ```
 nama_10r_3gdp: 94326 filas, 1346 regiones, 2000–2024
