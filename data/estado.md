@@ -1,12 +1,12 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 10:25 UTC
+Última ejecución: 2026-12-10 11:34 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-10 08:23 | 2026-12-10 08:23 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | error | — | 2026-12-10 09:41 | anual |
+| ine — INE, Atlas de distribució de renda | ok | 2026-12-10 10:43 | 2026-12-10 10:43 | anual |
 | mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-10 08:51 | 2026-12-10 08:51 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | — | — | — | semestral |
@@ -78,145 +78,18 @@
 
 ## Detalle de la última ejecución
 
-### geometria: ok (91 s)
+### ine: ok (3023 s)
 
 ```
-36477 secciones, 8132 municipios (CRS origen EPSG:25830)
-```
-
-### ine: error (455 s)
-
-```
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 286, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py", line 75, in ejecutar
-    tablas = _tablas(salida)
-             ^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py", line 32, in _tablas
-    tablas = get(f"{API}/TABLAS_OPERACION/ADRH").json()
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ADRH
-
-```
-
-### urbans: avís (1130 s)
-
-```
-64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores; municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451
-```
-
-### padro: avís (149 s)
-
-```
-esperanza 30687: 465 series de 465; ej.: Albacete. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Albacete. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Albacete. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Alcalá de Guadaíra. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. 
-esperanza 77117: 153 series de 156; ej.: Mortalidad. Albacete. Ambos sexos.; Mortalidad. Albacete. Varones.; Mortalidad. Albacete. Mujeres.; Mortalidad. Alicante/Alacant. Ambos sexos.
-DIRCE: 15 tablas; por municipio: 4721 Empresas por municipio y actividad principal
-DIRCE 4721: ERROR SSLError HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/4721.csv (C
-op 22: 65 tablas, 1 de Araba/Álava: 2854 Araba/Álava: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Albacete: 2855 Albacete: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Alicante/Alacant: 2856 Alicante/Alacant: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Almería: 2857 Almería: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Ávila: 2858 Ávila: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Badajoz: 2859 Badajoz: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Balears, Illes: 2860 Balears, Illes: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Burgos: 2862 Burgos: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Cáceres: 2863 Cáceres: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Cádiz: 2864 Cádiz: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Castellón/Castelló: 2865 Castellón/Castelló: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Ciudad Real: 2866 Ciudad Real: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Córdoba: 2901 Córdoba: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Coruña, A: 2868 Coruña, A: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Cuenca: 2869 Cuenca: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Granada: 2871 Granada: Población por municipios y sexo.
-op 22: 65 tablas, 1 de Guadalajara: 2872 Guadalajara: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Gipuzkoa: 2873 Gipuzkoa: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Huelva: 2874 Huelva: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Huesca: 2875 Huesca: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Jaén: 2876 Jaén: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de León: 2877 León: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Rioja, La: 2879 Rioja, La: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Lugo: 2880 Lugo: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Madrid: 2881 Madrid: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Málaga: 2882 Málaga: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Murcia: 2883 Murcia: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Navarra: 2884 Navarra: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Ourense: 2885 Ourense: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Asturias: 2886 Asturias: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Palencia: 2888 Palencia: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Palmas, Las: 2889 Palmas, Las: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Pontevedra: 2890 Pontevedra: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Salamanca: 2891 Salamanca: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Santa Cruz de Tenerife: 2892 Santa Cruz de Tenerife: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Cantabria: 2893 Cantabria: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Segovia: 2894 Segovia: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Sevilla: 2895 Sevilla: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Soria: 2896 Soria: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Teruel: 2899 Teruel: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Toledo: 2902 Toledo: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Valencia/València: 2903 Valencia/València: Población por municipios y sexo.
-op 22: 65 tablas, 1 de Valladolid: 2904 Valladolid: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Bizkaia: 2905 Bizkaia: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Zamora: 2906 Zamora: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Zaragoza: 2907 Zaragoza: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Ceuta: 2908 Ceuta: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Melilla: 2909 Melilla: Población por municipios y sexo. 
-tabla [2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2901, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2900, 2899, 2902, 2903, 2904, 2905, 2906, 2907, 2908, 2909]: 8136 municipios, años 1996-2026
-```
-
-### provincia: ok (928 s)
-
-```
-76143 IPC, variación anual por provincias: 6 series
-76140 IPC, variación anual por CCAA: 6 series
-76134 IPC, variación anual nacional: 3 series
-76154 IPC por provincias y grupos (anual): 56 series
-76141 IPC por provincias y grupos (mensual): 112 series
-65349 EPA, tasas de actividad, paro y empleo por provincia: 18 series
-2074 Hoteles, viajeros y pernoctaciones por CCAA y provincias: 18 series
-2062 Campings, viajeros y pernoctaciones por provincias: 4 series
-6150 ETDP compraventa de viviendas (mensual): 15 series
-6155 ETDP compraventa de viviendas (anual): 15 series
-49280 ETDP compraventa de viviendas: 15 series
-6149 ETDP viviendas transmitidas: 18 series
-10744 Viviendas con ejecución hipotecaria por provincia: 6 series
-6454 Sociedades constituidas por provincias: 36 series
-6464 Sociedades disueltas por provincias: 12 series
-6295 Sociedades constituidas por provincias (mensual): 36 series
-6305 Sociedades disueltas por provincias (mensual): 12 series
-76417 Sociedades por provincias (base nueva): 60 series
-65335 EPA, tasas de paro por sexo y CCAA: 12 series
-2078 Hoteles por puntos turísticos: 484 series
-2039 Hoteles por zonas turísticas: 96 series
-2076 Hoteles: plazas y ocupación por puntos turísticos: 915 series
-3201 HPT: Hipotecas por naturaleza de la finca, meses, provincias, capital prestado y número e importe.: 100 series
-3230 HPT: Hipotecas por naturaleza de la finca, meses, provincias, interés del préstamo y número e importe.: 100 series
-3229 HPT: Hipotecas por naturaleza de la finca (rústicas), meses, provincias, tramos de extensión y número e importe. : 40 series
-3231 HPT: Hipotecas por naturaleza de la finca (urbanas), meses, provincias, tramos de extensión y número e importe.: 60 series
-3232 HPT: Hipotecas por naturaleza de la finca, meses, provincias y número e importe.: 24 series
-76317 HPT: Hipotecas constituidas sobre el total de fincas por naturaleza de la finca. Resultados nacionales y por provincias.: 24 series
-3233 HPT: Hipotecas constituídas en fincas rústicas y urbanas por meses, provincias y número e importe.: 4 series
-3234 HPT: Hipotecas constituídas en bienes muebles por meses, provincias y número e importe.: 4 series
-3235 HPT: Hipotecas anuales por naturaleza de la finca, provincias, capital prestado y número e importe.: 180 series
-3236 HPT: Hipotecas anuales por naturaleza de la finca, provincias, interés del préstamo y número e importe. : 180 series
-3237 HPT: Hipotecas anuales por naturaleza de la finca (rústicas), provincias, tramos de extensión y número e importe. : 60 series
-3238 HPT: Hipotecas anuales por naturaleza de la finca (urbanas), provincias, tramos de extensión y número e importe. : 80 series
-3239 HPT: Hipotecas anuales por naturaleza de la finca, provincias, entidad que concede el préstamo y número e importe.: 180 series
-3240 HPT: Hipotecas anuales por naturaleza de la finca, provincias, duración en años y número e importe.: 180 series
-3241 HPT: Resumen anual de hipotecas por provincias, naturaleza de la finca y número e importe.: 24 series
-3242 HPT: Resumen anual de hipotecas por provincias, bienes muebles y número e importe.: 12 series
-3222 HPT: Hipotecas canceladas registralmente por provincias, naturaleza de la finca y entidad prestamista: 18 series
-73035 ECM: Defunciones por causas (capítulos) por sexo y provincia: 108 series
-2063 EOAP: Viajeros y pernoctaciones por provincias: 4 series
-2061 EOAP: Estancia media por provincias: 1 series
-2072 EOAP: Plazas, apartamentos, grados de ocupación y personal empleado por provincias: 6 series
-49380 EOTR: Viajeros y pernoctaciones por provincias: 4 series
-2073 EOTR: Viajeros y pernoctaciones por provincias: 4 series
-2067 EOTR: Estancia media por provincias: 1 series
-2070 EOTR: Establecimientos, plazas, grados de ocupación y personal empleado por provincias: 6 series
+503 tablas del Atlas (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52)
+31016 Indicadores de renta media y mediana: 3348444 filas de 52 provincias
+31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 4940055 filas de 50 provincias
+31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 14820165 filas de 50 provincias
+31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 9880110 filas de 50 provincias
+31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 9880110 filas de 50 provincias
+31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 29640330 filas de 50 provincias
+31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 19759500 filas de 50 provincias
+31017 Distribución por fuente de ingresos: 2755345 filas de 51 provincias
+31024 Indicadores demográficos: 3871980 filas de 50 provincias
+37697 Índice de Gini y Distribución de la renta P80/P20: 1110078 filas de 50 provincias
 ```
