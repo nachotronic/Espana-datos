@@ -27,21 +27,21 @@
   "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 89485 filas de Girona, meses 202601-202611\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 89485 filas de Girona, meses 202601-202611\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 89485 filas de Girona, meses 202601-202611"
  },
  "geometria": {
-  "estat": "error",
-  "intent": "2026-12-10T08:23:58Z",
-  "ok": null,
-  "falla": 3,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 0,
-  "resum": "MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py\", line 51, in ejecutar\n    secc = _lee_secciones()\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py\", line 30, in _lee_secciones\n    z = descargar(URL, RAW / \"geo\" / \"seccionado_2024.zip\", timeout=900)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\n"
+  "estat": "ok",
+  "intent": "2026-12-10T09:39:39Z",
+  "ok": "2026-12-10T09:39:39Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 91,
+  "resum": "36477 secciones, 8132 municipios (CRS origen EPSG:25830)"
  },
  "ine": {
   "estat": "error",
-  "intent": "2026-12-10T08:51:23Z",
+  "intent": "2026-12-10T09:41:10Z",
   "ok": null,
-  "falla": 3,
+  "falla": 4,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 8,
+  "durada": 455,
   "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 75, in ejecutar\n    tablas = _tablas(salida)\n             ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/ine.py\", line 32, in _tablas\n    tablas = get(f\"{API}/TABLAS_OPERACION/ADRH\").json()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ADRH\n"
  },
  "mitma": {
@@ -55,21 +55,21 @@
  },
  "padro": {
   "estat": "avís",
-  "intent": "2026-12-10T08:23:58Z",
+  "intent": "2026-12-10T10:07:36Z",
   "ok": null,
-  "falla": 3,
+  "falla": 4,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 1645,
-  "resum": "erver Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Zaragoza\nop 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22\nop PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Ceuta\nop 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22\nop PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH\nop IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245\nop 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245\nERROR: no se ha encontrado la tabla de Melilla"
+  "durada": 149,
+  "resum": " sexo. \nop 22: 65 tablas, 1 de Cantabria: 2893 Cantabria: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Segovia: 2894 Segovia: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Sevilla: 2895 Sevilla: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Soria: 2896 Soria: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Teruel: 2899 Teruel: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Toledo: 2902 Toledo: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Valencia/València: 2903 Valencia/València: Población por municipios y sexo.\nop 22: 65 tablas, 1 de Valladolid: 2904 Valladolid: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Bizkaia: 2905 Bizkaia: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Zamora: 2906 Zamora: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Zaragoza: 2907 Zaragoza: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Ceuta: 2908 Ceuta: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Melilla: 2909 Melilla: Población por municipios y sexo. \ntabla [2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2901, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2900, 2899, 2902, 2903, 2904, 2905, 2906, 2907, 2908, 2909]: 8136 municipios, años 1996-2026"
  },
  "provincia": {
-  "estat": "avís",
-  "intent": "2026-12-10T09:33:59Z",
-  "ok": null,
-  "falla": 3,
-  "falla_des": "2026-12-09T20:58:16Z",
-  "durada": 202,
-  "resum": "Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6454?nult=400\n6464 Sociedades disueltas por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6464?nult=400\n6295 Sociedades constituidas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6295?nult=400\n6305 Sociedades disueltas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6305?nult=400\n76417 Sociedades por provincias (base nueva): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76417?nult=400\n65335 EPA, tasas de paro por sexo y CCAA: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65335?nult=400\n2078 Hoteles por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2078?nult=400\n2039 Hoteles por zonas turísticas: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2039?nult=400\n2076 Hoteles: plazas y ocupación por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2076?nult=400"
+  "estat": "ok",
+  "intent": "2026-12-10T10:10:05Z",
+  "ok": "2026-12-10T10:10:05Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 928,
+  "resum": "ales por naturaleza de la finca, provincias, interés del préstamo y número e importe. : 180 series\n3237 HPT: Hipotecas anuales por naturaleza de la finca (rústicas), provincias, tramos de extensión y número e importe. : 60 series\n3238 HPT: Hipotecas anuales por naturaleza de la finca (urbanas), provincias, tramos de extensión y número e importe. : 80 series\n3239 HPT: Hipotecas anuales por naturaleza de la finca, provincias, entidad que concede el préstamo y número e importe.: 180 series\n3240 HPT: Hipotecas anuales por naturaleza de la finca, provincias, duración en años y número e importe.: 180 series\n3241 HPT: Resumen anual de hipotecas por provincias, naturaleza de la finca y número e importe.: 24 series\n3242 HPT: Resumen anual de hipotecas por provincias, bienes muebles y número e importe.: 12 series\n3222 HPT: Hipotecas canceladas registralmente por provincias, naturaleza de la finca y entidad prestamista: 18 series\n73035 ECM: Defunciones por causas (capítulos) por sexo y provincia: 108 series\n2063 EOAP: Viajeros y pernoctaciones por provincias: 4 series\n2061 EOAP: Estancia media por provincias: 1 series\n2072 EOAP: Plazas, apartamentos, grados de ocupación y personal empleado por provincias: 6 series\n49380 EOTR: Viajeros y pernoctaciones por provincias: 4 series\n2073 EOTR: Viajeros y pernoctaciones por provincias: 4 series\n2067 EOTR: Estancia media por provincias: 1 series\n2070 EOTR: Establecimientos, plazas, grados de ocupación y personal empleado por provincias: 6 series"
  },
  "territorio": {
   "estat": "ok",
@@ -90,12 +90,12 @@
   "resum": "2000: 7581 municipios de Girona, 7581 de España\n2001: 7585 municipios de Girona, 7585 de España\n2002: 7586 municipios de Girona, 7586 de España\n2003: 7586 municipios de Girona, 7586 de España\n2004: 7499 municipios de Girona, 7499 de España\n2005: 7452 municipios de Girona, 7452 de España\n2006: 7396 municipios de Girona, 7396 de España\n2007: 7474 municipios de Girona, 7474 de España\n2008: 7425 municipios de Girona, 7425 de España\n2009: 7528 municipios de Girona, 7528 de España\n2010: 7574 municipios de Girona, 7574 de España\n2011: 7536 municipios de Girona, 7536 de España\n2012: 7541 municipios de Girona, 7541 de España\n2013: 7567 municipios de Girona, 7567 de España\n2014: 7563 municipios de Girona, 7563 de España\n2015: 7591 municipios de Girona, 7591 de España\n2016: 7583 municipios de Girona, 7583 de España\n2017: 7596 municipios de Girona, 7596 de España\n2018: 7601 municipios de Girona, 7601 de España\n2019: 7607 municipios de Girona, 7607 de España\n2020: 7608 municipios de Girona, 7608 de España\n2021: 7608 municipios de Girona, 7608 de España\n2022: 7486 municipios de Girona, 7486 de España\n2023: 7491 municipios de Girona, 7491 de España\n2024: 7516 municipios de Girona, 7516 de España\n2025: 7399 municipios de Girona, 7399 de España\n2026: 7391 municipios de Girona, 7391 de España"
  },
  "urbans": {
-  "estat": "error",
-  "intent": "2026-12-10T09:30:08Z",
+  "estat": "avís",
+  "intent": "2026-12-10T09:48:45Z",
   "ok": null,
-  "falla": 3,
+  "falla": 4,
   "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 231,
-  "resum": " call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 286, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/urbans.py\", line 74, in ejecutar\n    raise RuntimeError(\"; \".join(errors) or \"sin datos\")\nRuntimeError: municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451; municipios 69331: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69331?tip=AM&tv=18:451; municipios 69332: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69332?tip=AM&tv=18:451; municipios 69333: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69333?tip=AM&tv=18:451; municipios 69334: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69334?tip=AM&tv=18:451; municipios 69335: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69335?tip=AM&tv=18:451\n"
+  "durada": 1130,
+  "resum": "64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores; municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451"
  }
 }

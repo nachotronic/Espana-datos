@@ -1,20 +1,20 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 09:37 UTC
+Última ejecución: 2026-12-10 10:25 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-10 08:23 | 2026-12-10 08:23 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | error | — | 2026-12-10 08:51 | anual |
+| ine — INE, Atlas de distribució de renda | error | — | 2026-12-10 09:41 | anual |
 | mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-10 08:51 | 2026-12-10 08:51 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | — | — | — | semestral |
-| geometria — INE, seccionat censal 2024 | error | — | 2026-12-10 08:23 | fix |
+| geometria — INE, seccionat censal 2024 | ok | 2026-12-10 09:39 | 2026-12-10 09:39 | fix |
 | salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | — | — | — | setmanal/mensual |
 | policia — Mossos d'Esquadra, fets penals i delictes d'odi | — | — | — | mensual |
 | referencies — Valors de referència de Catalunya i Espanya | — | — | — | anual |
-| provincia — INE, sèries de la província | avís | — | 2026-12-10 09:33 | mensual |
+| provincia — INE, sèries de la província | ok | 2026-12-10 10:10 | 2026-12-10 10:10 | mensual |
 | emex — Idescat, El municipi en xifres | — | — | — | anual |
 | educacio — Departament d'Educació i INE, cens 2021 | — | — | — | anual |
 | nacionalitat — INE i Idescat, població per nacionalitat | — | — | — | anual |
@@ -30,7 +30,7 @@
 | vehicles — DGT, parc de vehicles per municipi | — | — | — | anual |
 | aeat — Agencia Tributaria, IRPF per municipis | avís | — | 2026-12-10 08:15 | anual |
 | anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | ok | 2026-12-10 09:28 | 2026-12-10 09:28 | anual |
-| padro — INE, padró i empreses (DIRCE) | avís | — | 2026-12-10 08:23 | anual |
+| padro — INE, padró i empreses (DIRCE) | avís | — | 2026-12-10 10:07 | anual |
 | pressupostos — Generalitat, liquidació dels pressupostos municipals | — | — | — | anual |
 | tributs — Ministerio de Hacienda, tipus impositius municipals | ok | 2026-12-10 08:52 | 2026-12-10 08:52 | anual |
 | llistes_espera — CatSalut, llistes d'espera per hospital | — | — | — | mensual |
@@ -53,7 +53,7 @@
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | — | — | — | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | — | — | — | setmanal/anual |
-| urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | error | — | 2026-12-10 09:30 | anual |
+| urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | avís | — | 2026-12-10 09:48 | anual |
 | notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | — | — | — | mensual/trimestral |
 | xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | — | — | — | mensual |
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
@@ -78,334 +78,13 @@
 
 ## Detalle de la última ejecución
 
-### territorio: ok (2 s)
+### geometria: ok (91 s)
 
 ```
-8132 municipios (INE), 52 provincias
+36477 secciones, 8132 municipios (CRS origen EPSG:25830)
 ```
 
-### geometria: error (0 s)
-
-```
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
-    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 286, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py", line 51, in ejecutar
-    secc = _lee_secciones()
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/geometria.py", line 30, in _lee_secciones
-    z = descargar(URL, RAW / "geo" / "seccionado_2024.zip", timeout=900)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-requests.exceptions.SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /prodyser/cartografia/seccionado_2024.zip (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
-
-```
-
-### padro: avís (1645 s)
-
-```
-esperanza 30687: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/30687?nult=15
-esperanza 77117: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/77117?nult=15
-DIRCE: ERROR ninguna operación del INE da sus tablas (operaciones: HTTPError; DIRCE: 503 Server Error: Service Unavailable for url: https://servi)
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Araba/Álava
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Albacete
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Alicante/Alacant
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Almería
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Ávila
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Badajoz
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Balears, Illes
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Barcelona
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Burgos
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Cáceres
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Cádiz
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Castellón/Castelló
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Ciudad Real
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Córdoba
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Coruña, A
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Cuenca
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Girona
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Granada
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Guadalajara
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Gipuzkoa
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Huelva
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Huesca
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Jaén
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de León
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Lleida
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Rioja, La
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Lugo
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Madrid
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Málaga
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Murcia
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Navarra
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Ourense
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Asturias
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Palencia
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Palmas, Las
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Pontevedra
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Salamanca
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Santa Cruz de Tenerife
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Cantabria
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Segovia
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Sevilla
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Soria
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Tarragona
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Teruel
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Toledo
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Valencia/València
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Valladolid
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Bizkaia
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Zamora
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Zaragoza
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Ceuta
-op 22: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/22
-op PMH: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PMH
-op IOE30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IOE30245
-op 30245: ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/30245
-ERROR: no se ha encontrado la tabla de Melilla
-```
-
-### ine: error (8 s)
+### ine: error (455 s)
 
 ```
 Traceback (most recent call last):
@@ -422,174 +101,122 @@ requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: ht
 
 ```
 
-### mitma: ok (50 s)
+### urbans: avís (1130 s)
 
 ```
-34010210 (municipio): 1 hojas, 8171 filas
-34010220 (municipio): 1 hojas, 8564 filas
-34010230 (municipio): 1 hojas, 8564 filas
-34010240 (municipio): 1 hojas, 8619 filas
-34010250 (municipio): 1 hojas, 8983 filas
-36102000 (municipio): 1 hojas, 49 filas
-36102500 (municipio): 1 hojas, 49 filas
-36103000 (municipio): 1 hojas, 49 filas
-36103500 (municipio): 1 hojas, 49 filas
-36104000 (municipio): 1 hojas, 49 filas
-36401000 (municipio): 1 hojas, 47 filas
-36401500 (municipio): 1 hojas, 47 filas
-36402000 (municipio): 1 hojas, 47 filas
-36402500 (municipio): 1 hojas, 47 filas
-36403000 (municipio): 1 hojas, 47 filas
-35103500 (municipio): 86 hojas, 25499 filas
-34010110 (provincia): 5 hojas, 365 filas
-34010120 (provincia): 5 hojas, 363 filas
-34010130 (provincia): 5 hojas, 364 filas
-34010140 (provincia): 5 hojas, 363 filas
-34010150 (provincia): 5 hojas, 366 filas
-34010160 (provincia): 5 hojas, 365 filas
-34010170 (provincia): 5 hojas, 364 filas
-34010180 (provincia): 5 hojas, 363 filas
-34010190 (provincia): 5 hojas, 364 filas
-340101a0 (provincia): 86 hojas, 6038 filas
-340101d0 (provincia): 78 hojas, 5612 filas
-340101f0 (provincia): 78 hojas, 4762 filas
-340101h0 (provincia): 78 hojas, 4763 filas
-340101l0 (provincia): 64 hojas, 1024 filas
-34020110 (provincia): 6 hojas, 436 filas
-34020150 (provincia): 6 hojas, 437 filas
-34020160 (provincia): 6 hojas, 437 filas
-34020170 (provincia): 6 hojas, 439 filas
-34020180 (provincia): 30 hojas, 2165 filas
-36100500 (provincia): 1 hojas, 71 filas
-36101000 (provincia): 1 hojas, 72 filas
-36101500 (provincia): 1 hojas, 72 filas
-36200500 (provincia): 1 hojas, 72 filas
-36201000 (provincia): 1 hojas, 73 filas
-36201500 (provincia): 1 hojas, 73 filas
-36300500 (provincia): 1 hojas, 72 filas
-36301000 (provincia): 1 hojas, 73 filas
-36301500 (provincia): 1 hojas, 73 filas
-36400500 (provincia): 1 hojas, 70 filas
-35101000 (provincia): 8 hojas, 581 filas
-35101500 (provincia): 4 hojas, 290 filas
-35102000 (provincia): 4 hojas, 287 filas
-35102500 (provincia): 6 hojas, 439 filas
-35103000 (provincia): 5 hojas, 366 filas
-32100500 (provincia): 1 hojas, 72 filas
-32101000 (provincia): 1 hojas, 71 filas
-32200500 (provincia): 1 hojas, 70 filas
-32201000 (provincia): 1 hojas, 70 filas
+64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores; municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451
 ```
 
-### tributs: ok (2191 s)
+### padro: avís (149 s)
 
 ```
-2000: 7581 municipios de Girona, 7581 de España
-2001: 7585 municipios de Girona, 7585 de España
-2002: 7586 municipios de Girona, 7586 de España
-2003: 7586 municipios de Girona, 7586 de España
-2004: 7499 municipios de Girona, 7499 de España
-2005: 7452 municipios de Girona, 7452 de España
-2006: 7396 municipios de Girona, 7396 de España
-2007: 7474 municipios de Girona, 7474 de España
-2008: 7425 municipios de Girona, 7425 de España
-2009: 7528 municipios de Girona, 7528 de España
-2010: 7574 municipios de Girona, 7574 de España
-2011: 7536 municipios de Girona, 7536 de España
-2012: 7541 municipios de Girona, 7541 de España
-2013: 7567 municipios de Girona, 7567 de España
-2014: 7563 municipios de Girona, 7563 de España
-2015: 7591 municipios de Girona, 7591 de España
-2016: 7583 municipios de Girona, 7583 de España
-2017: 7596 municipios de Girona, 7596 de España
-2018: 7601 municipios de Girona, 7601 de España
-2019: 7607 municipios de Girona, 7607 de España
-2020: 7608 municipios de Girona, 7608 de España
-2021: 7608 municipios de Girona, 7608 de España
-2022: 7486 municipios de Girona, 7486 de España
-2023: 7491 municipios de Girona, 7491 de España
-2024: 7516 municipios de Girona, 7516 de España
-2025: 7399 municipios de Girona, 7399 de España
-2026: 7391 municipios de Girona, 7391 de España
+esperanza 30687: 465 series de 465; ej.: Albacete. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Albacete. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Albacete. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Alcalá de Guadaíra. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. 
+esperanza 77117: 153 series de 156; ej.: Mortalidad. Albacete. Ambos sexos.; Mortalidad. Albacete. Varones.; Mortalidad. Albacete. Mujeres.; Mortalidad. Alicante/Alacant. Ambos sexos.
+DIRCE: 15 tablas; por municipio: 4721 Empresas por municipio y actividad principal
+DIRCE 4721: ERROR SSLError HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/4721.csv (C
+op 22: 65 tablas, 1 de Araba/Álava: 2854 Araba/Álava: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Albacete: 2855 Albacete: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Alicante/Alacant: 2856 Alicante/Alacant: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Almería: 2857 Almería: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Ávila: 2858 Ávila: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Badajoz: 2859 Badajoz: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Balears, Illes: 2860 Balears, Illes: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Burgos: 2862 Burgos: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Cáceres: 2863 Cáceres: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Cádiz: 2864 Cádiz: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Castellón/Castelló: 2865 Castellón/Castelló: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Ciudad Real: 2866 Ciudad Real: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Córdoba: 2901 Córdoba: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Coruña, A: 2868 Coruña, A: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Cuenca: 2869 Cuenca: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Granada: 2871 Granada: Población por municipios y sexo.
+op 22: 65 tablas, 1 de Guadalajara: 2872 Guadalajara: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Gipuzkoa: 2873 Gipuzkoa: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Huelva: 2874 Huelva: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Huesca: 2875 Huesca: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Jaén: 2876 Jaén: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de León: 2877 León: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Rioja, La: 2879 Rioja, La: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Lugo: 2880 Lugo: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Madrid: 2881 Madrid: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Málaga: 2882 Málaga: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Murcia: 2883 Murcia: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Navarra: 2884 Navarra: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Ourense: 2885 Ourense: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Asturias: 2886 Asturias: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Palencia: 2888 Palencia: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Palmas, Las: 2889 Palmas, Las: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Pontevedra: 2890 Pontevedra: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Salamanca: 2891 Salamanca: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Santa Cruz de Tenerife: 2892 Santa Cruz de Tenerife: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Cantabria: 2893 Cantabria: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Segovia: 2894 Segovia: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Sevilla: 2895 Sevilla: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Soria: 2896 Soria: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Teruel: 2899 Teruel: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Toledo: 2902 Toledo: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Valencia/València: 2903 Valencia/València: Población por municipios y sexo.
+op 22: 65 tablas, 1 de Valladolid: 2904 Valladolid: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Bizkaia: 2905 Bizkaia: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Zamora: 2906 Zamora: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Zaragoza: 2907 Zaragoza: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Ceuta: 2908 Ceuta: Población por municipios y sexo. 
+op 22: 65 tablas, 1 de Melilla: 2909 Melilla: Población por municipios y sexo. 
+tabla [2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2901, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2900, 2899, 2902, 2903, 2904, 2905, 2906, 2907, 2908, 2909]: 8136 municipios, años 1996-2026
 ```
 
-### anuari_aeat: ok (68 s)
+### provincia: ok (928 s)
 
 ```
-IRPF provincial: años 2009-2024
-salarios: años 2009-2025
-pensiones: años 2009-2025
-IRPF municipal: 3021 municipios de Girona, años 2013-2024 (74 filas de España sin código)
-```
-
-### conjuntura: ok (8 s)
-
-```
-paro 2019: ya guardado
-paro 2020: ya guardado
-paro 2021: ya guardado
-paro 2022: ya guardado
-paro 2023: ya guardado
-paro 2024: ya guardado
-paro 2025: ya guardado
-paro 2026: 89485 filas de Girona, meses 202601-202611
-contratos 2020: ya guardado
-contratos 2021: ya guardado
-contratos 2022: ya guardado
-contratos 2023: ya guardado
-contratos 2024: ya guardado
-contratos 2025: ya guardado
-contratos 2026: 89485 filas de Girona, meses 202601-202611
-dtes 2019: ya guardado
-dtes 2020: ya guardado
-dtes 2021: ya guardado
-dtes 2022: ya guardado
-dtes 2023: ya guardado
-dtes 2024: ya guardado
-dtes 2025: ya guardado
-dtes 2026: 89485 filas de Girona, meses 202601-202611
-```
-
-### urbans: error (231 s)
-
-```
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 286, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/urbans.py", line 74, in ejecutar
-    raise RuntimeError("; ".join(errors) or "sin datos")
-RuntimeError: municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451; municipios 69331: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69331?tip=AM&tv=18:451; municipios 69332: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69332?tip=AM&tv=18:451; municipios 69333: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69333?tip=AM&tv=18:451; municipios 69334: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69334?tip=AM&tv=18:451; municipios 69335: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69335?tip=AM&tv=18:451
-
-```
-
-### provincia: avís (202 s)
-
-```
-HPT (lista de tablas): ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/HPT
-ECM (lista de tablas): ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ECM
-EOAP (lista de tablas): ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/EOAP
-EOTR (lista de tablas): ERROR 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/EOTR
-76143 IPC, variación anual por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76143?nult=400
-76140 IPC, variación anual por CCAA: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76140?nult=400
-76134 IPC, variación anual nacional: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134?nult=400
-76154 IPC por provincias y grupos (anual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76154?nult=400
-76141 IPC por provincias y grupos (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76141?nult=400
-65349 EPA, tasas de actividad, paro y empleo por provincia: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65349?nult=400
-2074 Hoteles, viajeros y pernoctaciones por CCAA y provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2074?nult=400
-2062 Campings, viajeros y pernoctaciones por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2062?nult=400
-6150 ETDP compraventa de viviendas (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6150?nult=400
-6155 ETDP compraventa de viviendas (anual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6155?nult=400
-49280 ETDP compraventa de viviendas: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/49280?nult=400
-6149 ETDP viviendas transmitidas: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6149?nult=400
-10744 Viviendas con ejecución hipotecaria por provincia: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/10744?nult=400
-6454 Sociedades constituidas por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6454?nult=400
-6464 Sociedades disueltas por provincias: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6464?nult=400
-6295 Sociedades constituidas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6295?nult=400
-6305 Sociedades disueltas por provincias (mensual): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/6305?nult=400
-76417 Sociedades por provincias (base nueva): ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76417?nult=400
-65335 EPA, tasas de paro por sexo y CCAA: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65335?nult=400
-2078 Hoteles por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2078?nult=400
-2039 Hoteles por zonas turísticas: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2039?nult=400
-2076 Hoteles: plazas y ocupación por puntos turísticos: ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2076?nult=400
+76143 IPC, variación anual por provincias: 6 series
+76140 IPC, variación anual por CCAA: 6 series
+76134 IPC, variación anual nacional: 3 series
+76154 IPC por provincias y grupos (anual): 56 series
+76141 IPC por provincias y grupos (mensual): 112 series
+65349 EPA, tasas de actividad, paro y empleo por provincia: 18 series
+2074 Hoteles, viajeros y pernoctaciones por CCAA y provincias: 18 series
+2062 Campings, viajeros y pernoctaciones por provincias: 4 series
+6150 ETDP compraventa de viviendas (mensual): 15 series
+6155 ETDP compraventa de viviendas (anual): 15 series
+49280 ETDP compraventa de viviendas: 15 series
+6149 ETDP viviendas transmitidas: 18 series
+10744 Viviendas con ejecución hipotecaria por provincia: 6 series
+6454 Sociedades constituidas por provincias: 36 series
+6464 Sociedades disueltas por provincias: 12 series
+6295 Sociedades constituidas por provincias (mensual): 36 series
+6305 Sociedades disueltas por provincias (mensual): 12 series
+76417 Sociedades por provincias (base nueva): 60 series
+65335 EPA, tasas de paro por sexo y CCAA: 12 series
+2078 Hoteles por puntos turísticos: 484 series
+2039 Hoteles por zonas turísticas: 96 series
+2076 Hoteles: plazas y ocupación por puntos turísticos: 915 series
+3201 HPT: Hipotecas por naturaleza de la finca, meses, provincias, capital prestado y número e importe.: 100 series
+3230 HPT: Hipotecas por naturaleza de la finca, meses, provincias, interés del préstamo y número e importe.: 100 series
+3229 HPT: Hipotecas por naturaleza de la finca (rústicas), meses, provincias, tramos de extensión y número e importe. : 40 series
+3231 HPT: Hipotecas por naturaleza de la finca (urbanas), meses, provincias, tramos de extensión y número e importe.: 60 series
+3232 HPT: Hipotecas por naturaleza de la finca, meses, provincias y número e importe.: 24 series
+76317 HPT: Hipotecas constituidas sobre el total de fincas por naturaleza de la finca. Resultados nacionales y por provincias.: 24 series
+3233 HPT: Hipotecas constituídas en fincas rústicas y urbanas por meses, provincias y número e importe.: 4 series
+3234 HPT: Hipotecas constituídas en bienes muebles por meses, provincias y número e importe.: 4 series
+3235 HPT: Hipotecas anuales por naturaleza de la finca, provincias, capital prestado y número e importe.: 180 series
+3236 HPT: Hipotecas anuales por naturaleza de la finca, provincias, interés del préstamo y número e importe. : 180 series
+3237 HPT: Hipotecas anuales por naturaleza de la finca (rústicas), provincias, tramos de extensión y número e importe. : 60 series
+3238 HPT: Hipotecas anuales por naturaleza de la finca (urbanas), provincias, tramos de extensión y número e importe. : 80 series
+3239 HPT: Hipotecas anuales por naturaleza de la finca, provincias, entidad que concede el préstamo y número e importe.: 180 series
+3240 HPT: Hipotecas anuales por naturaleza de la finca, provincias, duración en años y número e importe.: 180 series
+3241 HPT: Resumen anual de hipotecas por provincias, naturaleza de la finca y número e importe.: 24 series
+3242 HPT: Resumen anual de hipotecas por provincias, bienes muebles y número e importe.: 12 series
+3222 HPT: Hipotecas canceladas registralmente por provincias, naturaleza de la finca y entidad prestamista: 18 series
+73035 ECM: Defunciones por causas (capítulos) por sexo y provincia: 108 series
+2063 EOAP: Viajeros y pernoctaciones por provincias: 4 series
+2061 EOAP: Estancia media por provincias: 1 series
+2072 EOAP: Plazas, apartamentos, grados de ocupación y personal empleado por provincias: 6 series
+49380 EOTR: Viajeros y pernoctaciones por provincias: 4 series
+2073 EOTR: Viajeros y pernoctaciones por provincias: 4 series
+2067 EOTR: Estancia media por provincias: 1 series
+2070 EOTR: Establecimientos, plazas, grados de ocupación y personal empleado por provincias: 6 series
 ```
