@@ -45,13 +45,13 @@
   "resum": "rzosa medidas proteccion menores | Expedientes de dominio | Expedientes relativos a patria potestad (Ejercicio inadecuado/desacuerdo) | Extraccion de organos de donantes vivos | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores,  no consensuada | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores, consensuadas | INCIDENTES EN PROCESOS FAMILIA, INFANCIA Y CAPACIDAD. TOTAL | INCIDENTES TOTAL CIVIL | INTERNAMIENTOS | INTERNAMIENTOS DE LARGA DURACION SUJETOS A SEGUIMIENTO Y CONTROL | Incidentes Concursales (Civil) | Incidentes del Art. 241.1 LOPJ (Civil) | Incidentes del Art. 241.1 LO\nOUJII021 (llancaments): años 2013-2025, partidos de Girona 49, procedimientos 4: Consecuencia proc. Ejecucion hipotecaria | Consecuencia proc. Ley Arrendamientos Urbanos | Otros | TOTAL LANZAMIENTOS PRACTICADOS\nOUJII012 (impagament): años 2021-2025, partidos de Girona 49, procedimientos 5: Decreto final por archivo para ejecucion (art. 440.3 pf.5 LEC) | Decreto final por enervacion (art. 22.4 LEC) | Decreto final por entrega de posesion (art.440.3 pf.6 LEC) | Decreto final por otras causas (arts. 22.1 y 242.1 LEC) | Total\nOUJII009 (concursos): años 2016-2025, partidos de Girona 48, procedimientos 1: Numero\nOUSCN002 (scn): años 2012-2025, partidos de Girona 39, procedimientos 4: DILIGENCIAS EN COMISION. TOTAL | EMBARGOS | LANZAMIENTOS | OTRAS DILIGENCIAS EN COMISION"
  },
  "condemnats": {
-  "estat": "ok",
-  "intent": "2026-12-10T14:47:25Z",
+  "estat": "avís",
+  "intent": "2026-12-11T20:05:27Z",
   "ok": "2026-12-10T14:47:25Z",
-  "falla": 0,
-  "falla_des": null,
-  "durada": 97,
-  "resum": "INE condenados: 585 filas (2013-2025), origen 520, tipos 61\nINE población 56947: 176400 filas, 2002-01-2026-01\nInterior detenciones: 14080 filas (2010-2025), países 52"
+  "falla": 1,
+  "falla_des": "2026-12-11T20:05:27Z",
+  "durada": 138,
+  "resum": "INE condenados: 6201 filas (2013-2025), origen 5512, tipos 61\nINE población 56947: 915840 filas, 2002-07-2025-07\nInterior detenciones: 44096 filas (2010-2025), países 52\n\nFicheros restaurados (habrían perdido más de la mitad):\ndata/processed/condemnats/detinguts_pais.csv: 111 KB -> 23 KB, restaurat"
  },
  "conjuntura": {
   "estat": "ok",
