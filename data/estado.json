@@ -80,6 +80,15 @@
   "durada": 203,
   "resum": "94 meses nuevos\n2023-08: 99790 vehículos en Girona\n2023-09: 112725 vehículos en Girona\n2023-10: 141045 vehículos en Girona\n2023-11: 134202 vehículos en Girona\n2023-12: 127658 vehículos en Girona\n2024-01: 117036 vehículos en Girona\n2024-02: 134018 vehículos en Girona\n2024-03: 148796 vehículos en Girona\n2024-04: 154004 vehículos en Girona\n2024-05: 158789 vehículos en Girona\n2024-06: 166021 vehículos en Girona\n2024-07: 150215 vehículos en Girona\n2024-08: 97890 vehículos en Girona\n2024-09: 130367 vehículos en Girona\n2024-10: 151548 vehículos en Girona\n2024-11: 140976 vehículos en Girona\n2024-12: 166690 vehículos en Girona\n2025-01: 125425 vehículos en Girona\n2025-02: 147085 vehículos en Girona\n2025-03: 179345 vehículos en Girona\n2025-04: 162550 vehículos en Girona\n2025-05: 185750 vehículos en Girona\n2025-06: 194021 vehículos en Girona\n2025-07: 179039 vehículos en Girona\n2025-08: 113138 vehículos en Girona\n2025-09: 154363 vehículos en Girona\n2025-10: 176870 vehículos en Girona\n2025-11: 160698 vehículos en Girona\n2025-12: 166146 vehículos en Girona\n2026-01: 130543 vehículos en Girona\n2026-02: 161682 vehículos en Girona\n2026-03: 210097 vehículos en Girona\n2026-04: 180135 vehículos en Girona\n2026-05: 189626 vehículos en Girona\n2026-06: 217004 vehículos en Girona\n2026-07: 189104 vehículos en Girona\n2026-08: 126610 vehículos en Girona\n2026-09: 169941 vehículos en Girona\n2026-10: 177323 vehículos en Girona\n2026-11: aún no publicado"
  },
+ "energia": {
+  "estat": "ok",
+  "intent": "2026-12-11T11:26:35Z",
+  "ok": "2026-12-11T11:26:35Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 119,
+  "resum": "certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28\nrecarga: 2359 puntos\ncobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)"
+ },
  "eurostat": {
   "estat": "ok",
   "intent": "2026-12-11T09:36:15Z",

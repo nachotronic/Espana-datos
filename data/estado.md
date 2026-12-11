@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-11 11:03 UTC
+Última ejecución: 2026-12-11 11:28 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@
 | cultura — Cultura: biblioteques públiques (DadesBib), equipaments, entitats, arxius, llibreries, Programa.cat i agenda cultural | — | — | — | anual |
 | medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | — | — | — | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
-| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | — | — | — | setmanal/anual |
+| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-11 11:26 | 2026-12-11 11:26 | setmanal/anual |
 | carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | — | — | — | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | — | — | — | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
@@ -79,53 +79,10 @@
 
 ## Detalle de la última ejecución
 
-### turisme: avís (842 s)
+### energia: ok (119 s)
 
 ```
-INE 2074 Hoteles: viajeros y pernoctaciones por CCAA y provincias: 18 series
-INE 2066 Hoteles: establecimientos, plazas, ocupación y personal por CCAA y provincias: 21 series
-INE 2065 Hoteles: estancia media por CCAA y provincias: 3 series
-INE 2069 Hoteles: procedencia de los viajeros por provincia: 280 series
-INE 2039 Hoteles: viajeros y pernoctaciones por zonas turísticas: 8 series
-INE 2013 Hoteles: plazas y ocupación por zonas turísticas: 14 series
-INE 2040 Hoteles: estancia media por zonas turísticas: 2 series
-INE 2078 Hoteles: viajeros y pernoctaciones por puntos turísticos: 248 series
-INE 75197 Hoteles: viajeros y pernoctaciones por puntos turísticos (base nueva): 248 series
-INE 2076 Hoteles: plazas y ocupación por puntos turísticos: 579 series
-INE 75198 Hoteles: plazas y ocupación por puntos turísticos (base nueva): 579 series
-INE 2077 Hoteles: estancia media por puntos turísticos: 62 series
-INE 2059 ADR por CCAA y provincias: 6 series
-INE 2057 RevPAR por CCAA y provincias: 6 series
-INE 46297 ADR por zonas turísticas: 4 series
-INE 46300 RevPAR por zonas turísticas: 4 series
-INE 46298 ADR por puntos turísticos: 212 series
-INE 46301 RevPAR por puntos turísticos: 212 series
-INE 2062 Campings: viajeros y pernoctaciones por provincias: 4 series
-INE 2064 Campings: parcelas, ocupación y personal por provincias: 7 series
-INE 2068 Campings: estancia media por provincias: 1 series
-INE 2047 Campings: viajeros y pernoctaciones por zonas turísticas: 8 series
-INE 2084 Campings: viajeros y pernoctaciones por puntos turísticos: 148 series
-INE 75194 Campings: viajeros y pernoctaciones por puntos turísticos (base nueva): 148 series
-INE 2085 Campings: plazas y ocupación por puntos turísticos: 259 series
-INE 75196 Campings: plazas y ocupación por puntos turísticos (base nueva): 259 series
-INE 2063 Apartamentos: viajeros y pernoctaciones por provincias: 4 series
-INE 2072 Apartamentos: plazas, ocupación y personal por provincias: 6 series
-INE 2061 Apartamentos: estancia media por provincias: 1 series
-INE 2073 Turismo rural: viajeros y pernoctaciones por provincias: 4 series
-INE 2070 Turismo rural: plazas, ocupación y personal por provincias: 6 series
-INE 2067 Turismo rural: estancia media por provincias: 1 series
-INE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series
-INE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series
-INE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series
-INE 24745 EGATUR: partidas de gasto por CCAA: 32 series
-INE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series
-INE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series
-INE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series
-Xifra: només Girona
-Telefonía móvil rec (52048): ERROR HTTPError: 500 Server Error: Internal Server Error for url: https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/52048.csv
-Telefonía móvil int (53464): ERROR HTTPError: 500 Server Error: Internal Server Error for url: https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/53464.csv
-Viviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']
-Viviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']
-2nmt-74sj → ieet_comarques.csv: 790 files
-83qv-sib8 → platges.csv: 597 files
+certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28
+recarga: 2359 puntos
+cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)
 ```
