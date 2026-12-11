@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-11 11:54 UTC
+Última ejecución: 2026-12-11 12:37 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@
 | transferencias — DGT, transferències de vehicles (segona mà) | — | — | — | mensual |
 | aena — Aena, passatgers de l'aeroport | — | — | — | mensual |
 | eleccions — Generalitat, processos electorals | — | — | — | per elecció |
-| mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | error | — | 2026-12-11 11:39 | per elecció |
+| mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | ok | 2026-12-11 12:10 | 2026-12-11 12:10 | per elecció |
 | vehicles — DGT, parc de vehicles per municipi | ok | 2026-12-10 15:20 | 2026-12-10 15:20 | anual |
 | aeat — Agencia Tributaria, IRPF per municipis | avís | — | 2026-12-10 08:15 | anual |
 | anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | ok | 2026-12-10 09:28 | 2026-12-10 09:28 | anual |
@@ -38,7 +38,7 @@
 | interior — Ministerio del Interior, Balance de Criminalidad | ok | 2026-12-10 14:46 | 2026-12-10 14:46 | trimestral |
 | condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | ok | 2026-12-10 14:47 | 2026-12-10 14:47 | anual |
 | comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
-| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | avís | — | 2026-12-11 11:39 | mensual |
+| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | avís | — | 2026-12-11 12:21 | mensual |
 | cadastre — Catastro, estadístiques per municipi i districte censal | avís | — | 2026-12-10 15:24 | anual |
 | habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
@@ -79,24 +79,49 @@
 
 ## Detalle de la última ejecución
 
-### mapaelectoral: error (7 s)
+### mapaelectoral: ok (625 s)
 
 ```
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 287, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/mapaelectoral.py", line 213, in ejecutar
-    mun = _llegeix("municipios.csv")
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/mapaelectoral.py", line 99, in _llegeix
-    df = pd.read_csv(io.BytesIO(get(BASE + nom, timeout=600).content), dtype={"mun_code": str, "tract_code": str}, low_memory=False)
-                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://mapaelectoral.es/generales-2026/descargas/municipios.csv
-
+G20041: 206609 filas de votos, zonas {'SE': 34661, 'MU': 8105}
+G20081: 243742 filas de votos, zonas {'SE': 35585, 'MU': 8107}
+G20111: 238647 filas de votos, zonas {'SE': 35957, 'MU': 8112}
+G20151: 291418 filas de votos, zonas {'SE': 36216, 'MU': 8121}
+G20161: 278489 filas de votos, zonas {'SE': 36192, 'MU': 8123}
+G20191: 284288 filas de votos, zonas {'SE': 36315, 'MU': 8130}
+G20192: 350814 filas de votos, zonas {'SE': 36299, 'MU': 8131}
+G20231: 281391 filas de votos, zonas {'SE': 36459, 'MU': 8131}
+E20041: 197016 filas de votos, zonas {'SE': 34709, 'MU': 8105}
+E20091: 238064 filas de votos, zonas {'SE': 35544, 'MU': 8108}
+E20141: 325232 filas de votos, zonas {'SE': 36137, 'MU': 8115}
+E20191: 300851 filas de votos, zonas {'SE': 36296, 'MU': 8130}
+E20241: 281851 filas de votos, zonas {'SE': 36490, 'MU': 8131}
+M20071: 23030 filas de votos, zonas {'MU': 8074}
+M20111: 188555 filas de votos, zonas {'SE': 35922, 'MU': 8079}
+M20151: 211596 filas de votos, zonas {'SE': 36200, 'MU': 8088}
+M20191: 215338 filas de votos, zonas {'SE': 36291, 'MU': 8121}
+M20231: 210773 filas de votos, zonas {'SE': 36415, 'MU': 8086}
+G19771: 39980 filas de votos, zonas {'MU': 7984}
+G19791: 40455 filas de votos, zonas {'MU': 7994}
+G19821: 46591 filas de votos, zonas {'MU': 7906}
+G19861: 41267 filas de votos, zonas {'MU': 8038}
+G19891: 41839 filas de votos, zonas {'MU': 8060}
+G19931: 41208 filas de votos, zonas {'MU': 8082}
+G19961: 34158 filas de votos, zonas {'MU': 8090}
+G20001: 36259 filas de votos, zonas {'MU': 8102}
+E19871: 49356 filas de votos, zonas {'MU': 8054}
+E19891: 47792 filas de votos, zonas {'MU': 8057}
+E19941: 45635 filas de votos, zonas {'MU': 8087}
+E19991: 43342 filas de votos, zonas {'MU': 8097}
+M19791: 16874 filas de votos, zonas {'MU': 7644}
+M19831: 18368 filas de votos, zonas {'MU': 7760}
+M19871: 20292 filas de votos, zonas {'MU': 7941}
+M19911: 21461 filas de votos, zonas {'MU': 8025}
+M19951: 21318 filas de votos, zonas {'MU': 8044}
+M19991: 21663 filas de votos, zonas {'MU': 8031}
+M20031: 22109 filas de votos, zonas {'MU': 8067}
 ```
 
-### turisme: avís (846 s)
+### turisme: avís (1002 s)
 
 ```
 INE 2074 Hoteles: viajeros y pernoctaciones por CCAA y provincias: 18 series
@@ -139,7 +164,9 @@ INE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series
 INE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series
 INE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series
 Xifra: només Girona
+Telefonía móvil rec (52048): grupos [(111342, 'Concepto turístico'), (111344, 'País de residencia'), (111343, 'Municipio de destino')]
 Telefonía móvil rec (52048): ERROR StopIteration: 
+Telefonía móvil int (53464): grupos [(111554, 'Concepto turístico'), (111555, 'CCAA y provincia de origen'), (111556, 'Municipio de destino')]
 Telefonía móvil int (53464): ERROR StopIteration: 
 Viviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']
 Viviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']

@@ -171,13 +171,13 @@
   "resum": "anys 2010-2025 (avanç); 6336 ajuntaments el 2025, 4865 amb taxa d'escombraries"
  },
  "mapaelectoral": {
-  "estat": "error",
-  "intent": "2026-12-11T11:39:50Z",
-  "ok": null,
-  "falla": 1,
-  "falla_des": "2026-12-11T11:39:50Z",
-  "durada": 7,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 287, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/mapaelectoral.py\", line 213, in ejecutar\n    mun = _llegeix(\"municipios.csv\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/mapaelectoral.py\", line 99, in _llegeix\n    df = pd.read_csv(io.BytesIO(get(BASE + nom, timeout=600).content), dtype={\"mun_code\": str, \"tract_code\": str}, low_memory=False)\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://mapaelectoral.es/generales-2026/descargas/municipios.csv\n"
+  "estat": "ok",
+  "intent": "2026-12-11T12:10:41Z",
+  "ok": "2026-12-11T12:10:41Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 625,
+  "resum": "709, 'MU': 8105}\nE20091: 238064 filas de votos, zonas {'SE': 35544, 'MU': 8108}\nE20141: 325232 filas de votos, zonas {'SE': 36137, 'MU': 8115}\nE20191: 300851 filas de votos, zonas {'SE': 36296, 'MU': 8130}\nE20241: 281851 filas de votos, zonas {'SE': 36490, 'MU': 8131}\nM20071: 23030 filas de votos, zonas {'MU': 8074}\nM20111: 188555 filas de votos, zonas {'SE': 35922, 'MU': 8079}\nM20151: 211596 filas de votos, zonas {'SE': 36200, 'MU': 8088}\nM20191: 215338 filas de votos, zonas {'SE': 36291, 'MU': 8121}\nM20231: 210773 filas de votos, zonas {'SE': 36415, 'MU': 8086}\nG19771: 39980 filas de votos, zonas {'MU': 7984}\nG19791: 40455 filas de votos, zonas {'MU': 7994}\nG19821: 46591 filas de votos, zonas {'MU': 7906}\nG19861: 41267 filas de votos, zonas {'MU': 8038}\nG19891: 41839 filas de votos, zonas {'MU': 8060}\nG19931: 41208 filas de votos, zonas {'MU': 8082}\nG19961: 34158 filas de votos, zonas {'MU': 8090}\nG20001: 36259 filas de votos, zonas {'MU': 8102}\nE19871: 49356 filas de votos, zonas {'MU': 8054}\nE19891: 47792 filas de votos, zonas {'MU': 8057}\nE19941: 45635 filas de votos, zonas {'MU': 8087}\nE19991: 43342 filas de votos, zonas {'MU': 8097}\nM19791: 16874 filas de votos, zonas {'MU': 7644}\nM19831: 18368 filas de votos, zonas {'MU': 7760}\nM19871: 20292 filas de votos, zonas {'MU': 7941}\nM19911: 21461 filas de votos, zonas {'MU': 8025}\nM19951: 21318 filas de votos, zonas {'MU': 8044}\nM19991: 21663 filas de votos, zonas {'MU': 8031}\nM20031: 22109 filas de votos, zonas {'MU': 8067}"
  },
  "mitma": {
   "estat": "ok",
@@ -253,12 +253,12 @@
  },
  "turisme": {
   "estat": "avís",
-  "intent": "2026-12-11T11:39:57Z",
+  "intent": "2026-12-11T12:21:06Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-11T10:49:57Z",
-  "durada": 846,
-  "resum": "es\nINE 2070 Turismo rural: plazas, ocupación y personal por provincias: 6 series\nINE 2067 Turismo rural: estancia media por provincias: 1 series\nINE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series\nINE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series\nINE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series\nINE 24745 EGATUR: partidas de gasto por CCAA: 32 series\nINE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series\nINE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series\nINE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series\nXifra: només Girona\nTelefonía móvil rec (52048): ERROR StopIteration: \nTelefonía móvil int (53464): ERROR StopIteration: \nViviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\nViviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\n2nmt-74sj → ieet_comarques.csv: 790 files\n83qv-sib8 → platges.csv: 597 files"
+  "durada": 1002,
+  "resum": "jamientos turísticos y de corta estancia (anual): 9 series\nINE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series\nINE 24745 EGATUR: partidas de gasto por CCAA: 32 series\nINE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series\nINE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series\nINE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series\nXifra: només Girona\nTelefonía móvil rec (52048): grupos [(111342, 'Concepto turístico'), (111344, 'País de residencia'), (111343, 'Municipio de destino')]\nTelefonía móvil rec (52048): ERROR StopIteration: \nTelefonía móvil int (53464): grupos [(111554, 'Concepto turístico'), (111555, 'CCAA y provincia de origen'), (111556, 'Municipio de destino')]\nTelefonía móvil int (53464): ERROR StopIteration: \nViviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\nViviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\n2nmt-74sj → ieet_comarques.csv: 790 files\n83qv-sib8 → platges.csv: 597 files"
  },
  "urbans": {
   "estat": "avís",
