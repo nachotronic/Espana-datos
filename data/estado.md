@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-11 08:45 UTC
+Última ejecución: 2026-12-11 09:36 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@
 | ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | ok | 2026-12-10 14:53 | 2026-12-10 14:53 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | — | — | — | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-10 14:27 | 2026-12-10 14:27 | mensual |
-| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-11 08:45 | 2026-12-11 08:45 | anual |
+| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-11 09:36 | 2026-12-11 09:36 | anual |
 | banca — Banco de España (crèdits i dipòsits per província) i Banc Central Europeu (Euríbor) | ok | 2026-12-10 14:41 | 2026-12-10 14:41 | trimestral/mensual |
 | pensions — Seguridad Social: pensions contributives en vigor per província, classe, sexe i import | ok | 2026-12-10 14:29 | 2026-12-10 14:29 | mensual |
 | hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | ok | 2026-12-10 15:20 | 2026-12-10 15:20 | anual |
@@ -75,10 +75,11 @@
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | — | — | — | mensual/trimestral/semestral |
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
 | placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
+| antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 
 ## Detalle de la última ejecución
 
-### eurostat: ok (10 s)
+### eurostat: ok (38 s)
 
 ```
 nama_10r_3gdp: 94326 filas, 1346 regiones, 2000–2024
