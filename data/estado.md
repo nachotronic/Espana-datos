@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-11 09:36 UTC
+Última ejecución: 2026-12-11 11:03 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@
 | interior — Ministerio del Interior, Balance de Criminalidad | ok | 2026-12-10 14:46 | 2026-12-10 14:46 | trimestral |
 | condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | ok | 2026-12-10 14:47 | 2026-12-10 14:47 | anual |
 | comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
-| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | — | — | — | mensual |
+| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | avís | — | 2026-12-11 10:49 | mensual |
 | cadastre — Catastro, estadístiques per municipi i districte censal | avís | — | 2026-12-10 15:24 | anual |
 | habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
@@ -79,12 +79,53 @@
 
 ## Detalle de la última ejecución
 
-### eurostat: ok (38 s)
+### turisme: avís (842 s)
 
 ```
-nama_10r_3gdp: 94326 filas, 1346 regiones, 2000–2024
-nama_10r_3gva: 1518 filas, 6 regiones, 2000–2024
-nama_10r_3empers: 1518 filas, 6 regiones, 2000–2024
-tour_occ_nin3: 17055 filas, 1312 regiones, 2020–2025
-demo_r_gind3: 201056 filas, 1619 regiones, 2000–2026
+INE 2074 Hoteles: viajeros y pernoctaciones por CCAA y provincias: 18 series
+INE 2066 Hoteles: establecimientos, plazas, ocupación y personal por CCAA y provincias: 21 series
+INE 2065 Hoteles: estancia media por CCAA y provincias: 3 series
+INE 2069 Hoteles: procedencia de los viajeros por provincia: 280 series
+INE 2039 Hoteles: viajeros y pernoctaciones por zonas turísticas: 8 series
+INE 2013 Hoteles: plazas y ocupación por zonas turísticas: 14 series
+INE 2040 Hoteles: estancia media por zonas turísticas: 2 series
+INE 2078 Hoteles: viajeros y pernoctaciones por puntos turísticos: 248 series
+INE 75197 Hoteles: viajeros y pernoctaciones por puntos turísticos (base nueva): 248 series
+INE 2076 Hoteles: plazas y ocupación por puntos turísticos: 579 series
+INE 75198 Hoteles: plazas y ocupación por puntos turísticos (base nueva): 579 series
+INE 2077 Hoteles: estancia media por puntos turísticos: 62 series
+INE 2059 ADR por CCAA y provincias: 6 series
+INE 2057 RevPAR por CCAA y provincias: 6 series
+INE 46297 ADR por zonas turísticas: 4 series
+INE 46300 RevPAR por zonas turísticas: 4 series
+INE 46298 ADR por puntos turísticos: 212 series
+INE 46301 RevPAR por puntos turísticos: 212 series
+INE 2062 Campings: viajeros y pernoctaciones por provincias: 4 series
+INE 2064 Campings: parcelas, ocupación y personal por provincias: 7 series
+INE 2068 Campings: estancia media por provincias: 1 series
+INE 2047 Campings: viajeros y pernoctaciones por zonas turísticas: 8 series
+INE 2084 Campings: viajeros y pernoctaciones por puntos turísticos: 148 series
+INE 75194 Campings: viajeros y pernoctaciones por puntos turísticos (base nueva): 148 series
+INE 2085 Campings: plazas y ocupación por puntos turísticos: 259 series
+INE 75196 Campings: plazas y ocupación por puntos turísticos (base nueva): 259 series
+INE 2063 Apartamentos: viajeros y pernoctaciones por provincias: 4 series
+INE 2072 Apartamentos: plazas, ocupación y personal por provincias: 6 series
+INE 2061 Apartamentos: estancia media por provincias: 1 series
+INE 2073 Turismo rural: viajeros y pernoctaciones por provincias: 4 series
+INE 2070 Turismo rural: plazas, ocupación y personal por provincias: 6 series
+INE 2067 Turismo rural: estancia media por provincias: 1 series
+INE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series
+INE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series
+INE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series
+INE 24745 EGATUR: partidas de gasto por CCAA: 32 series
+INE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series
+INE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series
+INE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series
+Xifra: només Girona
+Telefonía móvil rec (52048): ERROR HTTPError: 500 Server Error: Internal Server Error for url: https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/52048.csv
+Telefonía móvil int (53464): ERROR HTTPError: 500 Server Error: Internal Server Error for url: https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/53464.csv
+Viviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']
+Viviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']
+2nmt-74sj → ieet_comarques.csv: 790 files
+83qv-sib8 → platges.csv: 597 files
 ```
