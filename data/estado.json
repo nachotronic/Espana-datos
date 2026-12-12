@@ -9,13 +9,13 @@
   "resum": "2022: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?\n2023: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?\n2024: ERROR MissingSchema: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?"
  },
  "aeat_vivienda": {
-  "estat": "avís",
-  "intent": "2026-12-12T08:32:05Z",
-  "ok": null,
-  "falla": 1,
-  "falla_des": "2026-12-12T08:32:05Z",
-  "durada": 6,
-  "resum": "2023: ERROR sin enlace a la tabla municipal"
+  "estat": "ok",
+  "intent": "2026-12-12T08:44:10Z",
+  "ok": "2026-12-12T08:44:10Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 18,
+  "resum": "2023: 405 municipios (jrubik398550fc8595f66d9764a92a177519b0c947b77.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %\n2024: 408 municipios (jrubikf51e805519b77c14638914bf8be47b12345122c36.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %\n2025: sin publicar (HTTPError: 404 Client Error: Not Found for url: https://sede.agenciatributaria.gob.es/AEAT/)\n813 filas en el ámbito"
  },
  "anuari_aeat": {
   "estat": "ok",
