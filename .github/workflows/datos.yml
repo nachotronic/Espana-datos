@@ -29,7 +29,7 @@ concurrency:
 env:
   AMBITO: "todas"
   # Primera versión: solo fuentes estatales
-  FUENTES_ES: "territorio geometria padro ine mitma tributs anuari_aeat conjuntura urbans provincia imv pensions demografia eurostat banca notariado exportacions interior condemnats cgpj liquidacions ine_cens hospitals vehicles dgt cadastre energia mapaelectoral turisme"
+  FUENTES_ES: "territorio geometria padro ine mitma tributs anuari_aeat conjuntura urbans provincia imv pensions demografia eurostat banca notariado exportacions interior condemnats cgpj liquidacions ine_cens hospitals vehicles dgt cadastre energia mapaelectoral turisme aeat_vivienda"
 
 jobs:
   actualizar:
