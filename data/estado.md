@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-11 20:07 UTC
+Última ejecución: 2026-12-12 08:32 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -76,16 +76,12 @@
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
 | placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
+| aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | avís | — | 2026-12-12 08:32 | anual |
 
 ## Detalle de la última ejecución
 
-### condemnats: avís (138 s)
+### aeat_vivienda: avís (6 s)
 
 ```
-INE condenados: 6201 filas (2013-2025), origen 5512, tipos 61
-INE población 56947: 915840 filas, 2002-07-2025-07
-Interior detenciones: 44096 filas (2010-2025), países 52
-
-Ficheros restaurados (habrían perdido más de la mitad):
-data/processed/condemnats/detinguts_pais.csv: 111 KB -> 23 KB, restaurat
+2023: ERROR sin enlace a la tabla municipal
 ```
