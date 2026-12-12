@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-12 08:44 UTC
+Última ejecución: 2026-12-12 10:51 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -77,14 +77,28 @@
 | placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
+| afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
 
 ## Detalle de la última ejecución
 
-### aeat_vivienda: ok (18 s)
+### afiliats_ss: ok (57 s)
 
 ```
-2023: 405 municipios (jrubik398550fc8595f66d9764a92a177519b0c947b77.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %
-2024: 408 municipios (jrubikf51e805519b77c14638914bf8be47b12345122c36.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %
-2025: sin publicar (HTTPError: 404 Client Error: Not Found for url: https://sede.agenciatributaria.gob.es/AEAT/)
-813 filas en el ámbito
+34 ficheros municipales en la web
+2026-10: 8125 municipios
+2026-09: 8126 municipios
+2026-08: 8124 municipios
+2026-07: 8125 municipios
+2026-06: 8120 municipios
+2026-05: 8113 municipios
+2026-04: 8111 municipios
+2026-03: 8107 municipios
+2026-02: 8110 municipios
+2026-01: 8109 municipios
+2025-12: 8112 municipios
+2025-11: 8114 municipios
+2025-10: 8116 municipios
+2024-12: 8111 municipios
+14 meses guardados (2024-12 a 2026-10), 113623 filas
+sectores 2026-10: 8170 municipios
 ```
