@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 09:36 UTC
+Última ejecución: 2026-12-14 10:04 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,14 +78,14 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 09:35 | 2026-12-14 09:35 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 09:57 | 2026-12-14 09:57 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: ok (50 s)
+### centres_es: ok (432 s)
 
 ```
-26652 centros, 2985 municipios, 2467 sin municipio
+26652 centros, 3162 municipios, 7 sin municipio
 01: 2 centros de otra provincia (descartados)
 01: 0 centros
 columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO']
@@ -190,5 +190,6 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 51: 45 centros
 52: 2 centros de otra provincia (descartados)
 52: 40 centros
-sin municipio (muestra): San Pedro Alcántara, Campanillas, Montcada Centre, Aguadulce, Palmar (el) o Lugar de Don Juan, La Cuesta, Torre del Mar, Tafira, Sa Vileta, Corró d'Avall, Estación, Las Lagunas, Quinto, Montornès Centre, Cabezo de Torres, Vecindario, Taco, La Cañada de San Urbano, Centre, Gabia Grande, Churriana, Los Dolores, Puente Tocinos, San Isidro, Tamaraceite, Las Norias, Alberca de las Torres, Mutilva/Mutiloa, Sarriguren, Torreforta
+1236 fichas consultadas para localidades que no son municipios
+sin municipio (muestra): Noáin, Imárcoain
 ```

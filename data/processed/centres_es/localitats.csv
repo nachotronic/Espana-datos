@@ -1,0 +1,1237 @@
+p,localidad,ine,municipio
+02,Agramón,02037,Hellín
+02,Aguas Nuevas,02003,Albacete
+02,El Salobral,02003,Albacete
+02,Isso,02037,Hellín
+02,La Felipa,02029,Chinchilla de Monte-Aragón
+02,Nava Campaña,02037,Hellín
+02,Santa Ana,02003,Albacete
+02,Tazona,02072,Socovos
+04,Aguadulce,04079,Roquetas de Mar
+04,Balerma,04902,"Ejido, El"
+04,Cabo de Gata,04013,Almería
+04,Campillo del Moro,04079,Roquetas de Mar
+04,Campohermoso,04066,Níjar
+04,Cela,04061,Lúcar
+04,Congo-Canal,04102,Vícar
+04,Cortijos de Marín,04079,Roquetas de Mar
+04,Cuevas de los Medinas,04013,Almería
+04,El Alquián,04013,Almería
+04,El Barranquete,04066,Níjar
+04,El Convoy,04075,Pulpí
+04,El Llano de Don Antonio,04032,Carboneras
+04,El Parador de las Hortichuelas,04079,Roquetas de Mar
+04,El Solanillo,04079,Roquetas de Mar
+04,El Viso,04066,Níjar
+04,Ensenada San Miguel,04902,"Ejido, El"
+04,Guazamara,04035,Cuevas del Almanzora
+04,La Alfoquia,04103,Zurgena
+04,La Alquería,04003,Adra
+04,La Cañada de San Urbano,04013,Almería
+04,La Curva,04003,Adra
+04,La Fuente,04075,Pulpí
+04,La Gangosa,04102,Vícar
+04,Las Cabañuelas,04102,Vícar
+04,Las Cuatro Higueras,04003,Adra
+04,Las Marinas,04079,Roquetas de Mar
+04,Las Norias,04902,"Ejido, El"
+04,Matagorda,04902,"Ejido, El"
+04,Palomares,04035,Cuevas del Almanzora
+04,Pampanico,04902,"Ejido, El"
+04,Pueblo Blanco,04066,Níjar
+04,Puente del Río,04003,Adra
+04,Pujaire,04066,Níjar
+04,Retamar,04013,Almería
+04,Ruescas,04066,Níjar
+04,San Agustín,04902,"Ejido, El"
+04,San Francisco,04053,Huércal-Overa
+04,San José,04066,Níjar
+04,Tarambana,04902,"Ejido, El"
+04,Topares,04098,Vélez-Blanco
+04,Venta del Viso,04903,"Mojonera, La"
+04,Villaricos,04035,Cuevas del Almanzora
+05,Aldea del Rey Niño,05019,Ávila
+07,Alqueria Blanca,07057,Santanyí
+07,Badia Gran,07031,Llucmajor
+07,Biniamar,07058,Selva
+07,Ca'n Picafort,07055,Santa Margalida
+07,Caimari,07058,Selva
+07,Cala Millor,07062,Son Servera
+07,Cala Ratjada,07014,Capdepera
+07,Cala d'Or,07057,Santanyí
+07,Calonge,07057,Santanyí
+07,Can Pastilla,07040,Palma
+07,Cas Concos des Cavaller,07022,Felanitx
+07,Castell de Bendinat,07011,Calvià
+07,Colònia de Sant Jordi,07059,"Salines, Ses"
+07,Colònia de Sant Pere,07006,Artà
+07,El Port,07061,Sóller
+07,El Toro,07011,Calvià
+07,Es Capdellà,07011,Calvià
+07,Es Coll de'n Rabassa,07040,Palma
+07,Es Pil.larí,07040,Palma
+07,Es Puig d'en Valls,07054,Santa Eulària des Riu
+07,Es Secar de la Real,07040,Palma
+07,Establiments,07040,Palma
+07,Fornells,07037,"Mercadal, Es"
+07,Genova,07040,Palma
+07,Jesús,07054,Santa Eulària des Riu
+07,L'Horta,07061,Sóller
+07,Llombards,07057,Santanyí
+07,Lluc,07019,Escorca
+07,Magaluf,07011,Calvià
+07,Maioris Decima,07031,Llucmajor
+07,Marratxinet,07036,Marratxí
+07,Moscari,07058,Selva
+07,Palmanova,07011,Calvià
+07,Palmanyola,07010,Bunyola
+07,Peguera,07011,Calvià
+07,Pilar de la Mola,07024,Formentera
+07,Pla de na Tesa,07036,Marratxí
+07,Portals Nous,07011,Calvià
+07,Porto Cristo,07033,Manacor
+07,Portocolom,07022,Felanitx
+07,Puig de Ros,07031,Llucmajor
+07,Pòrtol,07036,Marratxí
+07,S'Aranjassa,07040,Palma
+07,S'Arenal,07031,Llucmajor
+07,S'Arracó,07005,Andratx
+07,S'Horta,07022,Felanitx
+07,S'Illot-Cala Morlanda,07033,Manacor
+07,Sa Cabaneta,07036,Marratxí
+07,Sa Casa Blanca,07040,Palma
+07,Sa Coma,07051,Sant Llorenç des Cardassar
+07,Sa Creu Vermella,07040,Palma
+07,Sa Indioteria,07040,Palma
+07,Sa Porrassa,07011,Calvià
+07,Sa Torre,07031,Llucmajor
+07,Sa Vileta,07040,Palma
+07,Sant Agustí des Vedra,07048,Sant Josep de sa Talaia
+07,Sant Carles de Peralta,07054,Santa Eulària des Riu
+07,Sant Climent,07032,Maó
+07,Sant Ferran de ses Roques,07024,Formentera
+07,Sant Jordi,07040,Palma
+07,Sant Llorenç de Balàfia,07050,Sant Joan de Labritja
+07,Sant Mateu d'Eubarca,07046,Sant Antoni de Portmany
+07,Sant Miquel de Balansat,07050,Sant Joan de Labritja
+07,Sant Rafel,07046,Sant Antoni de Portmany
+07,Santa Agnès de Corona,07046,Sant Antoni de Portmany
+07,Santa Gertrudis de Fruitera,07054,Santa Eulària des Riu
+07,Santa Ponça,07011,Calvià
+07,Son Carrió,07051,Sant Llorenç des Cardassar
+07,Son Ferrer,07011,Calvià
+07,Son Macià,07033,Manacor
+07,Son Sardina,07040,Palma
+07,Son Verí Nou,07031,Llucmajor
+08,Almeda Mercader,08073,Cornellà de Llobregat
+08,Barri del Remei-Castell,08230,Premià de Dalt
+08,Barriada Nova,08041,Canovelles
+08,Bassacs,08092,Gironella
+08,Bellaterra,08266,Cerdanyola del Vallès
+08,Bellavista,08086,"Franqueses del Vallès, Les"
+08,Bellulla,08041,Canovelles
+08,Borras,08053,Castellbell i el Vilar
+08,Cabrianes,08191,Sallent
+08,Can Castells,08041,Canovelles
+08,Can Diviu,08041,Canovelles
+08,Can Sant Joan,08125,Montcada i Reixac
+08,Canaletes,08028,Cabrera d'Anoia
+08,Centre,08295,Vallirana
+08,Colònia Güell,08244,Santa Coloma de Cervelló
+08,Corró d'Avall,08086,"Franqueses del Vallès, Les"
+08,El Gurri,08278,Taradell
+08,El Rieral,08248,Santa Eulàlia de Ronçana
+08,Guardiola,08085,Font-rubí
+08,L'Esquerda,08116,"Masies de Roda, Les"
+08,La Batllòria,08202,Sant Celoni
+08,La Beguda Alta,08119,Masquefa
+08,La Coromina,08047,Cardona
+08,La Floresta,08205,Sant Cugat del Vallès
+08,La Gleva,08117,"Masies de Voltregà, Les"
+08,La Múnia,08065,Castellví de la Marca
+08,La Ràpita,08251,Santa Margarida i els Monjos
+08,La Sagrera,08248,Santa Eulàlia de Ronçana
+08,La Serra,08041,Canovelles
+08,La Torre Alta,08286,"Torre de Claramunt, La"
+08,La Torreta,08181,"Roca del Vallès, La"
+08,Lavern,08273,Subirats
+08,Lavit,08287,Torrelavit
+08,Les Fonts,08238,Sant Quirze del Vallès
+08,Les Roquetes,08231,Sant Pere de Ribes
+08,Maians,08059,Castellfollit del Boix
+08,Mas Rampinyo,08125,Montcada i Reixac
+08,Mira-Sol,08205,Sant Cugat del Vallès
+08,Moja,08145,Olèrdola
+08,Monestir,08127,Monistrol de Montserrat
+08,Montcada Centre,08125,Montcada i Reixac
+08,Montornès Centre,08136,Montornès del Vallès
+08,Nucli Antic,08230,Premià de Dalt
+08,Ordal,08273,Subirats
+08,Quintanas,08117,"Masies de Voltregà, Les"
+08,Rieral de Bigues,08023,Bigues i Riells del Fai
+08,Sanahuja,08041,Canovelles
+08,Sant Jordi,08268,Cercs
+08,Sant Marçal,08058,Castellet i la Gornal
+08,Sant Pau d'Ordal,08273,Subirats
+08,Sant Pere Molanta,08145,Olèrdola
+08,Sant Pere Sacarrera i Urbanització Font del Bosc,08122,Mediona
+08,Santa Agnès de Malanyanes,08181,"Roca del Vallès, La"
+08,Santa Anna-Tió,08230,Premià de Dalt
+08,Santa Eulàlia de Puig-Oriol,08109,Lluçà
+08,Valldoreix,08205,Sant Cugat del Vallès
+08,Valls de Torruella,08229,Sant Mateu de Bages
+08,Vilanova d'Espoia,08286,"Torre de Claramunt, La"
+08,Vinyoles,08117,"Masies de Voltregà, Les"
+09,Escalada,09905,Valle de Sedano
+09,La Aguilera,09018,Aranda de Duero
+09,Quincoces de Yuso,09908,Valle de Losa
+09,Quintana Martín Galíndez,09412,Valle de Tobalina
+09,Santibáñez-Zarzaguda,09902,Valle de Santibáñez
+09,Soncillo,09413,Valle de Valdebezana
+09,Treviño,09109,Condado de Treviño
+09,Villasana de Mena,09410,Valle de Mena
+11,Barrio Nuevo,11014,Conil de la Frontera
+11,Bonanza,11032,Sanlúcar de Barrameda
+11,Campamento,11033,San Roque
+11,Cortijillos,11008,"Barrios, Los"
+11,El Guijo,11006,Arcos de la Frontera
+11,El Pelayo,11004,Algeciras
+11,El Portal,11020,Jerez de la Frontera
+11,El Torno,11020,Jerez de la Frontera
+11,Estación Férrea,11033,San Roque
+11,Estella del Marqués,11020,Jerez de la Frontera
+11,Facinas,11035,Tarifa
+11,Gibalbín,11020,Jerez de la Frontera
+11,Guadacorte,11008,"Barrios, Los"
+11,Guadalcacín,11020,Jerez de la Frontera
+11,Guadiaro,11033,San Roque
+11,José Antonio,11020,Jerez de la Frontera
+11,Jédula,11006,Arcos de la Frontera
+11,La Algaida,11032,Sanlúcar de Barrameda
+11,La Barca de la Florida,11020,Jerez de la Frontera
+11,La Ina,11020,Jerez de la Frontera
+11,La Jara,11032,Sanlúcar de Barrameda
+11,La Muela,11039,Vejer de la Frontera
+11,Las Lomas,11039,Vejer de la Frontera
+11,Mesas de Asta,11020,Jerez de la Frontera
+11,Nueva Jarilla,11020,Jerez de la Frontera
+11,Palmones,11008,"Barrios, Los"
+11,Puente Mayorga,11033,San Roque
+11,Roche,11014,Conil de la Frontera
+11,Río San Pedro,11028,Puerto Real
+11,San Enrique,11033,San Roque
+11,San Isidro del Guadalete,11020,Jerez de la Frontera
+11,San Pablo de Buceite,11021,Jimena de la Frontera
+11,Tahivilla,11035,Tarifa
+11,Taraguilla,11033,San Roque
+11,Torre Melgarejo,11020,Jerez de la Frontera
+11,Torrecera,11020,Jerez de la Frontera
+11,Zahora,11007,Barbate
+13,Cinco Casas,13005,Alcázar de San Juan
+13,Cortijos de Arriba,13036,"Cortijos, Los"
+13,El Torno,13065,Porzuna
+13,Herrera de la Mancha,13053,Manzanares
+13,Las Casas,13034,Ciudad Real
+13,Pozo de la Serna,13010,Alhambra
+13,Valverde,13034,Ciudad Real
+14,Alameda del Obispo,14021,Córdoba
+14,Albendín,14007,Baena
+14,Alcolea,14021,Córdoba
+14,Algallarín,14001,Adamuz
+14,Castil de Campos,14055,Priego de Córdoba
+14,Cañada del Rabadán,14030,Fuente Palmera
+14,Cerro Muriano,14021,Córdoba
+14,Cordobilla,14056,Puente Genil
+14,El Arrecife,14017,"Carlota, La"
+14,El Higueral,14037,Iznájar
+14,El Higuerón,14021,Córdoba
+14,Jauja,14038,Lucena
+14,La Montiela,14060,Santaella
+14,La Ventilla,14030,Fuente Palmera
+14,Llano del Espinar,14019,Castro del Río
+14,Llanos de Don Juan,14058,Rute
+14,Los Mochos,14005,Almodóvar del Río
+14,Mesas del Guadalora,14036,Hornachuelos
+14,Monte Alto,14017,"Carlota, La"
+14,Navas del Selpillar,14038,Lucena
+14,Ochavillo del Río,14030,Fuente Palmera
+14,Palomar,14056,Puente Genil
+14,Peñalosa,14030,Fuente Palmera
+14,Quintana,14017,"Carlota, La"
+14,Santa Cruz,14021,Córdoba
+14,Silillos,14030,Fuente Palmera
+14,Sotogordo,14056,Puente Genil
+14,Ventorros de Balerma,14037,Iznájar
+14,Villalón,14030,Fuente Palmera
+14,Villar,14030,Fuente Palmera
+14,Villarrubia,14021,Córdoba
+16,Valera de Abajo,16903,"Valeras, Las"
+17,Creu de Palau,17079,Girona
+17,Domeny,17079,Girona
+17,El Mallol,17207,"Vall d'en Bas, La"
+17,Empuriabrava,17047,Castelló d'Empúries
+17,Esclanyà,17013,Begur
+17,L'Estartit,17199,Torroella de Montgrí
+17,La Canya,17208,"Vall de Bianya, La"
+17,La Pinya,17207,"Vall d'en Bas, La"
+17,Mata,17137,Porqueres
+17,Medinyà,17169,Sant Julià de Ramis
+17,Pont Major,17079,Girona
+17,Sant Cristòfol les Fonts,17114,Olot
+17,Sant Esteve de Guialbes,17218,Vilademuls
+17,Vila-Roja,17079,Girona
+17,Vulpellac,17902,Forallac
+18,Almontaras,18046,Castril
+18,Alomartes,18102,Íllora
+18,Ambroz,18911,Vegas del Genil
+18,Barrio de la Vega,18134,Monachil
+18,Belicena,18911,Vegas del Genil
+18,Calahonda,18140,Motril
+18,Caleta-La Guardia,18173,Salobreña
+18,Campo Cámara,18053,Cortes de Baza
+18,Carchuna,18140,Motril
+18,Castell de Ferro,18093,Gualchos
+18,Cozvíjar,18908,Villamena
+18,El Chaparral,18003,Albolote
+18,El Jau,18175,Santa Fe
+18,El Margen,18056,Cúllar
+18,El Pozuelo,18006,Albuñol
+18,El Varadero,18140,Motril
+18,Escóznar,18102,Íllora
+18,Fuentes de Cesna,18012,Algarinejo
+18,Fátima,18046,Castril
+18,Gabia Chica,18905,"Gabias, Las"
+18,Gabia Grande,18905,"Gabias, Las"
+18,Guájar Faragüit,18906,"Guájares, Los"
+18,Híjar,18905,"Gabias, Las"
+18,La Herradura,18017,Almuñécar
+18,La Mamola,18162,Polopos
+18,La Palma,18122,Loja
+18,La Rábita,18006,Albuñol
+18,Lancha del Genil,18087,Granada
+18,Laroles,18903,Nevada
+18,Lobres,18173,Salobreña
+18,Los Tablones,18147,Órgiva
+18,Mecina Bombarón,18904,Alpujarra de la Sierra
+18,Mondújar,18119,Lecrín
+18,Moreda,18909,Morelábor
+18,Olivares,18132,Moclín
+18,Peñuelas,18115,Láchar
+18,Pitres,18901,"Taha, La"
+18,Puerto Lope,18132,Moclín
+18,Purchil,18911,Vegas del Genil
+18,Restábal,18902,"Valle, El"
+18,Riofrío,18122,Loja
+18,Talará,18119,Lecrín
+18,Tiena,18132,Moclín
+18,Tocón,18102,Íllora
+18,Venta Nueva,18100,Huétor Tájar
+18,Ventorros de San José,18122,Loja
+18,Zujaira,18158,Pinos Puente
+19,Caraquiz,19293,Uceda
+19,El Bosque del Henares,19220,Pioz
+19,El Coto,19071,"Casar, El"
+19,El Mapa,19105,Chiloeches
+19,Iriépal,19130,Guadalajara
+19,La Arboleda,19220,Pioz
+19,Los Arenales,19071,"Casar, El"
+19,Molina,19190,Molina de Aragón
+19,Señorío de Muriel,19280,Torrejón del Rey
+19,Valdeluz,19326,Yebes
+21,Bellavista,21002,Aljaraque
+21,Corrales,21002,Aljaraque
+21,El Repilado,21043,Jabugo
+21,El Rocío,21005,Almonte
+21,El Rompido,21021,Cartaya
+21,Isla del Moral,21010,Ayamonte
+21,La Antilla,21044,Lepe
+21,La Laguna del Portil,21060,Punta Umbría
+21,La Redondela,21042,Isla Cristina
+21,Mazagón,21050,Moguer
+21,Nuevo Portil,21021,Cartaya
+21,Pozo del Camino,21010,Ayamonte
+21,San Telmo,21025,Cortegana
+21,Tharsis,21006,Alosno
+21,Torre de la Higuera o Matalascañas,21005,Almonte
+22,Aineto,22199,Sabiñánigo
+22,Bolea,22904,"Sotonera, La"
+22,Candanchú,22006,Aisa
+22,Caneto,22113,"Fueva, La"
+22,Cerler,22054,Benasque
+22,Conchel,22158,Monzón
+22,Formigal,22204,Sallent de Gállego
+22,Frula,22023,Almuniente
+22,La Cartuja de Monegros,22213,Sariñena
+22,Paúles de Sarsa,22907,Aínsa-Sobrarbe
+22,Senegüé,22199,Sabiñánigo
+22,Tierrantona,22113,"Fueva, La"
+23,Aldeahermosa,23062,Montizón
+23,Arbuniel,23018,Cambil
+23,Campillo del Río,23085,Torreblascopedro
+23,Carchelejo,23901,Cárcheles
+23,Collejares,23073,Quesada
+23,Cortijos Nuevos,23081,Segura de la Sierra
+23,Coto-Rios,23904,Santiago-Pontones
+23,Donadío,23092,Úbeda
+23,Estación Linares-Baeza,23055,Linares
+23,Fuente Álamo,23002,Alcalá la Real
+23,La Bobadilla,23003,Alcaudete
+23,Las Casillas,23060,Martos
+23,Las Infantas,23050,Jaén
+23,Llanos del Sotillo,23005,Andújar
+23,Miraelrío,23094,Vilches
+23,Mogón,23095,Villacarrillo
+23,Monte Lope-Álvarez,23060,Martos
+23,Navas de Tolosa,23024,"Carolina, La"
+23,Noguerones,23003,Alcaudete
+23,Santa Ana,23002,Alcalá la Real
+23,Santiago de la Espada,23904,Santiago-Pontones
+23,Solana de Torralba,23092,Úbeda
+23,Solera,23044,Huelma
+23,Torrequebradilla,23903,Villatorres
+23,Vadillo Castril,23028,Cazorla
+23,Venta de los Santos,23062,Montizón
+23,Ventas del Carrizal,23026,Castillo de Locubín
+23,Villargordo,23903,Villatorres
+24,Almázcara,24057,Congosto
+24,Armellada,24173,Turcia
+24,Armunia,24089,León
+24,Azadinos,24163,Sariegos
+24,Caboalles de Abajo,24202,Villablino
+24,Canales-La Magdalena,24167,Soto y Amío
+24,Ciñera,24114,"Pola de Gordón, La"
+24,Columbrianos,24115,Ponferrada
+24,Dehesas,24115,Ponferrada
+24,Fuentes Nuevas,24115,Ponferrada
+24,Huergas de Babia,24029,Cabrillanes
+24,Jiménez de Jamuz,24154,Santa Elena de Jamuz
+24,La Baña,24067,Encinedo
+24,La Nora del Río,24003,Alija del Infantado
+24,La Virgen del Camino,24189,Valverde de la Virgen
+24,Las Ventas de Albares,24170,Torre del Bierzo
+24,Lorenzana,24061,Cuadros
+24,Matachana,24049,Castropodame
+24,Matarrosa del Sil,24169,Toreno
+24,Navatejera,24222,Villaquilambre
+24,Puente Almuhey,24183,Valderrueda
+24,Quilós,24030,Cacabelos
+24,Quintana de Rueda,24180,Valdepolo
+24,Quintanilla de Losada,24067,Encinedo
+24,Robles de la Valcueva,24098,Matallana de Torío
+24,Santibáñez de Porma,24175,Valdefresno
+24,Silván,24016,Benuza
+24,Toral de Merayo,24115,Ponferrada
+24,Tremor de Arriba,24083,Igüeña
+24,Trobajo del Camino,24142,San Andrés del Rabanedo
+24,Trobajo del Cerecedo,24089,León
+24,Veguellina de Órbigo,24223,Villarejo de Órbigo
+24,Villabalter,24142,San Andrés del Rabanedo
+24,Villacedré,24162,Santovenia de la Valdoncina
+24,Villager de Laciana,24202,Villablino
+24,Villaobispo de las Regueras,24222,Villaquilambre
+24,Villaseca de Laciana,24202,Villablino
+25,Alàs,25005,Alàs i Cerc
+25,Gimenells,25912,Gimenells i el Pla de la Font
+25,Isona,25115,Isona i Conca Dellà
+25,La Coma,25163,"Coma i la Pedra, La"
+25,Les Avellanes,25037,"Avellanes i Santa Linya, Les"
+25,Martinet,25139,Montellà i Martinet
+25,Montellà,25139,Montellà i Martinet
+25,Montferrer,25140,Montferrer i Castellbò
+25,Pla de la Font,25912,Gimenells i el Pla de la Font
+25,Prats,25175,Prats i Sansor
+25,Sant Martí de Maldà,25902,Sant Martí de Riucorb
+25,Vielha,25243,Vielha e Mijaran
+28,Arroyo Meaques,28115,Pozuelo de Alarcón
+28,Cerceda,28023,"Boalo, El"
+28,Ciudalcampo,28134,San Sebastián de los Reyes
+28,Cuelgamuros,28131,San Lorenzo de El Escorial
+28,El Bercial,28065,Getafe
+28,Fortuna,28074,Leganés
+28,La Marañosa,28132,San Martín de la Vega
+28,La Montaña,28013,Aranjuez
+28,Loranca,28058,Fuenlabrada
+28,Los Ángeles,28115,Pozuelo de Alarcón
+28,Mataelpino,28023,"Boalo, El"
+28,Matas-Pinar-Las Monte Rozas,28127,"Rozas de Madrid, Las"
+28,Serracines,28057,Fresno de Torote
+28,Villafranca del Castillo,28176,Villanueva de la Cañada
+29,Almayate Alto,29094,Vélez-Málaga
+29,Almayate Bajo,29094,Vélez-Málaga
+29,Arroyo de Coche,29011,Almogía
+29,Barranco de Zafra,29011,Almogía
+29,Barriada Estación,29012,Álora
+29,Benagalbón,29082,Rincón de la Victoria
+29,Benajarafe,29094,Vélez-Málaga
+29,Bobadilla,29015,Antequera
+29,Bobadilla-Estación,29015,Antequera
+29,Caleta de Vélez,29094,Vélez-Málaga
+29,Campanillas,29067,Málaga
+29,Cancelada,29051,Estepona
+29,Cartaojal,29015,Antequera
+29,Cañada del Real Tesoro,29046,Cortes de la Frontera
+29,Cerralba,29080,Pizarra
+29,Churriana,29067,Málaga
+29,El Romeral,29007,Alhaurín de la Torre
+29,Entrerríos,29070,Mijas
+29,Estación,29038,Cártama
+29,Estación de Salinas,29017,Archidona
+29,Gibralgalía,29038,Cártama
+29,La Alquería,29007,Alhaurín de la Torre
+29,La Cala del Moral,29082,Rincón de la Victoria
+29,Las Lagunas,29070,Mijas
+29,Maro,29075,Nerja
+29,Mellizas-Las Los Llanos,29012,Álora
+29,Nueva Andalucía,29069,Marbella
+29,Peñón-Zapata-Molina,29007,Alhaurín de la Torre
+29,San Pedro Alcántara,29069,Marbella
+29,Secadero,29041,Casares
+29,Torre de Benagalbón,29082,Rincón de la Victoria
+29,Torre del Mar,29094,Vélez-Málaga
+29,Triana,29094,Vélez-Málaga
+29,Valdés,29071,Moclinejo
+29,Zalea,29080,Pizarra
+30,Alberca de las Torres,30030,Murcia
+30,Albujón,30016,Cartagena
+30,Algaida,30009,Archena
+30,Algameca,30016,Cartagena
+30,Algezares,30030,Murcia
+30,Aljucer,30030,Murcia
+30,Almendricos,30024,Lorca
+30,Alquerías,30030,Murcia
+30,Alumbres,30016,Cartagena
+30,Archivel,30015,Caravaca de la Cruz
+30,Balsapintada,30021,Fuente Álamo de Murcia
+30,Balsicas,30037,Torre-Pacheco
+30,Barinas,30001,Abanilla
+30,Barqueros,30030,Murcia
+30,Barranco Molax,30002,Abarán
+30,Barranda,30015,Caravaca de la Cruz
+30,Barrio de Peral,30016,Cartagena
+30,Barrio de la Concepción,30016,Cartagena
+30,Beniaján,30030,Murcia
+30,Cabezo de Torres,30030,Murcia
+30,Cabildo (el) y la Campana,30024,Lorca
+30,Campano (Lo),30016,Cartagena
+30,Campillo,30024,Lorca
+30,Canteras,30016,Cartagena
+30,Casas Nuevas,30029,Mula
+30,Casas del Camino de Churra,30030,Murcia
+30,Casillas (lugar De) o Ermita de Buendía,30030,Murcia
+30,Cañada del Trigo,30022,Jumilla
+30,Churra,30030,Murcia
+30,Cobatillas,30030,Murcia
+30,Corvera,30030,Murcia
+30,Cuevas de Reyllo,30021,Fuente Álamo de Murcia
+30,Dolores,30037,Torre-Pacheco
+30,El Algar,30016,Cartagena
+30,El Cementerio,30024,Lorca
+30,El Llano,30027,Molina de Segura
+30,El Mirador,30035,San Javier
+30,El Puntal,30030,Murcia
+30,Era Alta,30030,Murcia
+30,Ermita de Patiño,30030,Murcia
+30,Ermita de Tallante,30016,Cartagena
+30,Ermita de los Carrascos,30024,Lorca
+30,Esparragal,30030,Murcia
+30,Estación Férrea,30011,Blanca
+30,Fenazar,30027,Molina de Segura
+30,Gea (Lo),30030,Murcia
+30,Guadalupe de Maciascoque,30030,Murcia
+30,Hoya del Campo,30002,Abarán
+30,Huerta de Llano de Brujas,30030,Murcia
+30,Huerta del Raal,30030,Murcia
+30,Ifre-Cañada de Gallego,30026,Mazarrón
+30,Isla Plana,30016,Cartagena
+30,Javalí Nuevo,30030,Murcia
+30,Javalí Viejo (O el Lugarico),30030,Murcia
+30,Jerónimos y Avileses,30030,Murcia
+30,Jimenado,30037,Torre-Pacheco
+30,La Aljorra,30016,Cartagena
+30,La Almudema,30015,Caravaca de la Cruz
+30,La Aparecida,30016,Cartagena
+30,La Arboleja,30030,Murcia
+30,La Asomada,30016,Cartagena
+30,La Copa,30012,Bullas
+30,La Hoya,30024,Lorca
+30,La Manga del Mar Menor,30016,Cartagena
+30,La Paca,30024,Lorca
+30,La Palma,30016,Cartagena
+30,La Puebla,30016,Cartagena
+30,La Raya,30030,Murcia
+30,La Tercia,30028,Moratalla
+30,La Ñora,30030,Murcia
+30,Las Librilleras,30024,Lorca
+30,Las Lomas,30016,Cartagena
+30,Las Palas,30021,Fuente Álamo de Murcia
+30,Leiva,30026,Mazarrón
+30,Llano del Beal,30016,Cartagena
+30,Lobosillo,30030,Murcia
+30,Los Barreros,30016,Cartagena
+30,Los Belones,30016,Cartagena
+30,Los Camachos,30016,Cartagena
+30,Los Cuarteros,30036,San Pedro del Pinatar
+30,Los Dolores,30016,Cartagena
+30,Los Gabatos,30016,Cartagena
+30,Los Garres,30030,Murcia
+30,Los Martínez del Puerto,30030,Murcia
+30,Los Mateos,30016,Cartagena
+30,Los Narejos,30902,"Alcázares, Los"
+30,Los Nietos,30016,Cartagena
+30,Los Ramos,30030,Murcia
+30,Los Torraos,30018,Ceutí
+30,Los Urrutias,30016,Cartagena
+30,Los Ventorrillos,30008,Alhama de Murcia
+30,Lébor Alto,30039,Totana
+30,Marchena,30024,Lorca
+30,Matanzas,30901,Santomera
+30,Miranda,30016,Cartagena
+30,Molinos Marfagones,30016,Cartagena
+30,Monteagudo,30030,Murcia
+30,Morata,30024,Lorca
+30,Nonduermas,30030,Murcia
+30,Palmar (el) o Lugar de Don Juan,30030,Murcia
+30,Paretón,30039,Totana
+30,Portmán,30041,"Unión, La"
+30,Pozo Estrecho,30016,Cartagena
+30,Puebla de Soto,30030,Murcia
+30,Puente Tocinos,30030,Murcia
+30,Purias,30024,Lorca
+30,Ribera de Molina,30027,Molina de Segura
+30,Rincón de Beniscornia,30030,Murcia
+30,Rincón de Seca,30030,Murcia
+30,Roche,30041,"Unión, La"
+30,Roldán,30037,Torre-Pacheco
+30,San Antonio Abad,30016,Cartagena
+30,San Bartolomé,30028,Moratalla
+30,San Cayetano,30037,Torre-Pacheco
+30,San Ginés,30030,Murcia
+30,San José de la Montaña,30030,Murcia
+30,San José de la Vega,30030,Murcia
+30,Sangonera la Verde o Ermita Nueva,30030,Murcia
+30,Santa Ana,30016,Cartagena
+30,Santa Cruz,30030,Murcia
+30,Santa Lucía,30016,Cartagena
+30,Santiago de la Ribera,30035,San Javier
+30,Santo Ángel,30030,Murcia
+30,Siscar,30901,Santomera
+30,Sucina,30030,Murcia
+30,Tentegorra,30016,Cartagena
+30,Torre (la) y el Charco,30024,Lorca
+30,Torreagüera,30030,Murcia
+30,Torrealta,30027,Molina de Segura
+30,Valentín,30017,Cehegín
+30,Valladolises,30030,Murcia
+30,Venta de los Carrascos,30008,Alhama de Murcia
+30,Villaespesa,30024,Lorca
+30,Vista Alegre,30016,Cartagena
+30,Yéchar,30029,Mula
+30,Zarandona,30030,Murcia
+30,Zarcilla de Ramos,30024,Lorca
+30,Zeneta,30030,Murcia
+31,Almandoz,31050,Baztan
+31,Amaiur/Maya,31050,Baztan
+31,Arizkun,31050,Baztan
+31,Arraioz,31050,Baztan
+31,Artica,31902,Berrioplano/Berriobeiti
+31,Aurizberri/Espinal,31092,Erro
+31,Azpilkueta,31050,Baztan
+31,Añézcar,31902,Berrioplano/Berriobeiti
+31,Berriosuso,31902,Berrioplano/Berriobeiti
+31,Cordovilla,31109,Galar
+31,Elizondo,31050,Baztan
+31,Erratzu,31050,Baztan
+31,Gaindola,31248,Luzaide/Valcarlos
+31,Gartzain,31050,Baztan
+31,Gorráiz,31086,Valle de Egüés/Eguesibar
+31,Ibero,31193,Cendea de Olza/Oltza Zendea
+31,Imárcoain,,Noáin (Valle de Elorz)/Noain (Elortzibar)
+31,Iraizotz,31236,Ultzama
+31,Irurita,31050,Baztan
+31,Jauntsarats,31049,Basaburua
+31,Larraintzar,31236,Ultzama
+31,Legasa,31054,Bertizarana
+31,Lekaroz,31050,Baztan
+31,Mutilva/Mutiloa,31023,Aranguren
+31,Narbarte,31054,Bertizarana
+31,Noáin,,Noáin (Valle de Elorz)/Noain (Elortzibar)
+31,Olaz,31086,Valle de Egüés/Eguesibar
+31,Olloki,31098,Esteribar
+31,Oronoz,31050,Baztan
+31,Ororbia,31193,Cendea de Olza/Oltza Zendea
+31,Rada,31178,Murillo el Cuende
+31,Sarriguren,31086,Valle de Egüés/Eguesibar
+31,Zuasti,31131,Iza/Itza
+31,Zubiri,31098,Esteribar
+31,Zudaire,31013,Améscoa Baja
+33,A Caridá,33023,"Franco, El"
+33,Avín,33043,Onís
+33,Beleño,33050,Ponga
+33,Belmonte/Balmonte,33005,Belmonte de Miranda
+33,Berducedo,33001,Allande
+33,Beyo,33002,Aller
+33,Biedes,33054,"Regueras, Las"
+33,Bimeda,33011,Cangas del Narcea
+33,Blimea,33060,San Martín del Rey Aurelio
+33,Bruel.les,33011,Cangas del Narcea
+33,Bárzana,33053,Quirós
+33,Cabanaquinta/Cabañaquinta,33002,Aller
+33,Caborana,33002,Aller
+33,Campumanes,33033,Lena
+33,Cancienes,33020,Corvera de Asturias
+33,Candás,33014,Carreño
+33,Castiellu,33076,Villaviciosa
+33,Ceceda/Cecea,33040,Nava
+33,Chanu,33011,Cangas del Narcea
+33,Cimavilla,33024,Gijón
+33,Colloto,33044,Oviedo
+33,Colloto/Cualloto,33066,Siero
+33,Colombres,33055,Ribadedeva
+33,Cornellana,33059,Salas
+33,Corredoria,33044,Oviedo
+33,Cuetu,33026,Grado
+33,El Barrio Vega,33024,Gijón
+33,El Berrón,33066,Siero
+33,El Campu,33015,Caso
+33,El Condao,33032,Laviana
+33,El Cotoyu,33066,Siero
+33,El Cuadro,33016,Castrillón
+33,El Llano,33063,San Tirso de Abres
+33,El Monte,33014,Carreño
+33,El Pito,33021,Cudillero
+33,El Valle,33025,Gozón
+33,Felechosa,33002,Aller
+33,Figareo,33037,Mieres
+33,Figueras,33017,Castropol
+33,Gera,33073,Tineo
+33,Granda,33066,Siero
+33,Grullos,33010,Candamo
+33,Jarrio,33018,Coaña
+33,L'Ará,33058,Riosa
+33,L'Entregu/El Entrego,33060,San Martín del Rey Aurelio
+33,L'Escuyu,33002,Aller
+33,L'Infiestu,33049,Piloña
+33,L'Oyanco,33002,Aller
+33,L.linares,33037,Mieres
+33,L.lumés,33011,Cangas del Narcea
+33,La Espina,33059,Salas
+33,La Estación,33066,Siero
+33,La Fresnera,33066,Siero
+33,La Güería,33060,San Martín del Rey Aurelio
+33,La Pedrera,33044,Oviedo
+33,La Peral,33030,Illas
+33,La Perea,33037,Mieres
+33,La Plaza,33072,Teverga
+33,La Pola,33033,Lena
+33,La Quintana,33025,Gozón
+33,La Rebollada,33014,Carreño
+33,La Robellada,33024,Gijón
+33,Las Arenas,33008,Cabrales
+33,Las Vegas/Les Vegues,33020,Corvera de Asturias
+33,Latores,33044,Oviedo
+33,Les Arriondes,33045,Parres
+33,Llastres,33019,Colunga
+33,Lluces,33019,Colunga
+33,Los Barreros/Barredos,33032,Laviana
+33,Los Cabos,33051,Pravia
+33,Los Campos,33020,Corvera de Asturias
+33,Luanco,33025,Gozón
+33,Luarca,33034,Valdés
+33,Lugar de Abajo,33038,Morcín
+33,Lugones/Llugones,33066,Siero
+33,Luiña,33028,Ibias
+33,Mareo de Baxo,33024,Gijón
+33,Martimporra,33006,Bimenes
+33,Meres,33066,Siero
+33,Moanes,33034,Valdés
+33,Montiana,33024,Gijón
+33,Morea/Moreda,33002,Aller
+33,Navelgas,33073,Tineo
+33,Nueva,33036,Llanes
+33,Olloniego,33044,Oviedo
+33,Oubanca,33011,Cangas del Narcea
+33,Oviñana,33021,Cudillero
+33,Panes,33047,Peñamellera Baja
+33,Piantón,33074,Vegadeo
+33,Piedras Blancas,33016,Castrillón
+33,Posada,33036,Llanes
+33,Prado,33013,Caravia
+33,Pruvia de Abajo,33035,Llanera
+33,Puerto de Vega,33041,Navia
+33,Raíces Nuevo,33016,Castrillón
+33,Returbiu,33037,Mieres
+33,Roces,33044,Oviedo
+33,Rusecu/Rioseco,33067,Sobrescobio
+33,Salinas,33016,Castrillón
+33,San Antolín,33028,Ibias
+33,San Claudio,33044,Oviedo
+33,San Cucao,33035,Llanera
+33,San Juan de la Arena,33069,Soto del Barco
+33,San Martín,33072,Teverga
+33,Santolaya,33009,Cabranes
+33,Santullano,33054,"Regueras, Las"
+33,Santuyano,33037,Mieres
+33,Sebares,33049,Piloña
+33,Solvay,33066,Siero
+33,Somado,33051,Pravia
+33,Soto Ribera,33057,Ribera de Arriba
+33,Soto de Luiña,33021,Cudillero
+33,Sotrondio,33060,San Martín del Rey Aurelio
+33,Tabladiello,33035,Llanera
+33,Trevías,33034,Valdés
+33,Trubia,33044,Oviedo
+33,Tudela Veguín,33044,Oviedo
+33,Urbanización la Fresneda,33066,Siero
+33,Uxo,33037,Mieres
+33,Valdepares,33023,"Franco, El"
+33,Vega,33065,Sariego
+33,Veiga de Rengos,33011,Cangas del Narcea
+33,Vibaño,33036,Llanes
+33,Vidiago,33036,Llanes
+33,Viella,33066,Siero
+33,Vil.lapindi/Villapendi,33037,Mieres
+33,Villamayor,33049,Piloña
+33,Zarréu,33022,Degaña
+35,Aldea Blanca,35019,San Bartolomé de Tirajana
+35,Almatriche,35016,"Palmas de Gran Canaria, Las"
+35,Arguineguín,35012,Mogán
+35,Arrieta,35010,Haría
+35,Aríñez,35033,Vega de San Mateo
+35,Bañaderos,35006,Arucas
+35,Buenlugar,35008,Firgas
+35,Caideros,35009,Gáldar
+35,Caleta de Famara,35024,Teguise
+35,Callejón del Castillo,35026,Telde
+35,Cardones,35006,Arucas
+35,Carretería,35013,Moya
+35,Carrizal,35011,Ingenio
+35,Casa Pastores,35022,Santa Lucía de Tirajana
+35,Casas Nuevas,35026,Telde
+35,Casas de Aguilar,35023,Santa María de Guía de Gran Canaria
+35,Casas de Veneguera,35012,Mogán
+35,Casillas del Ángel,35017,Puerto del Rosario
+35,Castillo del Romeral,35019,San Bartolomé de Tirajana
+35,Cercados de Espinos,35019,San Bartolomé de Tirajana
+35,Corralejo,35014,"Oliva, La"
+35,Costa Calma,35015,Pájara
+35,Cotillo el,35014,"Oliva, La"
+35,Cruce de Arinaga,35002,Agüimes
+35,Cruce de Sardina,35022,Santa Lucía de Tirajana
+35,El Calero,35026,Telde
+35,El Castillo,35003,Antigua
+35,El Cuchillo,35029,Tinajo
+35,El Doctoral,35022,Santa Lucía de Tirajana
+35,El Goro,35026,Telde
+35,El Matorral,35019,San Bartolomé de Tirajana
+35,El Palmar,35027,Teror
+35,El Risco,35001,Agaete
+35,El Tablero,35019,San Bartolomé de Tirajana
+35,Femés,35034,Yaiza
+35,Fontanales,35013,Moya
+35,Frontón,35013,Moya
+35,Gando,35026,Telde
+35,Gran Tarajal,35030,Tuineje
+35,Guatiza,35024,Teguise
+35,Guime,35018,San Bartolomé
+35,Hoya de Pineda,35009,Gáldar
+35,Jinamar,35026,Telde
+35,Juan Grande,35019,San Bartolomé de Tirajana
+35,La Ampuyenta,35017,Puerto del Rosario
+35,La Angostura,35021,Santa Brígida
+35,La Asomada,35028,Tías
+35,La Atalaya,35021,Santa Brígida
+35,La Breña,35026,Telde
+35,La Costa,35013,Moya
+35,La Garita,35026,Telde
+35,La Gavia,35026,Telde
+35,La Graciosa,35024,Teguise
+35,La Lajita,35015,Pájara
+35,La Lechucilla,35033,Vega de San Mateo
+35,La Lechuza,35033,Vega de San Mateo
+35,La Majadilla,35026,Telde
+35,La Pardilla,35026,Telde
+35,La Solana,35033,Vega de San Mateo
+35,La Vegueta,35029,Tinajo
+35,Lajares,35014,"Oliva, La"
+35,Las Breñas,35034,Yaiza
+35,Las Huesas,35026,Telde
+35,Las Lagunetas,35033,Vega de San Mateo
+35,Las Playitas,35030,Tuineje
+35,Las Remudas,35026,Telde
+35,Las Rosas,35002,Agüimes
+35,Las Vegas,35031,Valsequillo de Gran Canaria
+35,Lomo Magullo,35026,Telde
+35,Lomo de la Herradura,35026,Telde
+35,Los Caserones,35026,Telde
+35,Los Giles,35016,"Palmas de Gran Canaria, Las"
+35,Los Hoyos,35016,"Palmas de Gran Canaria, Las"
+35,Los Llanetes,35031,Valsequillo de Gran Canaria
+35,Los Palmitos,35019,San Bartolomé de Tirajana
+35,Los Valles,35024,Teguise
+35,Mala,35010,Haría
+35,Mancha Blanca,35029,Tinajo
+35,Marpequeña,35026,Telde
+35,Marzagán,35016,"Palmas de Gran Canaria, Las"
+35,Maspalomas,35019,San Bartolomé de Tirajana
+35,Miraflor,35027,Teror
+35,Montaña Alta,35023,Santa María de Guía de Gran Canaria
+35,Montaña Blanca,35018,San Bartolomé
+35,Montaña de las Palmas,35026,Telde
+35,Montaña los Vélez,35002,Agüimes
+35,Monte Lentiscal,35021,Santa Brígida
+35,Morro Jable,35015,Pájara
+35,Muñique,35024,Teguise
+35,Nazaret,35024,Teguise
+35,Ojos de Garza,35026,Telde
+35,Padilla,35008,Firgas
+35,Pedrazo,35019,San Bartolomé de Tirajana
+35,Playa Blanca,35034,Yaiza
+35,Playa Honda,35018,San Bartolomé
+35,Playa de Arinaga,35002,Agüimes
+35,Playa de Melenara,35026,Telde
+35,Polígono de Arinaga,35002,Agüimes
+35,Puerto Rico,35012,Mogán
+35,Puerto de Sardina,35009,Gáldar
+35,Puerto del Carmen,35028,Tías
+35,Quintanas y Piso Firme los,35009,Gáldar
+35,San Agustín,35019,San Bartolomé de Tirajana
+35,San Antonio,35026,Telde
+35,San Fernando,35019,San Bartolomé de Tirajana
+35,San Isidro,35009,Gáldar
+35,San José de las Longueras,35026,Telde
+35,San Juan,35023,Santa María de Guía de Gran Canaria
+35,San Lorenzo,35016,"Palmas de Gran Canaria, Las"
+35,Santa Águeda,35019,San Bartolomé de Tirajana
+35,Santidad,35006,Arucas
+35,Sardina,35022,Santa Lucía de Tirajana
+35,Saucillo,35009,Gáldar
+35,Soo,35024,Teguise
+35,Tafira,35016,"Palmas de Gran Canaria, Las"
+35,Tahíche,35024,Teguise
+35,Tamaraceite,35016,"Palmas de Gran Canaria, Las"
+35,Tao,35024,Teguise
+35,Tarajalejo,35030,Tuineje
+35,Tasarte,35020,"Aldea de San Nicolás, La"
+35,Tefía,35017,Puerto del Rosario
+35,Temisas,35002,Agüimes
+35,Tenoya,35016,"Palmas de Gran Canaria, Las"
+35,Tenteniguada,35031,Valsequillo de Gran Canaria
+35,Tesejerague,35030,Tuineje
+35,Tetir,35017,Puerto del Rosario
+35,Tindaya,35014,"Oliva, La"
+35,Tinocas,35006,Arucas
+35,Tiscamanita,35030,Tuineje
+35,Trapiche,35006,Arucas
+35,Trasmontaña,35006,Arucas
+35,Triquivijate,35003,Antigua
+35,Trujillo,35013,Moya
+35,Tunte,35019,San Bartolomé de Tirajana
+35,Uga,35034,Yaiza
+35,Utiaca,35033,Vega de San Mateo
+35,Valle de Jinámar,35026,Telde
+35,Valle de San Roque de Valsequillo,35031,Valsequillo de Gran Canaria
+35,Valle de Santa Inés,35007,Betancuria
+35,Valle de los Nueve,35026,Telde
+35,Valles de Ortega,35003,Antigua
+35,Vecindario,35022,Santa Lucía de Tirajana
+35,Villaverde,35014,"Oliva, La"
+35,Visvique,35006,Arucas
+37,Aldehuela de los Guzmanes,37067,Cabrerizos
+37,Peñasolana-Los Montalvos,37087,Carrascal de Barregas
+37,Urbanización el Encinar,37322,Terradillos
+38,Acoran,38038,Santa Cruz de Tenerife
+38,Agua García,38043,Tacoronte
+38,Aguamansa,38026,"Orotava, La"
+38,Alcalá,38019,Guía de Isora
+38,Aldea Blanca,38035,San Miguel de Abona
+38,Alojera,38050,Vallehermoso
+38,Araya,38011,Candelaria
+38,Arguayo,38040,Santiago del Teide
+38,Armeñime,38001,Adeje
+38,Añaza,38038,Santa Cruz de Tenerife
+38,Bajamar,38023,San Cristóbal de La Laguna
+38,Barranco Grande,38038,Santa Cruz de Tenerife
+38,Barranco Hondo,38011,Candelaria
+38,Barranco de las Lajas,38043,Tacoronte
+38,Benijos,38026,"Orotava, La"
+38,Borbalán,38049,Valle Gran Rey
+38,Botazo,38008,Breña Alta
+38,Breña,38008,Breña Alta
+38,Buenavista de Abajo,38008,Breña Alta
+38,Buzanada,38006,Arona
+38,Cabo Blanco,38006,Arona
+38,Charco del Pino,38017,Granadilla de Abona
+38,Chayofa,38006,Arona
+38,Chimiche,38017,Granadilla de Abona
+38,Chipude,38050,Vallehermoso
+38,Cho,38006,Arona
+38,Chío,38019,Guía de Isora
+38,Cruz Santa,38031,"Realejos, Los"
+38,Cruz de Tea,38017,Granadilla de Abona
+38,Cueva del Viento,38022,Icod de los Vinos
+38,Dehesa Baja,38026,"Orotava, La"
+38,El Cantillo,38043,Tacoronte
+38,El Casco,38042,"Silos, Los"
+38,El Escobonal,38020,Güímar
+38,El Fraile,38006,Arona
+38,El Golfo,38013,Frontera
+38,El Granel,38030,Puntallana
+38,El Médano,38017,Granadilla de Abona
+38,El Ortigal,38023,San Cristóbal de La Laguna
+38,El Pueblo,38047,Tijarafe
+38,El Retamal,38049,Valle Gran Rey
+38,El Roque,38035,San Miguel de Abona
+38,El Río,38005,Arico
+38,El Salto,38017,Granadilla de Abona
+38,El Sobradillo,38038,Santa Cruz de Tenerife
+38,El Socorro,38046,Tegueste
+38,El Tablero,38038,Santa Cruz de Tenerife
+38,Erjos,38042,"Silos, Los"
+38,Fañabé,38001,Adeje
+38,Finca España,38023,San Cristóbal de La Laguna
+38,Geneto,38023,San Cristóbal de La Laguna
+38,Genovés,38015,Garachico
+38,Guamasa,38023,San Cristóbal de La Laguna
+38,Guarazoca,38048,Valverde
+38,Guayonje,38043,Tacoronte
+38,Icod el Alto,38031,"Realejos, Los"
+38,Igueste,38011,Candelaria
+38,Igueste de San Andrés,38038,Santa Cruz de Tenerife
+38,La Calera,38049,Valle Gran Rey
+38,La Caleta,38042,"Silos, Los"
+38,La Camella,38006,Arona
+38,La Corujera,38039,Santa Úrsula
+38,La Cuesta,38023,San Cristóbal de La Laguna
+38,La Escalona,38052,Vilaflor de Chasna
+38,La Esperanza,38032,"Rosario, El"
+38,La Florida,38026,"Orotava, La"
+38,La Galga,38030,Puntallana
+38,La Luz,38026,"Orotava, La"
+38,La Mancha,38022,Icod de los Vinos
+38,La Perdoma,38026,"Orotava, La"
+38,La Rosa,38053,Villa de Mazo
+38,La Sabina,38053,Villa de Mazo
+38,La Tierra del Trigo,38042,"Silos, Los"
+38,La Vega,38022,Icod de los Vinos
+38,Las Cabezadas,38007,Barlovento
+38,Las Caletas,38014,Fuencaliente de la Palma
+38,Las Chafiras,38035,San Miguel de Abona
+38,Las Chumberas,38023,San Cristóbal de La Laguna
+38,Las Galletas,38006,Arona
+38,Las Indias,38014,Fuencaliente de la Palma
+38,Las Ledas,38009,Breña Baja
+38,Las Manchas,38027,"Paso, El"
+38,Las Mercedes,38023,San Cristóbal de La Laguna
+38,Las Montañas,38023,San Cristóbal de La Laguna
+38,Las Toscas,38046,Tegueste
+38,Las Zocas,38035,San Miguel de Abona
+38,Llano del Moro,38038,Santa Cruz de Tenerife
+38,Longuera-Toscal,38031,"Realejos, Los"
+38,Los Abrigos,38017,Granadilla de Abona
+38,Los Andenes,38023,San Cristóbal de La Laguna
+38,Los Baldíos,38023,San Cristóbal de La Laguna
+38,Los Blanquitos,38017,Granadilla de Abona
+38,Los Campitos,38038,Santa Cruz de Tenerife
+38,Los Canarios,38014,Fuencaliente de la Palma
+38,Los Cristianos,38006,Arona
+38,Los Gavilanes,38005,Arico
+38,Los Naranjeros,38043,Tacoronte
+38,Los Sauces,38033,San Andrés y Sauces
+38,María Jiménez,38038,Santa Cruz de Tenerife
+38,Miranda,38008,Breña Alta
+38,Mocanal,38048,Valverde
+38,Montaña-Zamora,38031,"Realejos, Los"
+38,Monte (el) o Guargacho,38035,San Miguel de Abona
+38,Monte de Luna,38053,Villa de Mazo
+38,Palo Blanco-Llanadas,38031,"Realejos, Los"
+38,Pedro Álvarez,38046,Tegueste
+38,Pinoleris,38026,"Orotava, La"
+38,Playa de San Juan,38019,Guía de Isora
+38,Playa de Santiago,38003,Alajeró
+38,Porís de Abona,38005,Arico
+38,Puerto Naos,38024,"Llanos de Aridane, Los"
+38,Puerto de Santiago,38040,Santiago del Teide
+38,Punta del Hidalgo,38023,San Cristóbal de La Laguna
+38,Ravelo,38041,"Sauzal, El"
+38,Roque Negro,38038,Santa Cruz de Tenerife
+38,Ruigómez,38044,"Tanque, El"
+38,San Antonio,38009,Breña Baja
+38,San Bernardo,38042,"Silos, Los"
+38,San Isidro,38032,"Rosario, El"
+38,San José,38034,San Juan de la Rambla
+38,San José de los Llanos,38044,"Tanque, El"
+38,Santa Bárbara,38022,Icod de los Vinos
+38,Santa María del Mar,38038,Santa Cruz de Tenerife
+38,Santo Domingo,38018,"Guancha, La"
+38,Tabaiba,38032,"Rosario, El"
+38,Taco,38023,San Cristóbal de La Laguna
+38,Taganana,38038,Santa Cruz de Tenerife
+38,Tajuya,38027,"Paso, El"
+38,Tamaimo,38040,Santiago del Teide
+38,Tejina,38023,San Cristóbal de La Laguna
+38,Tenagua,38030,Puntallana
+38,Tijoco,38001,Adeje
+38,Tincer,38038,Santa Cruz de Tenerife
+38,Todoque,38024,"Llanos de Aridane, Los"
+38,Valle de Guerra,38023,San Cristóbal de La Laguna
+38,Valle de San Lorenzo,38006,Arona
+38,Valleseco,38038,Santa Cruz de Tenerife
+38,Velhoco,38037,Santa Cruz de la Palma
+38,Verada de las Lomadas,38033,San Andrés y Sauces
+39,Ajo,39011,Bareyo
+39,Alceda,39026,Corvera de Toranzo
+39,Anaz,39042,Medio Cudeyo
+39,Arce,39052,Piélagos
+39,Arenal,39048,Penagos
+39,Barreda,39087,Torrelavega
+39,Bielva,39033,Herrerías
+39,Cacicedo,39016,Camargo
+39,Cades,39033,Herrerías
+39,Campuzano,39087,Torrelavega
+39,Casar,39012,Cabezón de la Sal
+39,Castillo,39006,Arnuero
+39,Ceceñas,39042,Medio Cudeyo
+39,Cortiguera,39085,Suances
+39,Cuchía,39044,Miengo
+39,Cueto,39075,Santander
+39,Cóbreces,39001,Alfoz de Lloredo
+39,Escobedo,39016,Camargo
+39,Ganzo,39087,Torrelavega
+39,Guarnizo,39008,"Astillero, El"
+39,Heras,39042,Medio Cudeyo
+39,Herrera,39016,Camargo
+39,Hoz de Anero,39062,Ribamontán al Monte
+39,Ibio,39041,Mazcuerras
+39,Isla,39006,Arnuero
+39,La Cavada,39064,Riotuerto
+39,La Iglesia,39068,Ruiloba
+39,La Magdalena,39030,Guriezo
+39,La Serna,39004,Arenas de Iguña
+39,La Veguilla,39060,Reocín
+39,Liaño,39099,Villaescusa
+39,Liencres,39052,Piélagos
+39,Maliaño,39016,Camargo
+39,Matamorosa,39027,Campoo de Enmedio
+39,Mataporquera,39092,Valdeolea
+39,Mioño,39020,Castro-Urdiales
+39,Mogro,39044,Miengo
+39,Mompía,39073,Santa Cruz de Bezana
+39,Mortera,39052,Piélagos
+39,Muriedas,39016,Camargo
+39,Nestares,39027,Campoo de Enmedio
+39,Ojedo,39022,Cillorigo de Liébana
+39,Paracuelles,39032,Hermandad de Campoo de Suso
+39,Parbayón,39052,Piélagos
+39,Pesués,39095,Val de San Vicente
+39,Peñacastillo,39075,Santander
+39,Polientes,39094,Valderredible
+39,Puente Pumar,39053,Polaciones
+39,Puente San Miguel,39060,Reocín
+39,Puentenansa,39063,Rionansa
+39,Pumalverde,39090,Udías
+39,Quijano,39052,Piélagos
+39,Quintana,39083,Soba
+39,Rada,39102,Voto
+39,Renedo,39052,Piélagos
+39,Requejada,39054,Polanco
+39,Revilla,39016,Camargo
+39,Rivero,39069,San Felices de Buelna
+39,Rubayo,39040,Marina de Cudeyo
+39,San Andrés,39039,Luena
+39,San Mateo,39025,"Corrales de Buelna, Los"
+39,San Pantaleón de Aras,39102,Voto
+39,Santiago,39018,Cartes
+39,Santibáñez,39098,Villacarriedo
+39,Sierrapando,39087,Torrelavega
+39,Solares,39042,Medio Cudeyo
+39,Somahoz,39025,"Corrales de Buelna, Los"
+39,Somo,39061,Ribamontán al Mar
+39,Soto de la Marina,39073,Santa Cruz de Bezana
+39,Tanos,39087,Torrelavega
+39,Terán,39014,Cabuérniga
+39,Treceño,39091,Valdáliga
+39,Unquera,39095,Val de San Vicente
+39,Valdecilla,39042,Medio Cudeyo
+39,Vargas,39056,Puente Viesgo
+39,Villabáñez,39019,Castañeda
+39,Villanueva,39099,Villaescusa
+39,Villasevil,39078,Santiurde de Toranzo
+39,Villasuso,39021,Cieza
+39,Vioño,39052,Piélagos
+39,Viérnoles,39087,Torrelavega
+39,Zurita,39052,Piélagos
+40,San Ildefonso o la Granja,40181,Real Sitio de San Ildefonso
+40,San Rafael,40076,"Espinar, El"
+40,Tabanera del Monte,40155,Palazuelos de Eresma
+40,Valsaín,40181,Real Sitio de San Ildefonso
+41,Cerro Perea,41039,Écija
+41,Corcoya,41014,Badolatosa
+41,El Priorato,41055,Lora del Río
+41,El Trobal,41069,"Palacios y Villafranca, Los"
+41,El Viar,41005,Alcalá del Río
+41,Esquivel,41005,Alcalá del Río
+41,Guadajoz,41024,Carmona
+41,Guadalema de los Quintero,41095,Utrera
+41,Isla Redonda,41039,Écija
+41,Las Pajanosas,41049,Guillena
+41,Los Rosales,41092,Tocina
+41,Maribáñez,41069,"Palacios y Villafranca, Los"
+41,Marismillas,41020,"Cabezas de San Juan, Las"
+41,Matarredonda,41061,Marinaleda
+41,Pinzón,41095,Utrera
+41,Puerto de la Encina,41068,Osuna
+41,Quinto,41038,Dos Hermanas
+41,San Ignacio del Viar,41005,Alcalá del Río
+41,Torre de la Reina,41049,Guillena
+43,Barri Marítim de Coma-Ruga,43163,"Vendrell, El"
+43,Bonavista,43148,Tarragona
+43,Bítem,43155,Tortosa
+43,Campredó,43155,Tortosa
+43,Els Muntells,43902,Sant Jaume d'Enveja
+43,Els Reguers,43155,Tortosa
+43,Jesús,43155,Tortosa
+43,La Pineda,43171,Vila-seca
+43,La Plana,43171,Vila-seca
+43,La Serra d'Almos,43150,Tivissa
+43,Les Peces,43002,Albinyana
+43,Les Pobles,43001,Aiguamúrcia
+43,Ligallo del Gànguil,43903,Camarles
+43,Miami Platja,43092,Mont-roig del Camp
+43,Picamoixons,43161,Valls
+43,Pla de Manlleu,43001,Aiguamúrcia
+43,Poble Nou del Delta,43014,Amposta
+43,Raval de Cristo,43133,Roquetes
+43,Sant Pere i Sant Pau,43148,Tarragona
+43,Sant Salvador,43148,Tarragona
+43,Torreforta,43148,Tarragona
+43,Vinallop,43155,Tortosa
+44,El Poyo del Cid,44050,Calamocha
+44,Puigmoreno,44013,Alcañiz
+44,San Blas,44216,Teruel
+44,Villaspesa,44216,Teruel
+45,Alberche del Caudillo,45028,Calera y Chozas
+45,Calalberche,45157,Santa Cruz del Retamar
+45,Calypo Fado,45041,Casarrubios del Monte
+45,El Membrillo,45072,"Herencias, Las"
+45,Gamonal,45165,Talavera de la Reina
+45,Las Perdices,45019,Bargas
+45,Talavera la Nueva,45165,Talavera de la Reina
+47,Herrera de Duero,47175,Tudela de Duero
+47,Puente Duero-Esparragal,47186,Valladolid
+47,Rodilana,47085,Medina del Campo
+49,El Puente,49085,Galende
+49,Sarracín de Aliste,49176,Riofrío de Aliste
+50,Cartuja Baja,50297,Zaragoza
+50,Casetas,50297,Zaragoza
+50,Garrapinillos,50297,Zaragoza
+50,Montañana,50297,Zaragoza
+50,Monzalbarba,50297,Zaragoza
+50,Movera,50297,Zaragoza
+50,Ontinar de Salz,50298,Zuera
+50,Peñaflor,50297,Zaragoza
+50,Pinsoro,50095,Ejea de los Caballeros
+50,San Gregorio,50297,Zaragoza
+50,San Juan de Mozarrifar,50297,Zaragoza
+50,Santa Engracia,50252,Tauste
+50,Venta del Olivar,50297,Zaragoza
+51,Benzú,51001,Ceuta
