@@ -1235,3 +1235,813 @@ p,localidad,ine,municipio
 50,Santa Engracia,50252,Tauste
 50,Venta del Olivar,50297,Zaragoza
 51,Benzú,51001,Ceuta
+01,Abetxuko,01059,Vitoria-Gasteiz
+01,Albeiz/Albéniz,01009,Asparrena
+01,Araia,01009,Asparrena
+01,Arkauti/Arcaute,01059,Vitoria-Gasteiz
+01,Durana,01008,Arratzua-Ubarrundia
+01,Ehari/Ali,01059,Vitoria-Gasteiz
+01,Gamarra Mayor/Gamarra Nagusia,01059,Vitoria-Gasteiz
+01,Gopegi,01018,Zigoitia
+01,Ibarra,01003,Aramaio
+01,Irabien,01042,Okondo
+01,Izarra,01054,Urkabustaiz
+01,Krispiña/Crispijana,01059,Vitoria-Gasteiz
+01,Maeztu/Maestu,01037,Arraia-Maeztu
+01,Manzanos,01047,Ribera Baja/Erriberabeitia
+01,Menagarai,01010,Ayala/Aiara
+01,Murgia,01063,Zuia
+01,Nanclares de la Oca/Langraiz Oka,01901,Iruña Oka/Iruña de Oca
+01,Ozaeta,01013,Barrundia
+01,Pobes,01046,Erriberagoitia/Ribera Alta
+01,Quejana/Kexaa,01010,Ayala/Aiara
+01,Rivabellosa,01047,Ribera Baja/Erriberabeitia
+01,Santa Cruz de Campezo/Santikurutze Kanpezu,01017,Campezo/Kanpezu
+01,Sarria,01063,Zuia
+01,Trokoniz,01027,Iruraiz-Gauna
+01,Zuaza/Zuhatza,01010,Ayala/Aiara
+03,Algoda-Matola,03065,Elx/Elche
+03,Alpatró,03136,"Vall de Gallinera, La"
+03,Altabix,03065,Elx/Elche
+03,Arneva,03099,Orihuela
+03,Benialí,03136,"Vall de Gallinera, La"
+03,El Altet,03065,Elx/Elche
+03,El Bacarot,03014,Alacant/Alicante
+03,El Realengo,03059,Crevillent
+03,Fleix,03137,"Vall de Laguar, La"
+03,Hurchillo,03099,Orihuela
+03,Jesús Pobre,03063,Dénia
+03,L'Olla,03018,Altea
+03,La Aparecida,03099,Orihuela
+03,La Campaneta,03099,Orihuela
+03,La Canalosa,03077,"Fondó de les Neus, El/Hondón de las Nieves"
+03,La Estación,03059,Crevillent
+03,La Foia,03065,Elx/Elche
+03,La Marina,03065,Elx/Elche
+03,La Murada,03099,Orihuela
+03,La Perleta,03065,Elx/Elche
+03,La Xara,03063,Dénia
+03,Las Bayas,03065,Elx/Elche
+03,Los Desamparados,03099,Orihuela
+03,Molíns,03099,Orihuela
+03,Parroquia de la Matanza,03099,Orihuela
+03,Puçol,03065,Elx/Elche
+03,Raiguero de Bonanza,03099,Orihuela
+03,Rebolledo,03014,Alacant/Alicante
+03,San Bartolomé,03099,Orihuela
+03,San Felipe Neri,03059,Crevillent
+03,Santa Faz,03014,Alacant/Alicante
+03,Setla,03901,"Poblets, Els"
+03,Torrellano,03065,Elx/Elche
+03,Torremendo,03099,Orihuela
+03,Vallverda,03065,Elx/Elche
+03,Verdegás,03014,Alacant/Alicante
+06,Alvarado-La Risca,06015,Badajoz
+06,Balboa,06015,Badajoz
+06,Barbaño,06088,Montijo
+06,Bohonal,06062,Helechosa de los Montes
+06,El Torviscal,06044,Don Benito
+06,Entrerríos,06153,Villanueva de la Serena
+06,Gargáligas,06044,Don Benito
+06,Guadajira,06072,Lobón
+06,Gévora,06015,Badajoz
+06,Helechal,06018,Benquerencia de la Serena
+06,Hernán Cortés,06044,Don Benito
+06,La Cardenchosa,06014,Azuaga
+06,La Guarda,06028,Campanario
+06,Los Guadalperales,06001,Acedera
+06,Palazuelo,06156,Villar de Rena
+06,Peloche,06063,Herrera del Duque
+06,Puebla de Alcollarín,06156,Villar de Rena
+06,Ruecas,06044,Don Benito
+06,Torrefresneda,06060,Guareña
+06,Valdebótoa,06015,Badajoz
+06,Valdehornillos,06044,Don Benito
+06,Valdivia,06153,Villanueva de la Serena
+06,Valuengo,06070,Jerez de los Caballeros
+06,Vegas Altas,06091,Navalvillar de Pela
+06,Vivares,06044,Don Benito
+06,Yelbes,06080,Medellín
+06,Zurbarán,06153,Villanueva de la Serena
+10,Azabal,10050,Casar de Palomero
+10,Barquilla de Pinares,10180,Talayuela
+10,Belén,10195,Trujillo
+10,El Batán,10089,Guijo de Galisteo
+10,Grimaldo,10045,Cañaveral
+10,La Aceña de la Borrega,10203,Valencia de Alcántara
+10,Pantano de Cíjara,10017,Alía
+10,Puebla de Argeme,10067,Coria
+10,Rincón del Obispo,10067,Coria
+10,Santa María de las Lomas,10180,Talayuela
+10,Valdesalor,10037,Cáceres
+10,Valrío,10089,Guijo de Galisteo
+10,Vega de Mesillas                                  ,10065,Collado de la Vera
+12,Alcossebre,12004,Alcalà de Xivert
+12,Almazora,12009,Almassora
+12,Benlloch,12029,Benlloc
+12,Els Ibarsos,12105,Sierra Engarcerán
+12,Oropesa,12085,Orpesa/Oropesa del Mar
+12,Pueblo,12077,Moncofa
+12,San Vicente,12048,Cortes de Arenoso
+15, Biduído (Santa María),15002,Ames
+15, Cesullas (Santo Estevo),15014,Cabana de Bergantiños
+15, Doniños (San Román),15036,Ferrol
+15, Guísamo (Santa María),15008,Bergondo
+15, Paleo (San Estevo),15021,Carral
+15, Perlío (San Estevo),15035,Fene
+15, Rutis (Santa María),15031,Culleredo
+15, Sésamo (San Martiño),15031,Culleredo
+15,A Aldea,15077,Santa Comba
+15,A Amañecida,15078,Santiago de Compostela
+15,A Area,15901,Cariño
+15,A Babilonia                                       ,15058,Oleiros
+15,A Barcala,15058,Oleiros
+15,A Barquiña,15057,Noia
+15,A Barreira,15019,Carballo
+15,A Bugalleira,15066,"Pino, O"
+15,A Burata,15072,Rianxo
+15,A Camuza,15043,Malpica de Bergantiños
+15,A Carballa,15014,Cabana de Bergantiños
+15,A Casagrande,15902,Oza-Cesuras
+15,A Choeira,15031,Culleredo
+15,A Eirexa,15091,Vilarmaior
+15,A Graña,15036,Ferrol
+15,A Grixa,15023,Cee
+15,A Gándara,15019,Carballo
+15,A Igrexa,15054,Narón
+15,A Lavacolla,15078,Santiago de Compostela
+15,A Picota,15045,Mazaricos
+15,A Rocha Vella,15078,Santiago de Compostela
+15,A Silva,15024,Cerceda
+15,A Sionlla de Abaixo,15078,Santiago de Compostela
+15,A Toxa                                            ,15093,Zas
+15,A Trabe,15068,Ponteceso
+15,Abanqueiro,15011,Boiro
+15,Abeal,15050,Monfero
+15,Abeledo,15081,"Somozas, As"
+15,Abelendo,15071,Porto do Son
+15,Abelleira de Abaixo,15025,Cerdido
+15,Acea,15022,Cedeira
+15,Acea de Ama,15031,Culleredo
+15,Adoufe,15013,Brión
+15,Afos,15089,Vedra
+15,Agra de Abaixo,15076,San Sadurniño
+15,Agrafoxo,15074,Rois
+15,Agro do Chao,15079,Santiso
+15,Agronovo,15065,Padrón
+15,Aguiño,15073,Ribeira
+15,Aián,15017,Cambre
+15,Aldea Nova,15002,Ames
+15,Aldea de Arriba,15011,Boiro
+15,Alivía,15053,Muros
+15,Allo,15016,Camariñas
+15,Alto,15059,Ordes
+15,Alvedro,15031,Culleredo
+15,Ameixenda,15068,Ponteceso
+15,Ameixida,15073,Ribeira
+15,Ameneiral,15035,Fene
+15,Angustia,15067,"Pobra do Caramiñal, A"
+15,Ansimonde,15048,Miño
+15,Ardá,15055,Neda
+15,Areas,15064,Paderne
+15,Areos,15067,"Pobra do Caramiñal, A"
+15,Armada,15035,Fene
+15,Armenteiro de Abaixo,15049,Moeche
+15,Armentón,15005,Arteixo
+15,Aro,15056,Negreira
+15,Arou,15016,Camariñas
+15,Arribada,15011,Boiro
+15,Artes,15073,Ribeira
+15,As Casas do Rego,15078,Santiago de Compostela
+15,As Cortes,15002,Ames
+15,As Escabanas,15023,Cee
+15,Asadelos,15072,Rianxo
+15,Atios,15087,Valdoviño
+15,Augas Roibas,15018,"Capela, A"
+15,Avenida do 19 de Febreiro,15036,Ferrol
+15,Avenida do Mestre Manuel Gómez Lorenzo,15089,Vedra
+15,Avesada,15053,Muros
+15,Axeitos,15073,Ribeira
+15,Baio Grande,15093,Zas
+15,Baio Pequeno,15093,Zas
+15,Balcaide,15082,Teo
+15,Barbeita,15044,Mañón
+15,Barouta,15002,Ames
+15,Barral,15085,Touro
+15,Barreiro,15015,Cabanas
+15,Baíñas,15092,Vimianzo
+15,Bañobre,15048,Miño
+15,Bedán,15023,Cee
+15,Bembibre,15088,Val do Dubra
+15,Beo,15043,Malpica de Bergantiños
+15,Bermo,15011,Boiro
+15,Berrimes,15042,Lousame
+15,Bertamiráns,15002,Ames
+15,Bexo,15033,Dodro
+15,Biduído de Arriba,15002,Ames
+15,Boaña de Abaixo,15077,Santa Comba
+15,Bon Xesús,15035,Fene
+15,Bormoio,15029,Coristanco
+15,Bornais,15078,Santiago de Compostela
+15,Borroa,15005,Arteixo
+15,Bosende,15006,Arzúa
+15,Boído,15010,Boimorto
+15,Braña,15029,Coristanco
+15,Braño,15092,Vimianzo
+15,Brexo-Lema,15017,Cambre
+15,Broño,15058,Oleiros
+15,Buján,15037,Fisterra
+15,Busto,15047,Mesía
+15,Buño,15043,Malpica de Bergantiños
+15,Bálsoma,15078,Santiago de Compostela
+15,Caamaño,15071,Porto do Son
+15,Cabo                                              ,15037,Fisterra
+15,Cacheiras,15082,Teo
+15,Cadreche                                          ,15067,"Pobra do Caramiñal, A"
+15,Capeáns,15002,Ames
+15,Carballal,15011,Boiro
+15,Carballosa,15071,Porto do Son
+15,Carreira,15073,Ribeira
+15,Castiñeiras,15073,Ribeira
+15,Castro,15031,Culleredo
+15,Castro de Elviña,15030,"Coruña, A"
+15,Cernadas,15088,Val do Dubra
+15,Chaves,15082,Teo
+15,Chope,15090,Vilasantar
+15,Cobas,15082,Teo
+15,Coiro,15021,Carral
+15,Condús,15058,Oleiros
+15,Cordeda,15031,Culleredo
+15,Corme-Porto,15068,Ponteceso
+15,Creo,15053,Muros
+15,Cruz de Sar,15008,Bergondo
+15,Cumbráns,15045,Mazaricos
+15,Escarabote,15011,Boiro
+15,Esfarrapa,15029,Coristanco
+15,Esperón,15021,Carral
+15,Estramil,15041,"Laracha, A"
+15,Feáns,15030,"Coruña, A"
+15,Finca de Dopico,15054,Narón
+15,Fontán,15075,Sada
+15,Forte,15012,Boqueixón
+15,Franza,15051,Mugardos
+15,Frións,15073,Ribeira
+15,Fuente de la Cruz,15054,Narón
+15,Gandara de Arriba,15054,Narón
+15,Gontade,15019,Carballo
+15,Granxa,15067,"Pobra do Caramiñal, A"
+15,La Solana,15054,Narón
+15,Larín de Arriba,15005,Arteixo
+15,Laxobre,15005,Arteixo
+15,Leixa,15036,Ferrol
+15,Lestedo,15012,Boqueixón
+15,Lombas,15073,Ribeira
+15,Louro,15053,Muros
+15,Mabegondo (San Tirso),15001,Abegondo
+15,Meicende,15005,Arteixo
+15,Mesón do Vento,15059,Ordes
+15,Montrove,15058,Oleiros
+15,Morás,15005,Arteixo
+15,Mosteirón,15075,Sada
+15,Nétoma,15019,Carballo
+15,O Apeadeiro de Orosa,15003,Aranga
+15,O Barreiro,15069,Pontedeume
+15,O Baño,15051,Mugardos
+15,O Burgo,15031,Culleredo
+15,O Campanario,15071,Porto do Son
+15,O Campo da Costa,15041,"Laracha, A"
+15,O Carballal,15078,Santiago de Compostela
+15,O Cruceiro,15054,Narón
+15,O Graxal,15017,Cambre
+15,O Milladoiro,15002,Ames
+15,O Pedrouzo,15066,"Pino, O"
+15,O Pindo,15020,Carnota
+15,O Sisto,15078,Santiago de Compostela
+15,O Souto,15017,Cambre
+15,O Temple,15017,Cambre
+15,Olveira,15073,Ribeira
+15,Os Cabalos,,Oza dos Ríos
+15,Os Campóns,15017,Cambre
+15,Os Corrillos,15047,Mesía
+15,Os Dices,15074,Rois
+15,Os Muíños,15052,Muxía
+15,Osedo,15075,Sada
+15,Oseiro,15005,Arteixo
+15,Outeiro do Castiñeiriño,15078,Santiago de Compostela
+15,Paiosaco,15041,"Laracha, A"
+15,Paredes de San Lázaro,15078,Santiago de Compostela
+15,Parque Montouto,15082,Teo
+15,Pazos,15058,Oleiros
+15,Pedrafigueira,15020,Carnota
+15,Pedrouzos,15013,Brión
+15,Perillo,15058,Oleiros
+15,Peñarredonda,15030,"Coruña, A"
+15,Ponte Carreira,15038,Frades
+15,Pontepedra,15084,Tordoia
+15,Portobravo,15042,Lousame
+15,Portosín,15071,Porto do Son
+15,Puente de Jubia,15054,Narón
+15,Póboa,15082,Teo
+15,Quintán,15075,Sada
+15,Quián,15012,Boqueixón
+15,Revolta,15054,Narón
+15,Riolongo,15069,Pontedeume
+15,Roxos,15078,Santiago de Compostela
+15,Sabaxáns,15013,Brión
+15,San Bartolomeu,15017,Cambre
+15,San Marcos,15001,Abegondo
+15,San Paio,15078,Santiago de Compostela
+15,San Roque,15029,Coristanco
+15,San Valentín,15035,Fene
+15,San Vicente,15007,"Baña, A"
+15,Serres,15053,Muros
+15,Sigüeiro,15060,Oroso
+15,Solláns,15082,Teo
+15,Souto,15083,Toques
+15,Taraza,15087,Valdoviño
+15,Teijeiro,15032,Curtis
+15,Valcunqueiro,15071,Porto do Son
+15,Valverde,15060,Oroso
+15,Ventín,15002,Ames
+15,Viaño Pequeno,15086,Trazo
+15,Vigo,15033,Dodro
+15,Vilaboa,15031,Culleredo
+15,Vilarmide,15052,Muxía
+15,Vilarrodís,15005,Arteixo
+15,Vions,15001,Abegondo
+15,Visantoña,15079,Santiso
+15,Vrea de Barallobre,15035,Fene
+20,Aginaga,20073,Usurbil
+20,Aizarna,20027,Zestoa
+20,Akartegi,20036,Hondarribia
+20,Anduaga (Santa Lutzia),20035,Ezkio-Itsaso
+20,Angiozar,20074,Bergara
+20,Apotzagaetxebarri,20013,Aretxabaleta
+20,Arrietamendi,20017,Azkoitia
+20,Arroa Behea,20027,Zestoa
+20,Azkue (San Roke),20032,Elgoibar
+20,Añorga,20069,Donostia/San Sebastián
+20,Elbarrena,20028,Zizurkil
+20,Elizalde,20063,Oiartzun
+20,Elizmendi,20014,Asteasu
+20,Ereñotzu,20040,Hernani
+20,Ergoiena,20008,Amezketa
+20,Errotaldea,20005,Alegia
+20,Garagartza,20901,Mendaro
+20,Igeldo,20069,Donostia/San Sebastián
+20,Jaitzubia,20036,Hondarribia
+20,Kalezar,20073,Usurbil
+20,Larraña,20059,Oñati
+20,Larrekoetxe,20902,Lasarte-Oria
+20,Mendelu,20036,Hondarribia
+20,Oikia,20081,Zumaia
+20,Pasai Antxo,20064,Pasaia
+20,Pasai Donibane,20064,Pasaia
+20,Pasai San Pedro,20064,Pasaia
+20,Pasai Trintxerpe,20064,Pasaia
+20,Puntalea,20036,Hondarribia
+20,San Blas,20071,Tolosa
+20,San Martin,20015,Ataun
+20,Santa Barbara,20040,Hernani
+20,Santa Lutzia,20071,Tolosa
+20,Ugartemendi,20019,Beasain
+20,Urrestilla,20018,Azpeitia
+20,Usabal,20071,Tolosa
+20,Zubieta,20073,Usurbil
+27,A Abelaira,27033,Muras
+27,A Afoz,27044,"Pastoriza, A"
+27,A Anea,27005,Barreiros
+27,A Barca do Castelo,27050,Quiroga
+27,A Cariza,27032,Monterroso
+27,A Esperela,27004,Baleira
+27,A Feira do Monte,27015,Cospeito
+27,A Pobra de San Xiao,27026,Láncara
+27,A Trabe,27066,Viveiro
+27,Aceña,27052,Ribas de Sil
+27,Airexe,27057,Sarria
+27,Albarán,27059,Sober
+27,Arribas,27047,"Pobra do Brollón, A"
+27,Arroxo,27027,Lourenzá
+27,As Bornogueiras,27041,Pantón
+27,As Donas,27020,Friol
+27,As Rodrigas,27054,Riotorto
+27,Baamonde,27007,Begonte
+27,Barciela,27039,Outeiro de Rei
+27,Barreiro,27024,"Incio, O"
+27,Bouzas,27039,Outeiro de Rei
+27,Cabezán,27063,"Valadouro, O"
+27,Cancela de Sixaos,27023,Guntín
+27,Carracedo                                         ,27066,Viveiro
+27,Casadela,27058,"Saviñao, O"
+27,Castro de Ribeiras de Lea,27010,Castro de Rei
+27,Celeiro,27066,Viveiro
+27,Cima de Vila,27015,Cospeito
+27,Currelos,27058,"Saviñao, O"
+27,Curuxás,27040,Palas de Rei
+27,Galegos,27009,Carballedo
+27,Grandela,27034,Navia de Suarna
+27,Lieiro,27013,Cervo
+27,Marzán,27019,Foz
+27,Moreda,27065,Vilalba
+27,Mosteiro,27046,Pol
+27,Nadela,27028,Lugo
+27,O Acevedo,27022,Guitiriz
+27,O Barco,27049,Portomarín
+27,O Barral,27002,Alfoz
+27,O Barreiro,27005,Barreiros
+27,O Carballal,27022,Guitiriz
+27,O Castro de Ouro,27002,Alfoz
+27,Pasantes,27062,Triacastela
+27,Penelas,27039,Outeiro de Rei
+27,Ribeiras De Lea(San Xoan),27010,Castro de Rei
+27,San Cibrao,27013,Cervo
+27,San Martiño,27059,Sober
+27,San Román,27012,Cervantes
+27,Seoane do Courel,27017,Folgoso do Courel
+27,Trasmonte das Chousas,27019,Foz
+27,Vilaframil(San Lourenzo),27051,Ribadeo
+27,Vilarmosteiro,27043,"Páramo, O"
+27,Xunto Á Irexa,27065,Vilalba
+32,A Armada,32020,Cartelle
+32,A Barraca,32024,Celanova
+32,A Franqueirán,32069,Ribadavia
+32,A Lamela,32058,"Pereiro de Aguiar, O"
+32,A Lamela (Santa María),32058,"Pereiro de Aguiar, O"
+32,A Medorra,32058,"Pereiro de Aguiar, O"
+32,A Ponte Noalla,32075,San Cibrao das Viñas
+32,A Terrachá,32030,Entrimo
+32,A Valenzá,32008,Barbadás
+32,Aira Vella,32001,Allariz
+32,Albarellos,32050,Monterrei
+32,Almuzara,32013,Boborás
+32,Arrabaldo (Santa Cruz),32054,Ourense
+32,As Ferreiras,32071,Riós
+32,As Lamas,32008,Barbadás
+32,Bacelo,32003,"Arnoia, A"
+32,Baronzás,32032,Xinzo de Limia
+32,Cambeo,32026,Coles
+32,Carballeda,32026,Coles
+32,Cardeita,32077,Sandiás
+32,Casaio,32017,Carballeda de Valdeorras
+32,Casar do Mato,32074,San Amaro
+32,Cernadas,32004,Avión
+32,Condes de Arriba,32065,Punxín
+32,Fontes                                            ,32052,Nogueira de Ramuín
+32,Freás,32022,Castrelo de Miño
+32,Medeiros,32050,Monterrei
+32,O Agrelo,32051,Muíños
+32,O Palacio,32087,Vilamarín
+32,O Picouto,32068,Ramirás
+32,Quins,32046,Melón
+32,Ribas de Araúxo,32042,Lobios
+32,San Miguel,32058,"Pereiro de Aguiar, O"
+32,San Paio,32069,Ribadavia
+32,San Roque de Crespos,32056,Padrenda
+32,Santa Cruz da Rabeda,32075,San Cibrao das Viñas
+32,Seixalbo,32054,Ourense
+32,Sobradelo,32017,Carballeda de Valdeorras
+32,Trambasaugas,32073,Rubiá
+32,Velle,32054,Ourense
+32,Vilanova,32024,Celanova
+32,Vilarchao,32026,Coles
+36,A Alberguería,36032,Moraña
+36,A Aldea da Fonte,36032,Moraña
+36,A Braña,36061,Vilanova de Arousa
+36,A Camboa,36038,Pontevedra
+36,A Canceliña,36004,Bueu
+36,A Carrasca,36035,Nigrán
+36,A Chan,36050,Salvaterra de Miño
+36,A Costeira,36045,Redondela
+36,A Cruz,36035,Nigrán
+36,A Cuqueira,36902,Cotobade
+36,A Devesa,36017,"Estrada, A"
+36,A Duca,36042,Ponteareas
+36,A Espiñeira,36008,Cangas
+36,A Grela,36026,Marín
+36,A Igrexa,36038,Pontevedra
+36,A Laxe,36026,Marín
+36,A Modia,36006,Cambados
+36,A Portela,36042,Ponteareas
+36,A Ramallosa,36035,Nigrán
+36,A Raña,36026,Marín
+36,A Ribeira,36039,"Porriño, O"
+36,A Seca,36006,Cambados
+36,A Torre,36056,Valga
+36,Abad,36057,Vigo
+36,Abelaindo,36902,Cerdedo-Cotobade
+36,Abelar,36021,Gondomar
+36,Abelendo,36029,Moaña
+36,Abellariza,36036,Oia
+36,Abelle,36060,Vilagarcía de Arousa
+36,Abelleira,36055,Tui
+36,Abelán,36009,"Cañiza, A"
+36,Abuín,36027,Meaño
+36,Acevedo,36038,Pontevedra
+36,Acuña,36058,Vilaboa
+36,Aduana,36001,Arbo
+36,Agro,36049,Salceda de Caselas
+36,Agrovello,36038,Pontevedra
+36,Agualevada,36008,Cangas
+36,Aios,36051,Sanxenxo
+36,Alagoa,36007,Campo Lameiro
+36,Albar,36041,Poio
+36,Albarín,36039,"Porriño, O"
+36,Albelos,36055,Tui
+36,Aldariz,36051,Sanxenxo
+36,Alfonselle,36024,Lalín
+36,Aloqueiro,36023,"Guarda, A"
+36,Altamira,36049,Salceda de Caselas
+36,Alxán,36053,Soutomaior
+36,Amariz,36057,Vigo
+36,Ameixeira,36057,Vigo
+36,Anafáns,36041,Poio
+36,Angorén,36045,Redondela
+36,Angustia,36035,Nigrán
+36,Antela,36034,"Neves, As"
+36,Antepazo,36004,Bueu
+36,Aralde,36060,Vilagarcía de Arousa
+36,Arcade de Riba,36053,Soutomaior
+36,Arcos,36025,"Lama, A"
+36,Area,36003,Baiona
+36,Area-Alta,36035,Nigrán
+36,Arieiro,36057,Vigo
+36,Arousa,36901,"Illa de Arousa, A"
+36,Arrotea,36054,Tomiño
+36,Arroyo,36055,Tui
+36,As Aceñas,36901,"Illa de Arousa, A"
+36,As Cerdeiras,36032,Moraña
+36,As Covas,36027,Meaño
+36,As Madorras,36039,"Porriño, O"
+36,As Medoñas,36035,Nigrán
+36,As Tomadas,36035,Nigrán
+36,Asar,36005,Caldas de Reis
+36,Atín,36033,Mos
+36,Avenida Brasil,36054,Tomiño
+36,Azoreiros,36017,"Estrada, A"
+36,Babío,36057,Vigo
+36,Bacelo,36040,Portas
+36,Bagunda,36057,Vigo
+36,Baiuca,36010,Catoira
+36,Balea,36008,Cangas
+36,Balsa,36057,Vigo
+36,Baltar,36051,Sanxenxo
+36,Bandeira,36052,Silleda
+36,Bao,36041,Poio
+36,Barragáns,36038,Pontevedra
+36,Barreiras,36034,"Neves, As"
+36,Barreiro,36040,Portas
+36,Barreiros,36005,Caldas de Reis
+36,Barrocas,36057,Vigo
+36,Baruxáns,36057,Vigo
+36,Barxa,36034,"Neves, As"
+36,Baño,36056,Valga
+36,Baños,36055,Tui
+36,Becerreira,36057,Vigo
+36,Beiro,36056,Valga
+36,Bembrive,36057,Vigo
+36,Bretoña,36002,Barro
+36,Cabanas,36038,Pontevedra
+36,Cabral,36057,Vigo
+36,Cachada,36048,"Rosal, O"
+36,Caeira,36041,Poio
+36,Campelo,36041,Poio
+36,Campo de Eiró,36033,Mos
+36,Caponiñas,36046,Ribadumia
+36,Carballal,36057,Vigo
+36,Casal,36033,Mos
+36,Casal de Vello,36039,"Porriño, O"
+36,Castiñeira,36045,Redondela
+36,Castro,36033,Mos
+36,Casás,36026,Marín
+36,Cedeira (Santo André),36045,Redondela
+36,Cela,36033,Mos
+36,Ceo,36030,Mondariz
+36,Cercio,36024,Lalín
+36,Cerdedelo,36033,Mos
+36,Cerdeiriñas,36059,Vila de Cruces
+36,Chan da Ponte,36050,Salvaterra de Miño
+36,Chan do Monte,36026,Marín
+36,Chancelas,36041,Poio
+36,Chans,36055,Tui
+36,Chapela (San Fausto),36045,Redondela
+36,Coirón,36027,Meaño
+36,Contomil,36051,Sanxenxo
+36,Coruxo,36057,Vigo
+36,Costa,36057,Vigo
+36,Couso,36029,Moaña
+36,Covadáspera,36038,Pontevedra
+36,Covas,36902,Cerdedo-Cotobade
+36,Covaterreña,36003,Baiona
+36,Cristelos,36054,Tomiño
+36,Devesa,36057,Vigo
+36,Donramiro,36024,Lalín
+36,Esfarrapada,36049,Salceda de Caselas
+36,Estivada,36003,Baiona
+36,Ferreirós,36056,Valga
+36,Ferrozos,36052,Silleda
+36,Fojo,36055,Tui
+36,Fondo da Vila,36019,Fornelos de Montes
+36,Fontiñas,36057,Vigo
+36,Fontán,36021,Gondomar
+36,Ganade,36042,Ponteareas
+36,Garrida,36057,Vigo
+36,Goián,36054,Tomiño
+36,Grixó,36050,Salvaterra de Miño
+36,Gándara,36021,Gondomar
+36,Igrexa,36057,Vigo
+36,Illa de Arousa (San Julián P.),36901,"Illa de Arousa, A"
+36,Isamil,36029,Moaña
+36,Lagoa,36050,Salvaterra de Miño
+36,Laredo,36045,Redondela
+36,Magaláns,36051,Sanxenxo
+36,Magán,36015,Cuntis
+36,Marcón,36038,Pontevedra
+36,Millarada,36045,Redondela
+36,Moledo,36057,Vigo
+36,Monte,36033,Mos
+36,Montemogos,36004,Bueu
+36,Mouta,36057,Vigo
+36,Navia,36057,Vigo
+36,O Adro,36006,Cambados
+36,O Alto da Fonte,36050,Salvaterra de Miño
+36,O Apedrado,36032,Moraña
+36,O Arrabal,36042,Ponteareas
+36,O Barral,36042,Ponteareas
+36,O Burgo,36003,Baiona
+36,O Cagaxol,36044,Pontecesures
+36,O Carballal,36054,Tomiño
+36,O Carril,36060,Vilagarcía de Arousa
+36,O Castrillón,36008,Cangas
+36,O Con,36029,Moaña
+36,O Coruxo,36060,Vilagarcía de Arousa
+36,O Cruceiro,36051,Sanxenxo
+36,O Foxo,36017,"Estrada, A"
+36,O Gabián,36038,Pontevedra
+36,O Iglesario,36008,Cangas
+36,O Igrexario,36029,Moaña
+36,O Mosteiro,36028,Meis
+36,O Outeiro,36037,Pazos de Borbén
+36,O Seixo,36008,Cangas
+36,O Sineiro,36006,Cambados
+36,O Souto,36021,Gondomar
+36,Oca de Arriba,36017,"Estrada, A"
+36,Os Agros,36027,Meaño
+36,Os Arcos,36021,Gondomar
+36,Os Praceres,36038,Pontevedra
+36,Os Ánxeles,36060,Vilagarcía de Arousa
+36,Outeiro,36002,Barro
+36,Parada,36057,Vigo
+36,Pardavila,36026,Marín
+36,Paredes,36058,Vilaboa
+36,Perdecanai (Santa María P.),36002,Barro
+36,Peroleira,36021,Gondomar
+36,Porto,36057,Vigo
+36,Portonovo,36051,Sanxenxo
+36,Prado,36024,Lalín
+36,Pías,36048,"Rosal, O"
+36,Rebullón,36033,Mos
+36,Reigosa,36043,Ponte Caldelas
+36,Rialdonio,36028,Meis
+36,Ribás,36057,Vigo
+36,Rio Tenorio,36902,Cerdedo-Cotobade
+36,Riomayor,36058,Vilaboa
+36,Roade,36057,Vigo
+36,Sabarís,36003,Baiona
+36,Salcedo,36038,Pontevedra
+36,Salvaterra (San Lorenzo P.),36050,Salvaterra de Miño
+36,San Bartolomeu,36061,Vilanova de Arousa
+36,San Pedro,36045,Redondela
+36,San Roque de Corón,36061,Vilanova de Arousa
+36,San Roque do Monte,36008,Cangas
+36,Santo Paio de Abaixo,36045,Redondela
+36,Seijo,36054,Tomiño
+36,Seixo,36026,Marín
+36,Sello,36057,Vigo
+36,Sequeiros,36005,Caldas de Reis
+36,Serpe,36041,Poio
+36,Serra,36021,Gondomar
+36,Sestelo,36061,Vilanova de Arousa
+36,Sobradelo (San Salvador),36060,Vilagarcía de Arousa
+36,Sobral,36038,Pontevedra
+36,Soutelo,36018,Forcarei
+36,Tarrío,36010,Catoira
+36,Telleiro,36021,Gondomar
+36,Tintureira,36057,Vigo
+36,Torrón,36054,Tomiño
+36,Valadares,36057,Vigo
+36,Verdeal,36029,Moaña
+36,Vilalonga (San Pedro),36051,Sanxenxo
+36,Vilar,36028,Meis
+36,Vilatuxe,36024,Lalín
+36,Vilaxoán,36060,Vilagarcía de Arousa
+36,Viñagrande,36061,Vilanova de Arousa
+36,Ángel,36055,Tui
+46,Alfarp,46026,Alfarb
+46,Barraca d'Aigues Vives,46017,Alzira
+46,Benifaraig,46250,València
+46,Benimàmet-Beniferri,46250,València
+46,Campo Arcis,46213,Requena
+46,Carrascalet,46029,Algemesí
+46,Casablanca,46202,"Pobla de Vallbona, La"
+46,Castellar-Oliveral,46250,València
+46,Cogullada,46083,Carcaixent
+46,El Palmar,46250,València
+46,El Puerto,46220,Sagunt/Sagunto
+46,El Saler,46250,València
+46,Entitat Local Perelló,46235,Sueca
+46,Entitat Local de Mareny de Barraquetes,46235,Sueca
+46,Grau i Platja,46131,Gandia
+46,Horno de Alcedo,46250,València
+46,La Cañada,46190,Paterna
+46,Las Cuevas,46249,Utiel
+46,Lloma Llarga,46190,Paterna
+46,Masarrochos,46250,València
+46,Monte Vedat,46244,Torrent
+46,Pinedo,46250,València
+46,Terramelar,46190,Paterna
+46,Villanueva de Castellón,46257,Castelló
+48,Abusu/La Peña,48011,Arrigorriaga
+48,Agirre,48017,Bermeo
+48,Agirre-Aperribai,48036,Galdakao
+48,Aita San Migel,48910,Iurreta
+48,Algorta,48044,Getxo
+48,Almika,48017,Bermeo
+48,Altamira-San Kristobal,48021,Busturia
+48,Altzaga,48902,Erandio
+48,Andra Mari,48044,Getxo
+48,Andra Mari Auzoa,48043,Gorliz
+48,Apatamonasterio,48091,Atxondo
+48,Aranguren,48096,Zalla
+48,Aranoltza (San Antolín),48901,Derio
+48,Arene,48009,Arrankudiaga-Zollo
+48,Arizgoiti,48015,Basauri
+48,Arriaga,48902,Erandio
+48,Artatza,48054,Leioa
+48,Arteaga (San Martín),48905,Zamudio
+48,Asterrika,48018,Berriatua
+48,Astrabudua,48902,Erandio
+48,Barrutia,48914,Arratzu
+48,Baserri-Santa Ana,48016,Berango
+48,Basozabal,48904,Sondika
+48,Bekea,48036,Galdakao
+48,Concha,48022,Karrantza Harana/Valle de Carranza
+48,Doneztebe,48029,Etxebarri
+48,Dudea,48003,Amorebieta-Etxano
+48,Elexalde,48054,Leioa
+48,Elguero,48080,Valle de Trápaga-Trapagaran
+48,Elortza,48089,Urduliz
+48,Elotxelerri,48903,Loiu
+48,Erandiogoikoa,48902,Erandio
+48,Erbera,48030,Etxebarria
+48,Errekatxo,48013,Barakaldo
+48,Erribera,48018,Berriatua
+48,Gallarta,48002,Abanto y Ciérvana-Abanto Zierbena
+48,Garaioltza,48081,Lezama
+48,Gibelortzaga (San Pelaio),48017,Bermeo
+48,Goierri,48902,Erandio
+48,Goita,48058,Mallabia
+48,Herrera,48096,Zalla
+48,Herriko Plaza,48023,Artea
+48,Ibarra,48075,Orozko
+48,Kukullaga,48029,Etxebarri
+48,Kurtzea,48036,Galdakao
+48,La Arboleda/Zugaztieta,48080,Valle de Trápaga-Trapagaran
+48,La Baluga,48086,Sopuerta
+48,La Iglesia,48087,Trucios-Turtzioz
+48,Lamiako,48054,Leioa
+48,Landa,48089,Urduliz
+48,Las Arenas-Areeta,48044,Getxo
+48,Las Carreras,48002,Abanto y Ciérvana-Abanto Zierbena
+48,Lauroeta,48903,Loiu
+48,Libao,48010,Arrieta
+48,Meabe,48060,Markina-Xemein
+48,Mendiondo,48053,Laukiz
+48,Mercadillo,48086,Sopuerta
+48,Mesterika,48064,Meñaka
+48,Mimetiz,48096,Zalla
+48,Moreaga,48085,Sopela
+48,Natxitua,48028,Ea
+48,Olabarri,48094,Igorre
+48,Plaza,48024,Zeanuri
+48,San Juan,48071,Muskiz
+48,Sanfuentes,48002,Abanto y Ciérvana-Abanto Zierbena
+48,Santa Cruz,48008,Artzentales
+48,Sodupe,48045,Güeñes
+48,Traslaviña,48008,Artzentales
+48,Traña-Matiena,48001,Abadiño
+48,Trobika,48069,Mungia
+48,Txipio,48077,Plentzia
+48,Ugaldeguren (Santimami),48905,Zamudio
+48,Ugarana,48026,Dima
+48,Ugarte,48067,Muxika
+48,Ugeraga,48085,Sopela
+48,Urbi,48015,Basauri
+48,Urezarantza,48043,Gorliz
+48,Uria,48052,Larrabetzu
+48,Urizar,48056,Lemoiz
+48,Urkitzaurrealde,48012,Bakio
+48,Zabaloetxe,48903,Loiu
+48,Zelaieta,48041,Gautegiz Arteaga
+48,Zubialde,48025,Zeberio
+48,Zubiaur,48075,Orozko
+48,Zubiete,48042,Gordexola

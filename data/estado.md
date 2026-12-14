@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 10:04 UTC
+Última ejecución: 2026-12-14 10:35 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,27 +78,27 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 09:57 | 2026-12-14 09:57 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 10:28 | 2026-12-14 10:28 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: ok (432 s)
+### centres_es: ok (375 s)
 
 ```
-26652 centros, 3162 municipios, 7 sin municipio
+34846 centros, 4386 municipios, 8 sin municipio
 01: 2 centros de otra provincia (descartados)
-01: 0 centros
+01: 223 centros
 columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO']
 02: 2 centros de otra provincia (descartados)
 02: 371 centros
 03: 2 centros de otra provincia (descartados)
-03: 0 centros
+03: 1158 centros
 04: 2 centros de otra provincia (descartados)
 04: 720 centros
 05: 2 centros de otra provincia (descartados)
 05: 142 centros
 06: 2 centros de otra provincia (descartados)
-06: 0 centros
+06: 634 centros
 07: 2 centros de otra provincia (descartados)
 07: 785 centros
 08: 2 centros de otra provincia (descartados)
@@ -106,17 +106,17 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 09: 2 centros de otra provincia (descartados)
 09: 231 centros
 10: 2 centros de otra provincia (descartados)
-10: 0 centros
+10: 452 centros
 11: 2 centros de otra provincia (descartados)
 11: 910 centros
 12: 2 centros de otra provincia (descartados)
-12: 0 centros
+12: 459 centros
 13: 2 centros de otra provincia (descartados)
 13: 442 centros
 14: 2 centros de otra provincia (descartados)
 14: 830 centros
 15: 2 centros de otra provincia (descartados)
-15: 0 centros
+15: 608 centros
 16: 2 centros de otra provincia (descartados)
 16: 207 centros
 17: 2 centros de otra provincia (descartados)
@@ -126,7 +126,7 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 19: 2 centros de otra provincia (descartados)
 19: 228 centros
 20: 2 centros de otra provincia (descartados)
-20: 0 centros
+20: 550 centros
 21: 2 centros de otra provincia (descartados)
 21: 490 centros
 22: 2 centros de otra provincia (descartados)
@@ -138,9 +138,9 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 25: 2 centros de otra provincia (descartados)
 25: 547 centros
 26: 2 centros de otra provincia (descartados)
-26: 0 centros
+26: 211 centros
 27: 2 centros de otra provincia (descartados)
-27: 0 centros
+27: 221 centros
 28: 3833 centros
 29: 2 centros de otra provincia (descartados)
 29: 1311 centros
@@ -149,7 +149,7 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 31: 2 centros de otra provincia (descartados)
 31: 524 centros
 32: 2 centros de otra provincia (descartados)
-32: 0 centros
+32: 202 centros
 33: 2 centros de otra provincia (descartados)
 33: 616 centros
 34: 2 centros de otra provincia (descartados)
@@ -157,7 +157,7 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 35: 2 centros de otra provincia (descartados)
 35: 645 centros
 36: 2 centros de otra provincia (descartados)
-36: 0 centros
+36: 629 centros
 37: 2 centros de otra provincia (descartados)
 37: 261 centros
 38: 2 centros de otra provincia (descartados)
@@ -177,11 +177,11 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 45: 2 centros de otra provincia (descartados)
 45: 580 centros
 46: 2 centros de otra provincia (descartados)
-46: 0 centros
+46: 2076 centros
 47: 2 centros de otra provincia (descartados)
 47: 371 centros
 48: 2 centros de otra provincia (descartados)
-48: 0 centros
+48: 771 centros
 49: 2 centros de otra provincia (descartados)
 49: 141 centros
 50: 2 centros de otra provincia (descartados)
@@ -190,6 +190,6 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 51: 45 centros
 52: 2 centros de otra provincia (descartados)
 52: 40 centros
-1236 fichas consultadas para localidades que no son municipios
-sin municipio (muestra): Noáin, Imárcoain
+810 fichas consultadas para localidades que no son municipios
+sin municipio (muestra): Noáin, Os Cabalos, Imárcoain
 ```
