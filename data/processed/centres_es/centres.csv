@@ -1,8 +1,4 @@
 ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 02001,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Abengibre,Aula de Educación de Adultos,AULA DE EDUCACIÓN DE ADULTOS DE Abengibre,02008932,Centro público,"AV. CASTILLA-LA MANCHA, S/N",02250,
 02001,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Abengibre,Escuela Municipal de Educación Infantil,Escuela Municipal de Educación Infantil de Abengibre,02009596,Centro público,"CL. MAESTRO JOSE PIQUERAS, 1                                                    ",02250,967474500
 ,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Agramón,Colegio Rural Agrupado,RÍO MUNDO,02004525,Centro público,"CL. MURCIA, 81                                                                  ",02490,967320044
@@ -374,14 +370,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 02086,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Yeste,Colegio Rural Agrupado,Entre Ríos,02010021,Centro público,"CL. SAN BARTOLOME, 1                                                            ",02480,967431017
 02086,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Yeste,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,02009584,Centro público,"CL. ESCUELAS, 2                                                                 ",02480,616518124
 02086,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Albacete,Yeste,Instituto de Educación Secundaria,BENECHE,02004458,Centro público,"CL. FUENTE SOMERA, S/N                                                          ",02480,967431103
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 04001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Abla,Centro de Educación de Adultos,Abla,04501032,Centro público,"San Segundo, 5                                                                  ",04510,950359522
 04001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Abla,Colegio de Educación Infantil y Primaria,Joaquín Tena Sicilia,04000018,Centro público,"San Segundo,  7                                                                 ",04510,950359901
 04001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Abla,Escuela Infantil,Abla,04009435,Centro público,"San Segundo, 3                                                                  ",04510,950351032
@@ -1102,10 +1090,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Villaricos,Colegio Público Rural,Sierra Almagrera,04602006,Centro público,"Grupo Escolar, 5                                                                ",04616,950474722
 04103,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Zurgena,Centro de Educación de Adultos,Ginés Parra,04500921,Centro público,"de los Cinco Mártires, 2                                                        ",04650,950639622
 04103,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Zurgena,Colegio de Educación Infantil y Primaria,Juan Andrés de Toledo,04004486,Centro público,"Juan Andrés de Toledo, 2                                                        ",04650,950639530
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 ,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Aldea del Rey Niño,Centro Privado de Formación Profesional Específica,LALDEA,05009868,Centro privado,"CARRETERA A ALDEA DEL REY NIÑO, KM 0,850",05197,
 05014,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Arenas de San Pedro,Centro Privado de Educación Infantil Primaria y Secundaria,DIVINA PASTORA,05000269,Centro concertado,"TRISTE CONDESA, 37",05400,
 05014,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Arenas de San Pedro,Centro Público de Educación de Personas Adultas,ARENAS DE SAN PEDRO,05009595,Centro público,"CALLE JOSÉ GOCHICOA, Nº 20",05400,
@@ -1248,14 +1232,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 05240,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Sotillo de la Adrada,Escuela Infantil,SOLETILLOS,05009753,Centro público,NO CONSTA,05200,
 05240,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Sotillo de la Adrada,Instituto de Educación Secundaria Obligatoria,VILLA DE SOTILLO,05006478,Centro público,"CALLE MARTIRES, Nº 134",05420,
 05262,COMUNIDAD DE CASTILLA Y LEÓN,Ávila,Villarejo del Valle,Colegio Rural Agrupado,EL VALLE,05005978,Centro público,"C/ ESCUELAS, S/N",05413,920 383 145
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 07002,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Alaior,Centro Privado de Educación Infantil Primaria y Secundaria,LA SALLE,07000081,Centro concertado,"AVDA. VERGE DEL TORO, 86                                                        ",07730,971372253
 07002,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Alaior,Col.legi Públic d'Educació Infantil i Primària,INSPECTOR DOCTOR COMAS CAMPS,07000091,Centro público,"AVDA. VERGE DEL TORO, 84                                                        ",07730,971371887
 07002,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Alaior,Col.legi Públic d'Educació Infantil i Primària,MESTRE DURAN,07013632,Centro público,"C/ MARGALIDA COMAS CAMPS,S/N                                                    ",07730,971371055
@@ -2041,10 +2017,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 07065,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Vilafranca de Bonany,Col.legi Públic d'Educació Infantil i Primària,ES CREMAT,07005787,Centro público,"JOAN MIRÓ, 4                                                                    ",07250,971560167
 07065,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Vilafranca de Bonany,Escola Pública de Música i/o Dansa,ESCOLA DE MÚSICA RECONEGUDA DE VILLAFRANCA DE BONANY,07015631,Centro público,"C/ SANT MARTÍ, 25 A                                                             ",07250,971832107
 07065,COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS,Illes Balears,Vilafranca de Bonany,Escuela Infantil,CUCARELLS,07014247,Centro público,"C/ SANTA BÀRBARA, NÚM. 30                                                       ",07250,971832104
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 08014,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Aiguafreda,,La Muntanya,08000359,Centro público,"c. Núria, s/n                                                                   ",08591,938440179
 08014,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Aiguafreda,,Municipal d'Aiguafreda,08064404,Centro público,"c. Núria, 56                                                                    ",08591,938440182
 08003,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Alella,Centre de Formació d'Adults,d'Alella,08074938,Centro público,"av. Ferràn Fabra, 1                                                             ",08328,
@@ -5962,10 +5934,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 08304,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Vilobí del Penedès,,Els Ocellets,08073259,Centro público,"av. de la Generalitat, s/n                                                      ",08735,938978610
 08304,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Vilobí del Penedès,,Llebeig,08031319,Centro público,"av. Generalitat, 7                                                              ",08735,938978868
 ,COMUNIDAD AUTÓNOMA DE CATALUÑA,Barcelona,Vinyoles,,Comtes de Lacambra,08020701,Centro público,"c. Esperança, 3                                                                 ",08509,938592829
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 09009,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Albillos,Centro Público Integrado de Formación Profesional,PRÍNCIPE FELIPE,09008299,Centro público,CRA. ARCOS DE LA LLANA A ALBILLOS  S/N                                          ,09293,
 09018,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Aranda de Duero,Centro de Educación Especial,FUENTEMINAYA,09008184,Centro público,"PADRE JANARIZ, S/N",09400,947 500 089
 09018,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Aranda de Duero,Centro Privado de Educación Infantil,CIEMPIÉS,09012621,Centro privado,AV. BURGOS 15 BAJO                                                              ,09000,
@@ -6197,14 +6165,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Villasana de Mena,Colegio de Educación Infantil y Primaria,NTRA.SRA.DE LAS ALTICES,09006497,Centro público,"FELIX RODRIGUEZ DE LA FUENTE, S/N",09580,947 126 251
 ,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Villasana de Mena,Instituto de Educación Secundaria,DOCTOR SANCHO DE MATIENZO,09008937,Centro público,NO CONSTA,09580,947 126 242
 09425,COMUNIDAD DE CASTILLA Y LEÓN,Burgos,Vilviestre del Pinar,Colegio Rural Agrupado,SIERA DE PINARES,09008779,Centro público,"BO.SAN MARTIN,S/N",09690,947 390 715
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 11001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Alcalá de los Gazules,Centro de Educación de Adultos,Maestra Inmaculada Almagro,11500501,Centro público,"Lepanto, 7                                                                      ",11180,956420202
 11001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Alcalá de los Gazules,Centro Docente Privado,Escuelas Profesionales de la Sagrada Familia,11000022,Centro concertado,"Sánchez Aguayo, 2                                                               ",11180,956413061
 11001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Alcalá de los Gazules,Centro Docente Privado,"Jesús, María y José",11000034,Centro concertado,"Ángel de Viera, 1",11180,956413383
@@ -7115,14 +7075,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 11042,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Zahara,Escuela Infantil,La Rayuela,11012012,Centro público,"Fernando Hué, s/n",11688,956123004
 11042,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Zahara de los Atunes,Colegio de Educación Infantil y Primaria,Miguel de Cervantes,11000851,Centro público,"Cervantes, 12                                                                   ",11393,956459674
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Zahora,Colegio Público Rural,Almenara,11004601,Centro público,"Zahora, s/n                                                                     ",11159,956459811
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 13001,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Abenójar,Colegio Rural Agrupado,N.º 11,13012465,Centro público,"TR. ESCUELAS, 8                                                                 ",13180,
 13002,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Agudo,Colegio de Educación Infantil y Primaria,VIRGEN DE LA ESTRELLA,13000025,Centro público,"CL. MANUEL DE FALLA, 1                                                          ",13410,926730191
 13002,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Agudo,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,13011230,Centro público,"PS. JUAN XXIII, 8                                                               ",13410,686635235
@@ -7565,10 +7517,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 13098,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Viso del Marqués,Colegio de Educación Infantil y Primaria,NUESTRA SEÑORA DEL VALLE,13003634,Centro público,"CL. ALMAGRO, 53                                                                 ",13770,926336071
 13098,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Viso del Marqués,Escuela Municipal de Educación Infantil,LOS SIETE COLORES,13012234,Centro público,"CL. ALMAGRO, 55                                                                 ",13770,
 13098,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Viso del Marqués,Instituto de Educación Secundaria,LOS BATANES,13004791,Centro público,"CL. ANTONIA RUIZ, 2                                                             ",13770,926337210
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 14001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Adamuz,Centro de Educación de Adultos,La Candelaria(Adamuz-Algallarin),14500200,Centro público,"Plaza de la Constitución, 6                                                     ",14340,957199773
 14001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Adamuz,Colegio de Educación Infantil y Primaria,Sierra de Adamuz,14000011,Centro público,"Antonio Gala, 5                                                                 ",14430,957199524
 14001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Adamuz,Escuela Infantil,Carmen Cañero Blancas,14011092,Centro público,"Ramón y Cajal, s/n",14430,957166152
@@ -8399,14 +8347,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 14073,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Villaviciosa de Córdoba,Instituto de Educación Secundaria,La Escribana,14700419,Centro público,"Cultura Sebastián, 9                                                            ",14300,957365523
 14075,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Zuheros,Centro de Educación de Adultos,Zuheros,14500297,Centro público,"Mina, 1                                                                         ",14870,957699542
 14075,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Zuheros,Colegio de Educación Infantil y Primaria,Ntra. Sra. de los Remedios,14006850,Centro público,"Santo, s/n                                                                      ",14870,957699500
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 16017,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Almodóvar del Pinar,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,16010236,Centro público,"CL. ALARCON, 2                                                                  ",16215,
 16018,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Almonacid del Marquesado,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,16010273,Centro público,"CL. FUENTE (LA), 10                                                             ",16431,
 16905,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Arcas,Colegio de Educación Infantil y Primaria,ÁNGELES GASSET,16010194,Centro público,"CL. MIGUEL DE CERVANTES, S/N                                                    ",16123,969171989
@@ -8614,10 +8554,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 16263,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Villar de Olalla,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,16009702,Centro público,"CL. HONTENILLAS, S/N                                                            ",16196,
 16269,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Villares del Saz,Colegio Rural Agrupado,EL QUIJOTE,16004649,Centro público,"CL. CALVARIO, 5                                                                 ",16442,969298100
 16269,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Cuenca,Villares del Saz,Instituto de Educación Secundaria,LOS SAUCES,16004042,Centro público,"CL. RAMON CARRILERO PARREÑO, S/N                                                ",16442,969298310
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 17001,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Agullana,,Ballmanetes,17008067,Centro público,"c. Joan Gich, 2",17707,972535580
 17001,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Agullana,,Lluís Marià Vidal,17000019,Centro público,"c. del Nord, 1-2                                                                ",17707,972535580
 17002,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Aiguaviva,,Aiguaviva,17009394,Centro público,"c. Major, s/n",17181,
@@ -9286,10 +9222,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 17233,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Vilobí d'Onyar,,Josep Madrenys,17004281,Centro público,"ptge. Pompeu Fabra, 4-6                                                         ",17185,972473286
 ,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Vulpellac,,Forallac,17010566,Centro privado,"c. Empordà, 29                                                                  ",17110,
 ,COMUNIDAD AUTÓNOMA DE CATALUÑA,Girona,Vulpellac,,Forallac,17008997,Centro público,"c. Miquel de Sarriera, 3                                                        ",17110,972641830
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 18003,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Albolote,Centro de Educación de Adultos,Albolut(Albolote-El Chaparral),18500760,Centro público,"Doctor Burgos Canals, 6                                                         ",18220,958491607
 18003,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Albolote,Centro de Educación de Adultos,Concepción Arenal,18004082,Centro público,"de Colomera Km. 16,5                                                            ",18800,958141246
 18003,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Albolote,Centro Docente Privado,Ave María,18000040,Centro concertado,"Jacobo Camarero, 3                                                              ",18220,958466154
@@ -10213,10 +10145,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 18194,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Zújar,Colegio de Educación Infantil y Primaria,Santo Ángel,18008816,Centro público,"San José, 2                                                                     ",18811,958869802
 18194,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Zújar,Escuela Infantil,Fernando de los Ríos,18013769,Centro público,"Federico García Lorca, s/n                                                      ",18811,958063893
 18194,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Zújar,Instituto de Educación Secundaria,Al-Zujáyr,18700712,Centro público,"Federico García Lorca, s/n                                                      ",18811,958869817
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 19006,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Albalate de Zorita,Aula de Educación de Adultos,Aula de Educación de Personas Adultas,19003723,Centro público,"CL. FUENTE, 40                                                                  ",19117,
 19006,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Albalate de Zorita,Colegio Rural Agrupado,LA COLMENA,19003991,Centro público,"CL. ESCURRIDIZO, S/N                                                            ",19117,949376134
 19006,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Albalate de Zorita,Escuela Municipal de Educación Infantil,GARABATOS,19008824,Centro público,"CL. CAMPOAMOR, 12                                                               ",19117,949377060
@@ -10445,14 +10373,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 19331,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Yunquera de Henares,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,19009531,Centro público,"AV. DE CASTILLA-LA MANCHA, S/N                                                  ",19210,
 19331,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Yunquera de Henares,Escuela Municipal de Educación Infantil,Escuela Infantil Municipal,19009105,Centro público,"CL. JOAQUIN SOROLLA, 3                                                          ",19210,949331337
 19331,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Guadalajara,Yunquera de Henares,Instituto de Educación Secundaria,CLARA CAMPOAMOR,19003875,Centro público,"CL. DON QUIJOTE, 3                                                              ",19210,949331075
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 21001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Alájar,Colegio Público Rural,Tresfuentes,21600911,Centro público,"de Fuenteheridos, s/n                                                           ",21340,959129652
 21002,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Aljaraque,Centro de Educación de Adultos,El Pinar(Aljaraque-Corrales),21500574,Centro público,"Real, 66                                                                        ",21110,959316190
 21002,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Aljaraque,Centro Docente Privado,Tierrallana,21001284,Centro privado,"Abeto, s/n. Urb. La Dehesa Golf                                                 ",21122,959522810
@@ -10943,10 +10863,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 21902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Zarza (la),Escuela Infantil,El Piolín,21006555,Centro público," Central, s/n",21310,959576301
 21079,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Zufre,Centro de Educación de Adultos,Las Peñuelas,21500288,Centro público,de la Constitución                                                              ,21210,959198294
 21079,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Huelva,Zufre,Colegio de Educación Infantil y Primaria,Sutefíe,21003098,Centro público,"Linares, s/n                                                                    ",21210,671596432
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 22003,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Adahuesca,Colegio Rural Agrupado,VERO-ALCANADRE,22000056,Centro público,"AVDA. .DE SANTIAGO FONCILLAS, S/N                                               ",22147,974318297
 22003,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Adahuesca,Escuela Infantil,TREVIÑER,22010785,Centro público,"AVDA. SANTIAGO FONCILLAS, 9                                                     ",22147,974318151
 ,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Aineto,Colegio de Educación Infantil y Primaria,VALLE DEL GUARGA,22005340,Centro público,CL.SAN FRANCISCO DE ASÍS S/N                                                    ,22623,
@@ -11195,10 +11111,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 22250,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Villanúa,Escuela Infantil,DE VILLANÚA,22010608,Centro público,"CL. FACI ABAD, S/N                                                              ",22870,974378004
 22251,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Villanueva de Sigena,Colegio de Educación Infantil y Primaria,MIGUEL SERVET,22004578,Centro público,"CL. EL SALVADOR, 5                                                              ",22231,
 22254,COMUNIDAD AUTÓNOMA DE ARAGÓN,Huesca,Zaidín,Centro Público Integrado,SAN JUAN BAUTISTA,22004608,Centro público,"AVDA. SAN ANTONIO ABAD, 37                                                      ",22530,974478208
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 23001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Albanchez de Mágina,Centro de Educación de Adultos,Aznaitín,23500334,Centro público,"de Hutar, s/n                                                                   ",23538,
 23001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Albanchez de Mágina,Colegio de Educación Infantil y Primaria,Fernando Molina,23000015,Centro público,"Juan XXIII, 8                                                                   ",23538,953366133
 23002,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Alcalá la Real,Centro Autorizado de Enseñanzas Deportivas,SAFA Alcalá la Real,23009523,Centro privado,"de Europa, 1                                                                    ",23680,
@@ -11862,10 +11774,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Villargordo,Centro Privado de Educación Infantil,Pequeños gigantes,23009781,Centro privado,"Libertad, 8 B                                                                   ",23630,673492039
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Villargordo,Colegio de Educación Infantil y Primaria,Francisco Badillo,23004653,Centro público,Ramon y Cajal s/n                                                               ,23630,953366107
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Jaén,Villargordo,Instituto de Educación Secundaria,Llano de la Viña,23700815,Centro público,"Donantes de Sangre, s/n                                                         ",23630,953366871
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 24003,COMUNIDAD DE CASTILLA Y LEÓN,León,Alija del Infantado,Colegio Rural Agrupado,ALIJA DEL INFANTADO,24018155,Centro público,"C/ OLMARES, S/N",24761,987 667 272
 ,COMUNIDAD DE CASTILLA Y LEÓN,León,Almázcara,Centro Público Integrado de Formación Profesional,ALMÁZCARA,24016237,Centro público,FCA. LA DEHESA  S/N                                                             ,24398,
 ,COMUNIDAD DE CASTILLA Y LEÓN,León,Armellada,Colegio de Educación Infantil y Primaria,C.R.A.,24018039,Centro público,NO CONSTA,24284,987 363 212
@@ -12193,10 +12101,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 24222,COMUNIDAD DE CASTILLA Y LEÓN,León,Villaquilambre,Escuela Infantil,ALTO SOL,24022316,Centro público,NO CONSTA,24200,
 24222,COMUNIDAD DE CASTILLA Y LEÓN,León,Villaquilambre,Escuela Infantil,NUEVO AMANECER,24021956,Centro público,C/ RAMON Y CAJAL,24193,987 307 042
 ,COMUNIDAD DE CASTILLA Y LEÓN,León,Villaseca de Laciana,Colegio de Educación Infantil y Primaria,EL CAMPO,24014216,Centro público,"CALLE CONXIAL, S/N",24140,987 483 079
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 25002,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Àger,,Andreu Farran - ZER Montsec,25000031,Centro público,"c. Cabezas, s/n                                                                 ",25691,973455091
 25003,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Agramunt,,Macià-Companys,25000067,Centro público,"av. Agustí Ros, 3                                                               ",25310,973390668
 25003,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Agramunt,,Mare de Déu del Socós,25000080,Centro concertado,"c. Àngel Guimerà, 1                                                             ",25310,973390083
@@ -12744,18 +12648,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 25252,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Vila-Sana,,Mossèn Ton Clavé - ZER Vent Serè,25005077,Centro público,"c. Ponent, s/n                                                                  ",25245,973711582
 25255,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Vinaixa,,Municipal,25007062,Centro público,"ctra. de Lleida, 51",25440,636540013
 25255,COMUNIDAD AUTÓNOMA DE CATALUÑA,Lleida,Vinaixa,,Sant Bonifaci - ZER Riu Set,25005107,Centro público,"ctra. de Lleida, s/n                                                            ",25440,973175013
-25121,,,,,,,,,,
-25121,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-25121,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-25121,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 28002,COMUNIDAD DE MADRID,Madrid,Ajalvir,Colegio de Educación Infantil Primaria y Primer Ciclo de ESO,SAN BLAS,28000029,Centro público,CALLE Víctor Hurtado s/n                                                        ,28864,
 28002,COMUNIDAD DE MADRID,Madrid,Ajalvir,Escuela Infantil,LA ESPIGA,28071152,Centro público,CALLE Abedul 4                                                                  ,28864,918843964
 28162,COMUNIDAD DE MADRID,Madrid,Alalpardo,Centro Privado de Educación Infantil,BAJO EL MAR,28071516,Centro privado,CALLE Egidos 7,28130,
@@ -16587,8 +16479,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 28182,COMUNIDAD DE MADRID,Madrid,Villavieja del Lozoya,"Escuela de Educación Infantil, Casa de Niños",VILLAVIEJA DE LOZOYA,28048750,Centro público,CALLE de la Fragua 2,28739,918681513
 28183,COMUNIDAD DE MADRID,Madrid,Zarzalejo,Colegio de Educación Infantil y Primaria,C.R.A. SIERRA OESTE ZARZALEJO,28044847,Centro público,AVDA de la Estación 75,28293,918992682
 28183,COMUNIDAD DE MADRID,Madrid,Zarzalejo,"Escuela de Educación Infantil, Casa de Niños",COLORIN COLORETE,28057741,Centro público,AVDA de la Cruz Verde 3,28293,918992465
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
 28079,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
 28079,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 29001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alameda,Centro de Educación de Adultos,Las Eras,29500897,Centro público,"Retamar, s/n                                                                    ",29530,952712653
@@ -17902,10 +17792,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29100,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Yunquera,Escuela Infantil,Yunquera,29015958,Centro público,"Pinsapo, 12",29410,952482963
 29100,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Yunquera,Instituto de Educación Secundaria,Alfaguara,29700931,Centro público,"Alfaguara, 14                                                                   ",29410,951268577
 ,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Zalea,Escuela Infantil,Los Pitufos III,29015909,Centro público,"Virgen del Amor, s/n",29560,608975645
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 30001,REGIÓN DE MURCIA,Murcia,Abanilla,Colegio de Educación Infantil y Primaria,DIONISIO BUENO,30010309,Centro público,"C/ ELBATALAX, S/N.                                                              ",30640,
 30001,REGIÓN DE MURCIA,Murcia,Abanilla,Colegio de Educación Infantil y Primaria,SANTÍSIMA CRUZ,30000018,Centro público,AVDA. SALVADOR ALLENDE Nº 25                                                    ,30640,
 30001,REGIÓN DE MURCIA,Murcia,Abanilla,Instituto de Educación Secundaria,IES PROFESOR PEDRO ANTONIO RUIZ  RIQUELME,30011880,Centro público,"C/ REYES CATÓLICOS, S/N                                                         ",30640,
@@ -18894,10 +18780,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,REGIÓN DE MURCIA,Murcia,Zarandona,Colegio de Educación Infantil y Primaria,SAN FÉLIX,30006793,Centro público,"C/ ARCIPRESTE EMILIO GARCÍA NAVARRO, 28.                                        ",30007,
 ,REGIÓN DE MURCIA,Murcia,Zarcilla de Ramos,Colegio Rural Agrupado,ZARCILLA DE RAMOS,30012458,Centro público,"CTRA. DE LORCA, S/N                                                             ",30810,
 ,REGIÓN DE MURCIA,Murcia,Zeneta,Colegio de Educación Infantil y Primaria,SAGRADO CORAZÓN,30006884,Centro público,VEREDA DE LA ERMITA                                                             ,30588,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 31002,COMUNIDAD FORAL DE NAVARRA,Navarra,Abárzuza/Abartzuza,Colegio de Educación Infantil y Primaria / Haur eta Lehen Hezkuntzako Ikastetxea,ZUMADIA,31000026,Centro público,"CAMINO ERAUL, 1                                                                 ",31178,948520130
 31006,COMUNIDAD FORAL DE NAVARRA,Navarra,Ablitas,Colegio de Educación Infantil y Primaria,SAN BABIL,31000099,Centro público,"ESCUELAS, 4",31523,948843000
 31006,COMUNIDAD FORAL DE NAVARRA,Navarra,Ablitas,Escuela Infantil,MI COLE,31014301,Centro público,"PASEO SARASATE, 11",31523,948813743
@@ -19422,14 +19304,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD FORAL DE NAVARRA,Navarra,Zudaire,Colegio Público de Educación Infantil y Primaria/Haur eta Lehen Hezkuntzako Ikastetxe Publikoa,LAS AMÉSCOAS,31006764,Centro público,"C/ SAN ANTÓN, 161",31272,948539503
 ,COMUNIDAD FORAL DE NAVARRA,Navarra,Zudaire,Escuela Infantil,LAS AMÉSCOAS HAUR ESKOLA,31015182,Centro público,"CARRETERA OLAZAGUTÍA, S/N",31272,948539503
 31264,COMUNIDAD FORAL DE NAVARRA,Navarra,Zugarramurdi,Colegio Rural Agrupado de Ed. Inf. y Primaria/Haur eta Lehen Hezkuntzako Herri Ikastetxe Bateratua,C.R.A.URDAX-ZUGARRAMURDI,31006454,Centro público,"BEITIKOKARRIKA, 15",31710,948599386
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 ,PRINCIPADO DE ASTURIAS,Asturias,A Caridá,Colegio de Educación Infantil y Primaria,"C.P. ""Jesús Álvarez Valdés""",33005179,Centro público,"Barrio de Longara, s/n                                                          ",33750,985637068                     
 ,PRINCIPADO DE ASTURIAS,Asturias,A Caridá,Escuela Infantil,Escuela Infantil de El Franco (La Caridad),33028571,Centro público,"Avda. de México, s/n                                                            ",33750,985478798                     
 33074,PRINCIPADO DE ASTURIAS,Asturias,A Veiga/Vegadeo,Centro Público de Educación de Personas Adultas,Centro de Educación de Personas Adultas del Noroccidente,33028027,Centro público,"Avda. Taramundi, s/n (Apdo.40)                                                  ",33770,985476387                     
@@ -20046,10 +19920,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 33077,PRINCIPADO DE ASTURIAS,Asturias,Villayón,Escuela Infantil,"E.E.I. ""Escuelina Los pequeníos""",33029822,Centro público,"Lugar Villayón, 502B                                                            ",33717,617889627                     
 ,PRINCIPADO DE ASTURIAS,Asturias,Zarréu,Centro Público de Educación Básica,C.P.E.B. de Cerredo,33027382,Centro público,"Carretera Caboalles, s/n                                                        ",33812,985818170                     
 ,PRINCIPADO DE ASTURIAS,Asturias,Zarréu,Escuela Infantil,"E.E.I. ""Escuelina minerucos""",33029585,Centro público,"Ctra. de Caboalles, s/n                                                         ",33812,675298887                     
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 34004,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Aguilar de Campoo,Centro Privado de Educación Infantil Primaria y Secundaria,SAN GREGORIO-NTRA.SRA.DE LA COMPASION,34000037,Centro privado,PS. DEL SOTO 2                                                                  ,34800,
 34004,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Aguilar de Campoo,Centro Público de Educación de Personas Adultas,PISUERGA,34003658,Centro público,"MARQUES DE AGUILAR,4",34800,979 126 067
 34004,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Aguilar de Campoo,Colegio de Educación Infantil y Primaria,CASTILLA Y LEON,34000013,Centro público,PASEO DEL SOTO 11,34401,979 122 251
@@ -20173,10 +20043,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 34232,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Villarramiel,Colegio de Educación Infantil y Primaria,REYES CATOLICOS,34002861,Centro público,"AV.DE JOSE HERRERO NIETO ,7",34350,979 837 140
 34232,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Villarramiel,Escuela Infantil,NUBE DE ALGODÓN,34007172,Centro público,"AVENIDA JOSÉ HERRERO NIETO, Nº 3",34350,
 34238,COMUNIDAD DE CASTILLA Y LEÓN,Palencia,Villaviudas,Escuela Infantil,GLICERIO MARTIN,34002897,Centro público,VILLAVIUDAS,34249,979 788 028
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 35001,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Agaete,Colegio de Educación Infantil y Primaria,JOSÉ SÁNCHEZ Y SÁNCHEZ,35000011,Centro público,"C/ LAUREADO GENERAL SERRA ALGARRA, 14                                           ",35480,928-898568
 35001,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Agaete,Escuela Pública de Música,AGAETE,35010312,Centro público,"C/ CANARIO, 20.",35480,928-898681
 35001,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Agaete,Instituto de Educación Secundaria,AGAETE PEPE DÁMASO,35009863,Centro público,URB. EL TURMAN S/N                                                              ,35480,928-898691
@@ -20822,14 +20688,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Visvique,Centro Privado de Educación Infantil y Primaria,LA CASA DEL SOL,35010491,Centro concertado,"PASAJE DEL ROBLE, 19",35412,928-622144
 35034,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Yaiza,Colegio de Educación Infantil y Primaria,YAIZA,35004828,Centro público,"EL BARRANCO, 1                                                                  ",35570,928-836208
 35034,COMUNIDAD AUTÓNOMA DE CANARIAS,Las Palmas,Yaiza,Instituto de Educación Secundaria,YAIZA,35009218,Centro público,"C/ MÁCHER, S/N                                                                  ",35571,928-512102
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 37008,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Alba de Tormes,Centro Privado de Educación Infantil Primaria y Secundaria,SANTA ISABEL,37000164,Centro concertado,"BENITAS, 17",37800,
 37008,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Alba de Tormes,Centro Privado de Educación Secundaria,"SAN JERONIMO,SEMINARIO MENOR IGLES.CAT.",37000176,Centro privado,CTRA.DE GALINDUSTE S/N,37800,923 300 135
 37008,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Alba de Tormes,Centro Público de Educación de Personas Adultas,FEDERICO GARCIA LORCA,37009180,Centro público,"SAN FRANCISCO,S/N",37800,923 370 318
@@ -21091,10 +20949,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 37376,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Vitigudino,Colegio de Educación Infantil y Primaria,MANUEL MORENO BLANCO,37009684,Centro público,"CALLE CHICA, 8",37210,
 37376,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Vitigudino,Escuela Infantil,LA CASITA,37013894,Centro público,"C/ CHICA, Nº 8",37210,
 37376,COMUNIDAD DE CASTILLA Y LEÓN,Salamanca,Vitigudino,Instituto de Educación Secundaria,RAMOS DEL MANZANO,37007729,Centro público,"CALLE PRADO, 2",37210,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 ,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Acoran,Centro Privado de Educación Infantil,GLOBITOS,38016477,Centro privado,"C/ IBAUTE, E-1 - URB. ACORÁN                                                    ",38111,635-648354
 ,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Acoran,Centro Privado de Educación Infantil Primaria y Secundaria,ADONAI,38005820,Centro concertado,"C/ ADONAI, 1",38111,922-686221
 38001,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Adeje,Centro de Educación Especial,EN ADEJE,38017652,Centro público,"C/ El VALITO, 10                                                                ",38670,
@@ -21731,10 +21585,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 38052,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Vilaflor,Centro Privado de Educación Infantil,HERMANO PEDRO,38017007,Centro privado,C/ LOS MOLINOS ESQ C/ EL CANARIO,38613,679-933155
 38005,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Villa de Arico,Colegio de Educación Infantil y Primaria,VILLA DE ARICO,38000263,Centro público,"C/ EL CARMEN, 2                                                                 ",38580,922-768080
 38005,COMUNIDAD AUTÓNOMA DE CANARIAS,Santa Cruz de Tenerife,Villa de Arico,Escuela Infantil,SALTIMBANQUIS,38015874,Centro público,C/ EL CALETÓN - ABADES                                                          ,38580,922-768242
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Ajo,Colegio de Educación Infantil y Primaria,BENEDICTO RUIZ,39000817,Centro público,"AVDA. TRASMIERA, Nº 1059",39170,942 62 12 51
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Alceda,Colegio de Educación Infantil y Primaria,PINTOR AGUSTIN RIANCHO,39002565,Centro público,"AV.JOAQUIN VILLEGAS, S/N                                                        ",39680,942 59 44 31
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Alceda,Instituto de Educación Secundaria Obligatoria,VEGA DE TORANZO,39014154,Centro público,AVDA. JOAQUIN VILLEGAS                                                          ,39680,942 59 45 54
@@ -22094,10 +21944,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Villasuso,Escuela Infantil,E.E.I.,39013824,Centro público,VILLASUSO,39407,942 81 76 73
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Vioño,"Centro Privado de Educación Infantil, Primaria y ESO",ANTONIO ROBINET,39004859,Centro concertado,"B  SAN LORENZO, 11                                                              ",39479,942 57 01 02
 ,COMUNIDAD AUTÓNOMA DE CANTABRIA,Cantabria,Zurita,Escuela Infantil,ESTELA DE ZURITA,39004872,Centro público,BO.EL BARDAL,39479,942 57 21 62
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 40001,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Abades,Escuela Infantil,EL PARQUE,40008652,Centro público,"C/ CLAUDIO MORENO, 24",40141,
 40004,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Aguilafuente,Colegio Rural Agrupado,LAS CAÑADAS,40004828,Centro público,"PASEO MARQUES DE AGUILAFUENTE, 29",40340,921 572 202
 40024,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Ayllón,Colegio Rural Agrupado,C.R.A.,40004956,Centro público,NO CONSTA,40520,921 553 152
@@ -22245,10 +22091,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 40223,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Vegas de Matute,Centro Privado de Educación Infantil Primaria y Secundaria,SLAM SCHOOL,40008470,Centro privado,AV. DE VENECIA  S/N                                                             ,40423,
 40225,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Villacastín,Colegio de Educación Obligatoria,EL MIRADOR DE LA SIERRA,40004932,Centro público,CALLE JUAN TABANERA 1                                                           ,40150,
 40225,COMUNIDAD DE CASTILLA Y LEÓN,Segovia,Villacastín,Escuela Infantil,VILLACASTÍN,40008597,Centro público,VILLACASTIN,40150,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 41001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Aguadulce,Centro de Educación de Adultos,Aguadulce,41501111,Centro público,"de las Palmeras, s/n                                                            ",41550,954822698
 41001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Aguadulce,Colegio de Educación Infantil y Primaria,Maestro José Páez Moriana,41000016,Centro público,"Santa Ana, s/n                                                                  ",41550,954822535
 41001,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Aguadulce,Escuela Infantil,El Castillo,41016802,Centro público,"Santa Ana, s/n",41550,678457451
@@ -23991,10 +23833,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41101,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Villaverde del Río,Colegio de Educación Infantil y Primaria,Alpesa,41012365,Centro público,"Santa Teresa, 10                                                                ",41318,600141725
 41101,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Villaverde del Río,Colegio de Educación Infantil y Primaria,Ntra. Sra. de Aguas Santas,41008088,Centro público,"Cruz, 25                                                                        ",41318,955739955
 41101,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Villaverde del Río,Instituto de Educación Secundaria,Pepe Ruiz Vela,41700920,Centro público,"Aguas Santas, 114                                                               ",41318,955739930
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 42004,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Ágreda,Colegio de Educación Infantil y Primaria,SOR MARIA DE JESUS,42000048,Centro público,EL CASTEJON,42100,976 647 357
 42004,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Ágreda,Escuela Hogar,GARCIA ROYO,42000073,Centro público,"GARCIA ROYO, S/N",42100,
 42004,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Ágreda,Escuela Infantil,MARÍA CORONEL Y ARANA,42007249,Centro público,NO CONSTA,42000,
@@ -24091,10 +23929,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 42215,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Vinuesa,Centro Público de Educación de Personas Adultas,PINARES,42007110,Centro público,"C/ LA LUENGA, S/N.",42150,975 377 402
 42215,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Vinuesa,Colegio de Educación Infantil y Primaria,PINARES ALTOS,42003852,Centro público,"CALLE RAMOS CALONGE, S/N",42150,
 42215,COMUNIDAD DE CASTILLA Y LEÓN,Soria,Vinuesa,Escuela Infantil,VINUESA,42007341,Centro público,"C/ TRAVESÍA GERARDO DIEGO, 1",42150,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 43001,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Aiguamúrcia,,de Santes Creus,43007671,Centro público,"pl. Sant Bernat Calbó, 1",43815,977638301
 43002,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Albinyana,,Joan Perucho,43005297,Centro público,"c. Francesc Macià, 1                                                            ",43716,977180003
 43004,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Alcanar,,de l'Agrupació Musical  Canareva,43011893,Centro privado,"c. Sant Ramon, 109",43530,615979474
@@ -24814,10 +24648,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 43178,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Vinyols i els Arcs,,Santa Caterina,43005121,Centro público,"Camí del Montroig, 4                                                            ",43391,977768480
 43052,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Xerta,,de Xerta,43009941,Centro público,"Camí del Portal, 8",43592,977473005
 43052,COMUNIDAD AUTÓNOMA DE CATALUÑA,Tarragona,Xerta,,de Xerta,43001000,Centro público,"pl. Catalunya, s/n                                                              ",43592,977473050
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 44004,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Aguaviva,Escuela Infantil,DE AGUAVIVA,44010562,Centro público,"AVDA. PARRAS DE CASTELLOTE, 18                                                  ",44560,978848234
 44008,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Albalate del Arzobispo,Colegio de Educación Infantil y Primaria,ROMÁN GARCÍA,44000121,Centro público,CL. RONDA GÁRATE S/N,44540,978812231
 44008,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Albalate del Arzobispo,Escuela Infantil,DE ALBALATE DEL ARZOBISPO,44010331,Centro público,"CL. EL PALOMAR, S/N                                                             ",44540,978813980
@@ -24999,10 +24829,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 44261,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Villarquemado,Escuela Infantil,DE VILLARQUEMADO,44010410,Centro público,"CL. LARGA, 55-A                                                                 ",44380,978867314
 ,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Villaspesa,Escuela Infantil,DE TERUEL (VILLASPESA),44010525,Centro público,"CL. EL PASO, 1                                                                  ",44190,978221640
 44263,COMUNIDAD AUTÓNOMA DE ARAGÓN,Teruel,Villastar,Escuela Infantil,PEQUEÑALBA,44010631,Centro público,"CL. CAMINO REAL, S/N                                                            ",44130,978680100
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 45001,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Ajofrín,Colegio de Educación Infantil y Primaria,JACINTO GUERRERO,45000011,Centro público,"CL. GAVILANES, 1                                                                ",45110,925390153
 45001,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Ajofrín,Escuela Municipal de Educación Infantil,LA CASA DE LOS DUENDES,45012335,Centro público,"CL. REAL, 102                                                                   ",45110,925390070
 45002,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Alameda de la Sagra,Colegio de Educación Infantil y Primaria,NUESTRA SEÑORA DE LA ASUNCIÓN,45000023,Centro público,"CL. TOLEDO, S/N                                                                 ",45240,925500515
@@ -25583,14 +25409,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 45205,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Yuncos,Escuela Municipal de Educación Infantil,ACUARELA,45013492,Centro público,"CL. GARCILASO DE LA VEGA, 2                                                     ",45210,925557060
 45205,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Yuncos,Instituto de Educación Secundaria,LA CAÑUELA,45006189,Centro público,"CL. MAGALLANES, 2                                                               ",45210,925557923
 45205,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Toledo,Yuncos,Instituto de Educación Secundaria Obligatoria,El Melgar,45014253,Centro público,"C/ LA SAGRA, 26                                                                 ",45210,925169980
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 47004,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Alaejos,Colegio de Educación Infantil y Primaria,MIGUEL DE CERVANTES,47000041,Centro público,"RONDA DEL CASTILLO,41",47510,983 867 344
 47006,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Aldea de San Miguel,Escuela Infantil,LA ALDEÍLLA,47012429,Centro público,CNO. CAÑADA GRANDE 6                                                            ,47000,
 47007,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Aldeamayor de San Martín,Colegio de Educación Infantil y Primaria,MIGUEL DELIBES,47000075,Centro público,"CORDEL DE LAS MERINAS,S/N",47162,983 558 297
@@ -25962,14 +25780,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 47231,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Zaratán,Colegio de Educación Infantil y Primaria,CAÑO DORADO,47011280,Centro público,"CALLE DON SANCHO DEL CAMPO, S/N",47610,
 47231,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Zaratán,Colegio de Educación Infantil y Primaria,VIOLETA MONREAL,47011590,Centro público,"TRAVESÍA DEL CAMINO DE ARRIEROS, S/N",47610,983389175
 47231,COMUNIDAD DE CASTILLA Y LEÓN,Valladolid,Zaratán,Escuela Infantil,5 LOBITOS,47011371,Centro público,NO CONSTA,00000,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 49003,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Alcañices,Colegio de Educación Infantil y Primaria,VIRGEN DE LA SALUD,49000042,Centro público,"LA ATALAYA ALTO DEL PINAR,S/N",49500,980 680 093
 49003,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Alcañices,Escuela Infantil,ALCAÑICES,49010801,Centro público,CALLE PÉREZ MARRÓN  1                                                           ,49500,
 49003,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Alcañices,Instituto de Educación Secundaria,ALISTE,49007528,Centro público,"ATALAYA, S/N",49500,980 680 401
@@ -26111,10 +25921,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 49275,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Zamora,Instituto de Educación Secundaria,POETA CLAUDIO RODRIGUEZ  (Nº 8),49010655,Centro público,"C/. ALMARAZ, 4",49000,980 557 144
 49275,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Zamora,Instituto de Educación Secundaria,RÍO DUERO,49006020,Centro público,"AVENIDA OBISPO ACUÑA, 16",49017,
 49275,COMUNIDAD DE CASTILLA Y LEÓN,Zamora,Zamora,Instituto de Educación Secundaria,UNIVERSIDAD LABORAL,49006019,Centro público,AV. PRINCIPE DE ASTURIAS 53                                                     ,49029,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 50004,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Aguarón,Escuela Infantil,ZAGALICOS,50019032,Centro público,"CL. TEJERO, S/N                                                                 ",50408,976622358
 50006,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Ainzón,Colegio de Educación Infantil y Primaria,EL POMILLO,50017655,Centro público,"CL. DEMETRIO GALÁN BERGUA, S/N",50570,976868676
 50006,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Ainzón,Escuela Infantil,GARNACHICA,50018714,Centro público,PARAJE LALOZ                                                                    ,50570,976868069
@@ -26760,10 +26566,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 50298,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Zuera,Escuela Pública de Música,VILLA DE ZUERA,50019184,Centro público,"CL. CRUZ CUBIERTA, 1",50800,976680002
 50298,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Zuera,Extensión de Escuela Oficial de Idiomas,FERNANDO LÁZARO CARRETER,50017114,Centro público,"CL. PUILATOS, S/N                                                               ",50800,976690483
 50298,COMUNIDAD AUTÓNOMA DE ARAGÓN,Zaragoza,Zuera,Instituto de Educación Secundaria,GALLICUM,50009592,Centro público,"CAMI. DE SAN JUAN, S/N",50800,976680341
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 ,CIUDAD DE CEUTA,Ceuta,Benzú,Colegio de Educación Infantil y Primaria,PABLO RUIZ PICASSO,51000021,Centro público,BDA. BENZÚ,51004,
 51001,CIUDAD DE CEUTA,Ceuta,Ceuta,Centro de Educación Especial,SAN ANTONIO,51000511,Centro público,"C/. LOMA LARGA, S/N",51004,
 51001,CIUDAD DE CEUTA,Ceuta,Ceuta,Centro Privado de Educación Infantil,ÁFRICA,51004747,Centro privado,"CALLE ISIDORO MARTÍNEZ, 12.",51001,
@@ -26809,10 +26611,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 51001,CIUDAD DE CEUTA,Ceuta,Ceuta,Instituto de Educación Secundaria,LUIS DE CAMOENS,51000638,Centro público,"SARGENTO CORIAT,5",51001,
 51001,CIUDAD DE CEUTA,Ceuta,Ceuta,Instituto de Educación Secundaria,PUERTAS DEL CAMPO,51000331,Centro público,"AV. SAN JUAN DE DIOS, 1",51001,
 51001,CIUDAD DE CEUTA,Ceuta,Ceuta,Instituto de Educación Secundaria,SIETE COLINAS,51000298,Centro público,"AV.DE ÁFRICA,S/N",51001,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Centro de Educación Especial,REINA SOFÍA,52004743,Centro público,"C/. GENERAL VILLALBA, S/N",52006,
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Centro Privado Autorizado de Enseñanzas Deportivas,REAL FEDERACIÓN MELILLENSE DE FÚTBOL,52004834,Centro privado,"PLAZA DE LAS CULTURAS, S/N Y AVDA. DONANTES DE SANGRE, S/N",52001,952670052
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Centro Privado de Educación Infantil,CRUZ ROJA,52004846,Centro privado,"CALLE MANUEL FERNÁNDEZ BENÍTEZ, 4",52004,952674434
@@ -26853,7 +26651,3 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Instituto de Educación Secundaria,MIGUEL FERNÁNDEZ,52000658,Centro público,"GRAL. ASTILLEROS, S/N",52006,
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Instituto de Educación Secundaria,RUSADIR,52000701,Centro público,"CALLE GENERAL PICASSO, 1",52002,
 52001,CIUDAD DE MELILLA,Melilla,Melilla,Instituto de Educación Secundaria,VIRGEN DE LA VICTORIA,52000211,Centro público,CARRETERA PURÍSIMA CONCEPCIÓN 14,52005,
-,,,,,,,,,,
-,COMUNIDAD AUTÓNOMA,PROVINCIA,LOCALIDAD,DENOMINACIÓN GENÉRICA,DENOMINACIÓN ESPECÍFICA,CÓDIGO,NATURALEZA,DOMICILIO,CÓD POSTAL,TELÉFONO
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanza a Distancia,CENTRO INTEGRADO DE ENSEÑANZAS REGLADAS A DISTANCIA,28700519,Centro público,"PASEO DEL PRADO, 28, 8ª PLANTA",28014,
-,COMUNIDAD DE MADRID,Madrid,Madrid,Centro Público de Enseñanzas Deportivas,CESED,28077105,Centro público,CALLE DE MARTÍN FIERRO 5,28040,

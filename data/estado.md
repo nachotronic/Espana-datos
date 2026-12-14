@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 09:17 UTC
+Última ejecución: 2026-12-14 09:36 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,20 +78,117 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | error | — | 2026-12-14 09:16 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 09:35 | 2026-12-14 09:35 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: error (57 s)
+### centres_es: ok (50 s)
 
 ```
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 290, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py", line 81, in ejecutar
-    lineas.append("sin municipio (muestra): " + ", ".join(sorted(set(df[df['ine'].isna()]['localidad'].astype(str)))[:30]))
-                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: '<' not supported between instances of 'float' and 'str'
-
+26652 centros, 2985 municipios, 2467 sin municipio
+01: 2 centros de otra provincia (descartados)
+01: 0 centros
+columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO']
+02: 2 centros de otra provincia (descartados)
+02: 371 centros
+03: 2 centros de otra provincia (descartados)
+03: 0 centros
+04: 2 centros de otra provincia (descartados)
+04: 720 centros
+05: 2 centros de otra provincia (descartados)
+05: 142 centros
+06: 2 centros de otra provincia (descartados)
+06: 0 centros
+07: 2 centros de otra provincia (descartados)
+07: 785 centros
+08: 2 centros de otra provincia (descartados)
+08: 3917 centros
+09: 2 centros de otra provincia (descartados)
+09: 231 centros
+10: 2 centros de otra provincia (descartados)
+10: 0 centros
+11: 2 centros de otra provincia (descartados)
+11: 910 centros
+12: 2 centros de otra provincia (descartados)
+12: 0 centros
+13: 2 centros de otra provincia (descartados)
+13: 442 centros
+14: 2 centros de otra provincia (descartados)
+14: 830 centros
+15: 2 centros de otra provincia (descartados)
+15: 0 centros
+16: 2 centros de otra provincia (descartados)
+16: 207 centros
+17: 2 centros de otra provincia (descartados)
+17: 668 centros
+18: 2 centros de otra provincia (descartados)
+18: 923 centros
+19: 2 centros de otra provincia (descartados)
+19: 228 centros
+20: 2 centros de otra provincia (descartados)
+20: 0 centros
+21: 2 centros de otra provincia (descartados)
+21: 490 centros
+22: 2 centros de otra provincia (descartados)
+22: 248 centros
+23: 2 centros de otra provincia (descartados)
+23: 663 centros
+24: 2 centros de otra provincia (descartados)
+24: 327 centros
+25: 2 centros de otra provincia (descartados)
+25: 547 centros
+26: 2 centros de otra provincia (descartados)
+26: 0 centros
+27: 2 centros de otra provincia (descartados)
+27: 0 centros
+28: 3833 centros
+29: 2 centros de otra provincia (descartados)
+29: 1311 centros
+30: 2 centros de otra provincia (descartados)
+30: 988 centros
+31: 2 centros de otra provincia (descartados)
+31: 524 centros
+32: 2 centros de otra provincia (descartados)
+32: 0 centros
+33: 2 centros de otra provincia (descartados)
+33: 616 centros
+34: 2 centros de otra provincia (descartados)
+34: 123 centros
+35: 2 centros de otra provincia (descartados)
+35: 645 centros
+36: 2 centros de otra provincia (descartados)
+36: 0 centros
+37: 2 centros de otra provincia (descartados)
+37: 261 centros
+38: 2 centros de otra provincia (descartados)
+38: 636 centros
+39: 2 centros de otra provincia (descartados)
+39: 359 centros
+40: 2 centros de otra provincia (descartados)
+40: 147 centros
+41: 2 centros de otra provincia (descartados)
+41: 1742 centros
+42: 2 centros de otra provincia (descartados)
+42: 96 centros
+43: 2 centros de otra provincia (descartados)
+43: 719 centros
+44: 2 centros de otra provincia (descartados)
+44: 181 centros
+45: 2 centros de otra provincia (descartados)
+45: 580 centros
+46: 2 centros de otra provincia (descartados)
+46: 0 centros
+47: 2 centros de otra provincia (descartados)
+47: 371 centros
+48: 2 centros de otra provincia (descartados)
+48: 0 centros
+49: 2 centros de otra provincia (descartados)
+49: 141 centros
+50: 2 centros de otra provincia (descartados)
+50: 645 centros
+51: 2 centros de otra provincia (descartados)
+51: 45 centros
+52: 2 centros de otra provincia (descartados)
+52: 40 centros
+sin municipio (muestra): San Pedro Alcántara, Campanillas, Montcada Centre, Aguadulce, Palmar (el) o Lugar de Don Juan, La Cuesta, Torre del Mar, Tafira, Sa Vileta, Corró d'Avall, Estación, Las Lagunas, Quinto, Montornès Centre, Cabezo de Torres, Vecindario, Taco, La Cañada de San Urbano, Centre, Gabia Grande, Churriana, Los Dolores, Puente Tocinos, San Isidro, Tamaraceite, Las Norias, Alberca de las Torres, Mutilva/Mutiloa, Sarriguren, Torreforta
 ```

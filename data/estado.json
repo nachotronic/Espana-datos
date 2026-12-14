@@ -63,13 +63,13 @@
   "resum": "rat', 'Aín'], códigos []; )\nAVISO gravamen 15 2026: 1 municipios sin código (ej. ['Abegondo', 'Ames'], códigos []; Oza-Cesuras)\nAVISO gravamen 17 2026: 1 municipios sin código (ej. ['Agullana', 'Aiguaviva'], códigos []; )\nAVISO gravamen 21 2026: 1 municipios sin código (ej. ['Alájar', 'Aljaraque'], códigos []; )\nAVISO gravamen 24 2026: 1 municipios sin código (ej. ['Acebedo', 'Algadefe'], códigos []; )\nAVISO gravamen 26 2026: 1 municipios sin código (ej. ['Ábalos', 'Agoncillo'], códigos []; Lumbreras de Cameros)\nAVISO gravamen 35 2026: 1 municipios sin código (ej. ['Agaete', 'Agüimes'], códigos []; )\nAVISO gravamen 36 2026: 1 municipios sin código (ej. ['Arbo', 'Barro'], códigos []; Cerdedo-Cotobade)\nAVISO gravamen 37 2026: 1 municipios sin código (ej. ['Abusejo', 'Agallas'], códigos []; )\nAVISO gravamen 39 2026: 1 municipios sin código (ej. ['Alfoz de Lloredo', 'Ampuero'], códigos []; )\nAVISO gravamen 42 2026: 1 municipios sin código (ej. ['Abejar', 'Adradas'], códigos []; )\nAVISO gravamen 43 2026: 1 municipios sin código (ej. ['Aiguamúrcia', 'Albinyana'], códigos []; )\nAVISO gravamen 44 2026: 1 municipios sin código (ej. ['Ababuj', 'Abejuela'], códigos []; )\nAVISO gravamen 46 2026: 2 municipios sin código (ej. ['Ademuz', 'Ador'], códigos []; Énova, l')\nAVISO gravamen 47 2026: 2 municipios sin código (ej. ['Adalia', 'Aguasal'], códigos []; )\nAVISO gravamen 49 2026: 1 municipios sin código (ej. ['Abezames', 'Alcañices'], códigos []; )\ngravamen: 8133 municipios, años 2006-2026"
  },
  "centres_es": {
-  "estat": "error",
-  "intent": "2026-12-14T09:16:12Z",
-  "ok": null,
-  "falla": 3,
-  "falla_des": "2026-12-14T08:36:24Z",
-  "durada": 57,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 290, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py\", line 81, in ejecutar\n    lineas.append(\"sin municipio (muestra): \" + \", \".join(sorted(set(df[df['ine'].isna()]['localidad'].astype(str)))[:30]))\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '<' not supported between instances of 'float' and 'str'\n"
+  "estat": "ok",
+  "intent": "2026-12-14T09:35:27Z",
+  "ok": "2026-12-14T09:35:27Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 50,
+  "resum": "os\n36: 2 centros de otra provincia (descartados)\n36: 0 centros\n37: 2 centros de otra provincia (descartados)\n37: 261 centros\n38: 2 centros de otra provincia (descartados)\n38: 636 centros\n39: 2 centros de otra provincia (descartados)\n39: 359 centros\n40: 2 centros de otra provincia (descartados)\n40: 147 centros\n41: 2 centros de otra provincia (descartados)\n41: 1742 centros\n42: 2 centros de otra provincia (descartados)\n42: 96 centros\n43: 2 centros de otra provincia (descartados)\n43: 719 centros\n44: 2 centros de otra provincia (descartados)\n44: 181 centros\n45: 2 centros de otra provincia (descartados)\n45: 580 centros\n46: 2 centros de otra provincia (descartados)\n46: 0 centros\n47: 2 centros de otra provincia (descartados)\n47: 371 centros\n48: 2 centros de otra provincia (descartados)\n48: 0 centros\n49: 2 centros de otra provincia (descartados)\n49: 141 centros\n50: 2 centros de otra provincia (descartados)\n50: 645 centros\n51: 2 centros de otra provincia (descartados)\n51: 45 centros\n52: 2 centros de otra provincia (descartados)\n52: 40 centros\nsin municipio (muestra): San Pedro Alcántara, Campanillas, Montcada Centre, Aguadulce, Palmar (el) o Lugar de Don Juan, La Cuesta, Torre del Mar, Tafira, Sa Vileta, Corró d'Avall, Estación, Las Lagunas, Quinto, Montornès Centre, Cabezo de Torres, Vecindario, Taco, La Cañada de San Urbano, Centre, Gabia Grande, Churriana, Los Dolores, Puente Tocinos, San Isidro, Tamaraceite, Las Norias, Alberca de las Torres, Mutilva/Mutiloa, Sarriguren, Torreforta"
  },
  "cgpj": {
   "estat": "ok",
