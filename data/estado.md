@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 08:53 UTC
+Última ejecución: 2026-12-14 09:17 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,20 +78,20 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | error | — | 2026-12-14 08:52 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | error | — | 2026-12-14 09:16 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: error (50 s)
+### centres_es: error (57 s)
 
 ```
 Traceback (most recent call last):
   File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 290, in main
     res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py", line 80, in ejecutar
-    lineas.append("sin municipio (muestra): " + ", ".join(sorted(set(df[df['ine'].isna()][col].astype(str)))[:30]))
-                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py", line 81, in ejecutar
+    lineas.append("sin municipio (muestra): " + ", ".join(sorted(set(df[df['ine'].isna()]['localidad'].astype(str)))[:30]))
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 TypeError: '<' not supported between instances of 'float' and 'str'
 
 ```

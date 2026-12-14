@@ -64,12 +64,12 @@
  },
  "centres_es": {
   "estat": "error",
-  "intent": "2026-12-14T08:52:56Z",
+  "intent": "2026-12-14T09:16:12Z",
   "ok": null,
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-14T08:36:24Z",
-  "durada": 50,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 290, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py\", line 80, in ejecutar\n    lineas.append(\"sin municipio (muestra): \" + \", \".join(sorted(set(df[df['ine'].isna()][col].astype(str)))[:30]))\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '<' not supported between instances of 'float' and 'str'\n"
+  "durada": 57,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 290, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py\", line 81, in ejecutar\n    lineas.append(\"sin municipio (muestra): \" + \", \".join(sorted(set(df[df['ine'].isna()]['localidad'].astype(str)))[:30]))\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '<' not supported between instances of 'float' and 'str'\n"
  },
  "cgpj": {
   "estat": "ok",
