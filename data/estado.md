@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 08:37 UTC
+Última ejecución: 2026-12-14 08:53 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,81 +78,20 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | avís | — | 2026-12-14 08:36 | mensual |
-| biblioteques_es — Biblioteca Nacional, Directori de biblioteques espanyoles | error | — | 2026-12-14 08:37 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | error | — | 2026-12-14 08:52 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: avís (45 s)
-
-```
-ERROR: ninguna provincia
-01: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-02: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-03: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-04: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-05: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-06: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-07: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-08: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-09: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-10: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-11: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-12: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-13: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-14: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-15: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-16: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-17: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-18: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-19: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-20: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-21: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-22: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-23: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-24: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-25: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-26: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-27: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-28: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-29: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-30: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-31: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-32: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-33: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-34: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-35: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-36: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-37: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-38: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-39: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-40: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-41: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-42: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-43: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-44: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-45: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-46: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-47: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-48: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-49: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-50: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-51: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-52: ERROR sin columna de municipio (['COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'LOCALIDAD', 'DENOMINACIÓN GENÉRICA', 'DENOMINACIÓN ESPECÍFICA', 'CÓDIGO', 'NATURALEZA', 'DOMICILIO', 'CÓD POSTAL', 'TELÉFONO'])
-```
-
-### biblioteques_es: error (7 s)
+### centres_es: error (50 s)
 
 ```
 Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 291, in main
+  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 290, in main
     res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/biblioteques_es.py", line 24, in ejecutar
-    raw = get(URL, timeout=180).content
-          ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/comun.py", line 58, in get
-    r.raise_for_status()
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.bne.es/media/datosgob/dibi/bibliotecas-cp1252.csv
+  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/centres_es.py", line 80, in ejecutar
+    lineas.append("sin municipio (muestra): " + ", ".join(sorted(set(df[df['ine'].isna()][col].astype(str)))[:30]))
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'float' and 'str'
 
 ```
