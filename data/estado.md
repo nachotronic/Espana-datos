@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-14 10:35 UTC
+Última ejecución: 2026-12-14 12:35 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -78,11 +78,11 @@
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 08:44 | 2026-12-12 08:44 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-12 10:50 | 2026-12-12 10:50 | mensual |
-| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 10:28 | 2026-12-14 10:28 | mensual |
+| centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-14 11:56 | 2026-12-14 11:56 | mensual |
 
 ## Detalle de la última ejecución
 
-### centres_es: ok (375 s)
+### centres_es: ok (2305 s)
 
 ```
 34846 centros, 4386 municipios, 8 sin municipio
@@ -190,6 +190,7 @@ columnas: ['ine', 'COMUNIDAD AUTÓNOMA', 'PROVINCIA', 'localidad', 'DENOMINACIÓ
 51: 45 centros
 52: 2 centros de otra provincia (descartados)
 52: 40 centros
-810 fichas consultadas para localidades que no son municipios
+0 fichas consultadas para localidades que no son municipios
+tipo desde la ficha: 5547 nuevas, 5547 centros siguen sin tipo
 sin municipio (muestra): Noáin, Os Cabalos, Imárcoain
 ```
