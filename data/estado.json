@@ -10,38 +10,38 @@
  },
  "aeat_vivienda": {
   "estat": "ok",
-  "intent": "2026-12-12T08:44:10Z",
-  "ok": "2026-12-12T08:44:10Z",
+  "intent": "2026-12-16T04:02:03Z",
+  "ok": "2026-12-16T04:02:03Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 18,
-  "resum": "2023: 405 municipios (jrubik398550fc8595f66d9764a92a177519b0c947b77.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %\n2024: 408 municipios (jrubikf51e805519b77c14638914bf8be47b12345122c36.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %\n2025: sin publicar (HTTPError: 404 Client Error: Not Found for url: https://sede.agenciatributaria.gob.es/AEAT/)\n813 filas en el ámbito"
+  "durada": 7,
+  "resum": "2023: ya guardado\n2024: ya guardado\n2025: sin publicar (HTTPError: 404 Client Error: Not Found for url: https://sede.agenciatributaria.gob.es/AEAT/)"
  },
  "afiliats_ss": {
   "estat": "ok",
-  "intent": "2026-12-12T10:50:23Z",
-  "ok": "2026-12-12T10:50:23Z",
+  "intent": "2026-12-16T04:02:10Z",
+  "ok": "2026-12-16T04:02:10Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 57,
-  "resum": "34 ficheros municipales en la web\n2026-10: 8125 municipios\n2026-09: 8126 municipios\n2026-08: 8124 municipios\n2026-07: 8125 municipios\n2026-06: 8120 municipios\n2026-05: 8113 municipios\n2026-04: 8111 municipios\n2026-03: 8107 municipios\n2026-02: 8110 municipios\n2026-01: 8109 municipios\n2025-12: 8112 municipios\n2025-11: 8114 municipios\n2025-10: 8116 municipios\n2024-12: 8111 municipios\n14 meses guardados (2024-12 a 2026-10), 113623 filas\nsectores 2026-10: 8170 municipios"
+  "durada": 6,
+  "resum": "35 ficheros municipales en la web\n2026-11: 8124 municipios\n14 meses guardados (2024-12 a 2026-11), 113631 filas\nsectores 2026-10: ya guardado"
  },
  "anuari_aeat": {
   "estat": "ok",
-  "intent": "2026-12-10T09:28:53Z",
-  "ok": "2026-12-10T09:28:53Z",
+  "intent": "2026-12-16T02:34:52Z",
+  "ok": "2026-12-16T02:34:52Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 68,
+  "durada": 65,
   "resum": "IRPF provincial: años 2009-2024\nsalarios: años 2009-2025\npensiones: años 2009-2025\nIRPF municipal: 3021 municipios de Girona, años 2013-2024 (74 filas de España sin código)"
  },
  "banca": {
   "estat": "ok",
-  "intent": "2026-12-10T14:41:22Z",
-  "ok": "2026-12-10T14:41:22Z",
+  "intent": "2026-12-16T02:52:46Z",
+  "ok": "2026-12-16T02:52:46Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 2,
+  "durada": 3,
   "resum": "BdE 4.28: 70765 filas, 219 provincias, 1970-12–2026-06\nEuríbor: 395 meses, 1994-01–2026-11, último 3.3139048 %"
  },
  "biblioteques_es": {
@@ -55,173 +55,173 @@
  },
  "cadastre": {
   "estat": "avís",
-  "intent": "2026-12-10T15:24:12Z",
+  "intent": "2026-12-16T03:04:24Z",
   "ok": null,
-  "falla": 1,
+  "falla": 2,
   "falla_des": "2026-12-10T15:24:12Z",
-  "durada": 702,
+  "durada": 467,
   "resum": "rat', 'Aín'], códigos []; )\nAVISO gravamen 15 2026: 1 municipios sin código (ej. ['Abegondo', 'Ames'], códigos []; Oza-Cesuras)\nAVISO gravamen 17 2026: 1 municipios sin código (ej. ['Agullana', 'Aiguaviva'], códigos []; )\nAVISO gravamen 21 2026: 1 municipios sin código (ej. ['Alájar', 'Aljaraque'], códigos []; )\nAVISO gravamen 24 2026: 1 municipios sin código (ej. ['Acebedo', 'Algadefe'], códigos []; )\nAVISO gravamen 26 2026: 1 municipios sin código (ej. ['Ábalos', 'Agoncillo'], códigos []; Lumbreras de Cameros)\nAVISO gravamen 35 2026: 1 municipios sin código (ej. ['Agaete', 'Agüimes'], códigos []; )\nAVISO gravamen 36 2026: 1 municipios sin código (ej. ['Arbo', 'Barro'], códigos []; Cerdedo-Cotobade)\nAVISO gravamen 37 2026: 1 municipios sin código (ej. ['Abusejo', 'Agallas'], códigos []; )\nAVISO gravamen 39 2026: 1 municipios sin código (ej. ['Alfoz de Lloredo', 'Ampuero'], códigos []; )\nAVISO gravamen 42 2026: 1 municipios sin código (ej. ['Abejar', 'Adradas'], códigos []; )\nAVISO gravamen 43 2026: 1 municipios sin código (ej. ['Aiguamúrcia', 'Albinyana'], códigos []; )\nAVISO gravamen 44 2026: 1 municipios sin código (ej. ['Ababuj', 'Abejuela'], códigos []; )\nAVISO gravamen 46 2026: 2 municipios sin código (ej. ['Ademuz', 'Ador'], códigos []; Énova, l')\nAVISO gravamen 47 2026: 2 municipios sin código (ej. ['Adalia', 'Aguasal'], códigos []; )\nAVISO gravamen 49 2026: 1 municipios sin código (ej. ['Abezames', 'Alcañices'], códigos []; )\ngravamen: 8133 municipios, años 2006-2026"
  },
  "centres_es": {
   "estat": "ok",
-  "intent": "2026-12-14T12:49:41Z",
-  "ok": "2026-12-14T12:49:41Z",
+  "intent": "2026-12-16T04:02:16Z",
+  "ok": "2026-12-16T04:02:16Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 69,
-  "resum": "descartados)\n31: 524 centros\n32: 2 centros de otra provincia (descartados)\n32: 202 centros\n33: 2 centros de otra provincia (descartados)\n33: 616 centros\n34: 2 centros de otra provincia (descartados)\n34: 123 centros\n35: 2 centros de otra provincia (descartados)\n35: 645 centros\n36: 2 centros de otra provincia (descartados)\n36: 629 centros\n37: 2 centros de otra provincia (descartados)\n37: 261 centros\n38: 2 centros de otra provincia (descartados)\n38: 636 centros\n39: 2 centros de otra provincia (descartados)\n39: 359 centros\n40: 2 centros de otra provincia (descartados)\n40: 147 centros\n41: 2 centros de otra provincia (descartados)\n41: 1742 centros\n42: 2 centros de otra provincia (descartados)\n42: 96 centros\n43: 2 centros de otra provincia (descartados)\n43: 719 centros\n44: 2 centros de otra provincia (descartados)\n44: 181 centros\n45: 2 centros de otra provincia (descartados)\n45: 580 centros\n46: 2 centros de otra provincia (descartados)\n46: 2076 centros\n47: 2 centros de otra provincia (descartados)\n47: 371 centros\n48: 2 centros de otra provincia (descartados)\n48: 771 centros\n49: 2 centros de otra provincia (descartados)\n49: 141 centros\n50: 2 centros de otra provincia (descartados)\n50: 645 centros\n51: 2 centros de otra provincia (descartados)\n51: 45 centros\n52: 2 centros de otra provincia (descartados)\n52: 40 centros\n0 fichas consultadas para localidades que no son municipios\ntipo desde la ficha: 0 nuevas, 0 centros siguen sin tipo\nsin municipio (muestra): Noáin, Os Cabalos, Imárcoain"
+  "durada": 52,
+  "resum": "descartados)\n31: 524 centros\n32: 2 centros de otra provincia (descartados)\n32: 202 centros\n33: 2 centros de otra provincia (descartados)\n33: 616 centros\n34: 2 centros de otra provincia (descartados)\n34: 123 centros\n35: 2 centros de otra provincia (descartados)\n35: 645 centros\n36: 2 centros de otra provincia (descartados)\n36: 629 centros\n37: 2 centros de otra provincia (descartados)\n37: 261 centros\n38: 2 centros de otra provincia (descartados)\n38: 636 centros\n39: 2 centros de otra provincia (descartados)\n39: 359 centros\n40: 2 centros de otra provincia (descartados)\n40: 147 centros\n41: 2 centros de otra provincia (descartados)\n41: 1742 centros\n42: 2 centros de otra provincia (descartados)\n42: 96 centros\n43: 2 centros de otra provincia (descartados)\n43: 719 centros\n44: 2 centros de otra provincia (descartados)\n44: 181 centros\n45: 2 centros de otra provincia (descartados)\n45: 580 centros\n46: 2 centros de otra provincia (descartados)\n46: 2076 centros\n47: 2 centros de otra provincia (descartados)\n47: 371 centros\n48: 2 centros de otra provincia (descartados)\n48: 772 centros\n49: 2 centros de otra provincia (descartados)\n49: 141 centros\n50: 2 centros de otra provincia (descartados)\n50: 645 centros\n51: 2 centros de otra provincia (descartados)\n51: 45 centros\n52: 2 centros de otra provincia (descartados)\n52: 40 centros\n0 fichas consultadas para localidades que no son municipios\ntipo desde la ficha: 0 nuevas, 0 centros siguen sin tipo\nsin municipio (muestra): Noáin, Os Cabalos, Imárcoain"
  },
  "cgpj": {
   "estat": "ok",
-  "intent": "2026-12-10T14:49:02Z",
-  "ok": "2026-12-10T14:49:02Z",
+  "intent": "2026-12-16T03:00:19Z",
+  "ok": "2026-12-16T03:00:19Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 242,
+  "durada": 119,
   "resum": "rzosa medidas proteccion menores | Expedientes de dominio | Expedientes relativos a patria potestad (Ejercicio inadecuado/desacuerdo) | Extraccion de organos de donantes vivos | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores,  no consensuada | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores, consensuadas | INCIDENTES EN PROCESOS FAMILIA, INFANCIA Y CAPACIDAD. TOTAL | INCIDENTES TOTAL CIVIL | INTERNAMIENTOS | INTERNAMIENTOS DE LARGA DURACION SUJETOS A SEGUIMIENTO Y CONTROL | Incidentes Concursales (Civil) | Incidentes del Art. 241.1 LOPJ (Civil) | Incidentes del Art. 241.1 LO\nOUJII021 (llancaments): años 2013-2025, partidos de Girona 49, procedimientos 4: Consecuencia proc. Ejecucion hipotecaria | Consecuencia proc. Ley Arrendamientos Urbanos | Otros | TOTAL LANZAMIENTOS PRACTICADOS\nOUJII012 (impagament): años 2021-2025, partidos de Girona 49, procedimientos 5: Decreto final por archivo para ejecucion (art. 440.3 pf.5 LEC) | Decreto final por enervacion (art. 22.4 LEC) | Decreto final por entrega de posesion (art.440.3 pf.6 LEC) | Decreto final por otras causas (arts. 22.1 y 242.1 LEC) | Total\nOUJII009 (concursos): años 2016-2025, partidos de Girona 48, procedimientos 1: Numero\nOUSCN002 (scn): años 2012-2025, partidos de Girona 39, procedimientos 4: DILIGENCIAS EN COMISION. TOTAL | EMBARGOS | LANZAMIENTOS | OTRAS DILIGENCIAS EN COMISION"
  },
  "condemnats": {
   "estat": "avís",
-  "intent": "2026-12-11T20:05:27Z",
+  "intent": "2026-12-16T02:58:28Z",
   "ok": "2026-12-10T14:47:25Z",
-  "falla": 1,
+  "falla": 2,
   "falla_des": "2026-12-11T20:05:27Z",
-  "durada": 138,
+  "durada": 112,
   "resum": "INE condenados: 6201 filas (2013-2025), origen 5512, tipos 61\nINE población 56947: 915840 filas, 2002-07-2025-07\nInterior detenciones: 44096 filas (2010-2025), países 52\n\nFicheros restaurados (habrían perdido más de la mitad):\ndata/processed/condemnats/detinguts_pais.csv: 111 KB -> 23 KB, restaurat"
  },
  "conjuntura": {
   "estat": "ok",
-  "intent": "2026-12-10T09:30:00Z",
-  "ok": "2026-12-10T09:30:00Z",
+  "intent": "2026-12-16T02:35:57Z",
+  "ok": "2026-12-16T02:35:57Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 8,
+  "durada": 6,
   "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 89485 filas de Girona, meses 202601-202611\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 89485 filas de Girona, meses 202601-202611\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 89485 filas de Girona, meses 202601-202611"
  },
  "demografia": {
   "estat": "ok",
-  "intent": "2026-12-10T14:29:06Z",
-  "ok": "2026-12-10T14:29:06Z",
+  "intent": "2026-12-16T02:48:02Z",
+  "ok": "2026-12-16T02:48:02Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 730,
-  "resum": "incia: 53 series, último año 2025\nINE 1478 IDB: indicador coyuntural de fecundidad por provincia: 265 series, último año 2025\nINE 1581 IDB: edad media a la maternidad por provincia: 261 series, último año 2025\nINE 1482 IDB: tasa bruta de mortalidad por provincia: 53 series, último año 2025\nINE 1484 IDB: tasa de mortalidad infantil por provincia: 159 series, último año 2025\nINE 1487 IDB: saldo vegetativo por mil habitantes por provincia: 53 series, último año 2025\nINE 1485 IDB: esperanza de vida al nacimiento por provincia: 156 series, último año 2025\nINE 73035 ECM: defunciones por causas (capítulos) por sexo y provincia: 2862 series, último año 2025\nINE 6510 Nacimientos por grupo de edad de la madre (Girona): 1404 series, último año 2025\nINE 6549 Defunciones por sexo y grupo de edad (Girona): 3276 series, último año 2025\nCatSalut diario: 2017-01-01 a 2026-11-20, Girona 672752 defunciones\nCatSalut por ABS y mes: 380 ABS, 2017-01 a 2026-11\nCatSalut por edad (RS Girona): 4037 filas\nnoms: años 1997-2025 (29 bajados), 1485 nombres en 2025; primeros BIEL y JULIA; comarcas ['$denoAmbit', 'Alt Camp', 'Alt Empordà', 'Alt Penedès', 'Alt Urgell', 'Anoia', 'Bages', 'Baix Camp', 'Baix Ebre', 'Baix Empordà', 'Baix Llobregat', 'Baix Penedès', 'Barcelonès', 'Berguedà', 'Conca de Barberà', 'Garraf', 'Garrotxa', 'Gironès', 'Maresme', 'Montsià', 'Osona', \"Pla d'Urgell\", \"Pla de l'Estany\", 'Segarra', 'Segrià', 'Selva', 'Tarragonès', 'Terra Alta', 'Urgell', 'Vallès Occidental', 'Vallès Oriental']"
+  "durada": 278,
+  "resum": "vincia: 53 series, último año 2025\nINE 1478 IDB: indicador coyuntural de fecundidad por provincia: 265 series, último año 2025\nINE 1581 IDB: edad media a la maternidad por provincia: 261 series, último año 2025\nINE 1482 IDB: tasa bruta de mortalidad por provincia: 53 series, último año 2025\nINE 1484 IDB: tasa de mortalidad infantil por provincia: 159 series, último año 2025\nINE 1487 IDB: saldo vegetativo por mil habitantes por provincia: 53 series, último año 2025\nINE 1485 IDB: esperanza de vida al nacimiento por provincia: 156 series, último año 2025\nINE 73035 ECM: defunciones por causas (capítulos) por sexo y provincia: 2862 series, último año 2025\nINE 6510 Nacimientos por grupo de edad de la madre (Girona): 1404 series, último año 2025\nINE 6549 Defunciones por sexo y grupo de edad (Girona): 3276 series, último año 2025\nCatSalut diario: 2017-01-01 a 2026-11-20, Girona 672752 defunciones\nCatSalut por ABS y mes: 380 ABS, 2017-01 a 2026-11\nCatSalut por edad (RS Girona): 4037 filas\nnoms: años 1997-2025 (2 bajados), 1485 nombres en 2025; primeros BIEL y JULIA; comarcas ['$denoAmbit', 'Alt Camp', 'Alt Empordà', 'Alt Penedès', 'Alt Urgell', 'Anoia', 'Bages', 'Baix Camp', 'Baix Ebre', 'Baix Empordà', 'Baix Llobregat', 'Baix Penedès', 'Barcelonès', 'Berguedà', 'Conca de Barberà', 'Garraf', 'Garrotxa', 'Gironès', 'Maresme', 'Montsià', 'Osona', \"Pla d'Urgell\", \"Pla de l'Estany\", 'Segarra', 'Segrià', 'Selva', 'Tarragonès', 'Terra Alta', 'Urgell', 'Vallès Occidental', 'Vallès Oriental']"
  },
  "dgt": {
   "estat": "ok",
-  "intent": "2026-12-10T15:20:49Z",
-  "ok": "2026-12-10T15:20:49Z",
+  "intent": "2026-12-16T03:04:23Z",
+  "ok": "2026-12-16T03:04:23Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 203,
-  "resum": "94 meses nuevos\n2023-08: 99790 vehículos en Girona\n2023-09: 112725 vehículos en Girona\n2023-10: 141045 vehículos en Girona\n2023-11: 134202 vehículos en Girona\n2023-12: 127658 vehículos en Girona\n2024-01: 117036 vehículos en Girona\n2024-02: 134018 vehículos en Girona\n2024-03: 148796 vehículos en Girona\n2024-04: 154004 vehículos en Girona\n2024-05: 158789 vehículos en Girona\n2024-06: 166021 vehículos en Girona\n2024-07: 150215 vehículos en Girona\n2024-08: 97890 vehículos en Girona\n2024-09: 130367 vehículos en Girona\n2024-10: 151548 vehículos en Girona\n2024-11: 140976 vehículos en Girona\n2024-12: 166690 vehículos en Girona\n2025-01: 125425 vehículos en Girona\n2025-02: 147085 vehículos en Girona\n2025-03: 179345 vehículos en Girona\n2025-04: 162550 vehículos en Girona\n2025-05: 185750 vehículos en Girona\n2025-06: 194021 vehículos en Girona\n2025-07: 179039 vehículos en Girona\n2025-08: 113138 vehículos en Girona\n2025-09: 154363 vehículos en Girona\n2025-10: 176870 vehículos en Girona\n2025-11: 160698 vehículos en Girona\n2025-12: 166146 vehículos en Girona\n2026-01: 130543 vehículos en Girona\n2026-02: 161682 vehículos en Girona\n2026-03: 210097 vehículos en Girona\n2026-04: 180135 vehículos en Girona\n2026-05: 189626 vehículos en Girona\n2026-06: 217004 vehículos en Girona\n2026-07: 189104 vehículos en Girona\n2026-08: 126610 vehículos en Girona\n2026-09: 169941 vehículos en Girona\n2026-10: 177323 vehículos en Girona\n2026-11: aún no publicado"
+  "durada": 1,
+  "resum": "1 meses nuevos\n2026-11: 175853 vehículos en Girona"
  },
  "energia": {
   "estat": "ok",
-  "intent": "2026-12-11T11:26:35Z",
-  "ok": "2026-12-11T11:26:35Z",
+  "intent": "2026-12-16T03:12:11Z",
+  "ok": "2026-12-16T03:12:11Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 119,
-  "resum": "certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28\nrecarga: 2359 puntos\ncobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)"
+  "durada": 17,
+  "resum": "cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)"
  },
  "eurostat": {
   "estat": "ok",
-  "intent": "2026-12-11T09:36:15Z",
-  "ok": "2026-12-11T09:36:15Z",
+  "intent": "2026-12-16T02:52:41Z",
+  "ok": "2026-12-16T02:52:41Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 38,
+  "durada": 6,
   "resum": "nama_10r_3gdp: 94326 filas, 1346 regiones, 2000–2024\nnama_10r_3gva: 1518 filas, 6 regiones, 2000–2024\nnama_10r_3empers: 1518 filas, 6 regiones, 2000–2024\ntour_occ_nin3: 17055 filas, 1312 regiones, 2020–2025\ndemo_r_gind3: 201056 filas, 1619 regiones, 2000–2026"
  },
  "exportacions": {
   "estat": "ok",
-  "intent": "2026-12-10T14:45:33Z",
-  "ok": "2026-12-10T14:45:33Z",
+  "intent": "2026-12-16T02:56:56Z",
+  "ok": "2026-12-16T02:56:56Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 66,
-  "resum": "punto de partida: copia de girona-dades\npoblación INE (2852?nult=10): 53 zonas, años 2012-2021\nSin cambios (99 periodos publicados, último 2026-09)"
+  "durada": 55,
+  "resum": "población INE (2852?nult=10): 53 zonas, años 2012-2021\nSin cambios (99 periodos publicados, último 2026-09)"
  },
  "geometria": {
   "estat": "ok",
-  "intent": "2026-12-10T09:39:39Z",
-  "ok": "2026-12-10T09:39:39Z",
+  "intent": "2026-12-16T01:27:30Z",
+  "ok": "2026-12-16T01:27:30Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 91,
+  "durada": 66,
   "resum": "36477 secciones, 8132 municipios (CRS origen EPSG:25830)"
  },
  "hospitals": {
   "estat": "ok",
-  "intent": "2026-12-10T15:20:11Z",
-  "ok": "2026-12-10T15:20:11Z",
+  "intent": "2026-12-16T03:04:13Z",
+  "ok": "2026-12-16T03:04:13Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 6,
-  "resum": "CNH 2020: 837 hospitales, 157249 camas; Girona 2927\nCNH 2021: 831 hospitales, 158648 camas; Girona 2927\nCNH 2022: 832 hospitales, 158567 camas; Girona 2941\nCNH 2023: 845 hospitales, 159049 camas; Girona 2941\nCNH 2024: 840 hospitales, 159587 camas; Girona 2944\nCNH 2025: 848 hospitales, 159679 camas; Girona 2944"
+  "durada": 1,
+  "resum": "CNH: sin años nuevos (2020, 2021, 2022, 2023, 2024, 2025)"
  },
  "imv": {
   "estat": "ok",
-  "intent": "2026-12-10T14:27:48Z",
-  "ok": "2026-12-10T14:27:48Z",
+  "intent": "2026-12-16T02:47:58Z",
+  "ok": "2026-12-16T02:47:58Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 76,
-  "resum": "IMV: 35 dosieres (202401–202611), 35 meses nuevos, 35 en total\nGirona 2026-11: 11,564 hogares, 40,500 personas\npoblación: 245 filas, 2002-01–2026-01"
+  "durada": 4,
+  "resum": "IMV: 35 dosieres (202401–202611), 0 meses nuevos, 35 en total\nGirona 2026-11: 11,564 hogares, 40,500 personas\npoblación: 1272 filas, 2002-07–2025-07"
  },
  "ine": {
   "estat": "avís",
-  "intent": "2026-12-10T13:08:33Z",
+  "intent": "2026-12-16T01:30:44Z",
   "ok": "2026-12-10T10:43:47Z",
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-10T11:49:00Z",
-  "durada": 4255,
+  "durada": 3599,
   "resum": "540 tablas del Atlas\n53687: ERROR KeyError: 'Municipios'\n53688: ERROR KeyError: 'Municipios'\n53689: ERROR KeyError: 'Municipios'\n53690: ERROR KeyError: 'Municipios'\n53692: ERROR KeyError: 'Municipios'\n53693: ERROR KeyError: 'Municipios'\n53694: ERROR KeyError: 'Municipios'\n53695: ERROR KeyError: 'Municipios'\n53696: ERROR KeyError: 'Municipios'\n53776: ERROR KeyError: 'Municipios'\n31016: 52 provincias\n31017: 52 provincias\n31018: 52 provincias\n31019: 52 provincias\n31020: 52 provincias\n31021: 52 provincias\n31022: 52 provincias\n31023: 52 provincias\n31024: 52 provincias\n37697: 52 provincias"
  },
  "ine_cens": {
   "estat": "ok",
-  "intent": "2026-12-10T14:53:05Z",
-  "ok": "2026-12-10T14:53:05Z",
+  "intent": "2026-12-16T03:02:19Z",
+  "ok": "2026-12-16T03:02:19Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 116,
+  "durada": 115,
   "resum": "cens_sitprof (69993): 248640 files, anys 2021-2024, 4144 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'SITUACIÓN PROFESIONAL': ['Total', 'Trabajador por cuenta ajena fijo o indefinido, y otra situación', 'Trabajador por cuenta ajena temporal', 'Trabajador por cuenta propia que emplea personal', 'Trabajador por cuenta propia que no emplea personal'], 'Tipo de dato': ['Dato base'], 'Relación con la actividad': ['Ocupado/a']}\nipva_mun (59060): 19036 files, anys 2011-2024, 719 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice']}\nipva_prov (59058): 3969 files, anys 2011-2024, 49 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice'], 'Tipo de vivienda': ['Vivienda colectiva', 'Vivienda unifamiliar']}\ndivorcis (20173): 2646 files, anys 2013-2025, 53 àmbits; dimensions {'Tipo de disolución matrimonial': ['Divorcios', 'Nulidades', 'Separaciones', 'Total'], 'Tipo de dato': ['Dato base']}\nnacionalitat_esp (70011): 2340 files, anys 2013-2025, 20 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'Tipo de dato': ['Dato base'], 'Modo de adquisición de la nacionalidad': ['Otros', 'Residencia', 'Total']}"
  },
  "interior": {
   "estat": "ok",
-  "intent": "2026-12-10T14:46:39Z",
-  "ok": "2026-12-10T14:46:39Z",
+  "intent": "2026-12-16T02:57:51Z",
+  "ok": "2026-12-16T02:57:51Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 47,
-  "resum": "e los Reyes, San Vicente del Raspeig/Sant Vicent del Raspeig, Sanlúcar de Barrameda, Sant Adrià de Besòs, Sant Andreu de la Barca, Sant Antoni de Portmany, Sant Boi de Llobregat, Sant Cugat del Vallès, Sant Feliu de Guíxols, Sant Feliu de Llobregat, Sant Joan Despí, Sant Joan d'Alacant, Sant Josep de sa Talaia, Sant Just Desvern, Sant Pere de Ribes, Sant Quirze del Vallès, Sant Vicenç dels Horts, Santa Coloma de Gramenet, Santa Cruz de Tenerife, Santa Eulària des Riu, Santa Lucía de Tirajana, Santa Perpètua de Mogoda, Santa Pola, Santander, Santiago de Compostela, Santurtzi, Segovia, Seseña, Sestao, Sevilla, Siero, Silla, Sitges, Soria, Sueca, Tacoronte, Talavera de la Reina, Tarragona, Teguise, Telde, Terrassa, Teruel, Toledo, Tolosa, Tomares, Tomelloso, Torre-Pacheco, Torrejón de Ardoz, Torrelavega, Torrelodones, Torremolinos, Torrent, Torres de Cotillas (Las), Torrevieja, Torrox, Tortosa, Totana, Tres Cantos, Tudela, Tías, Utrera, Valdemoro, Valdepeñas, Valencia, Vall d'Uixó (la), Valladolid, Valle de Egüés/Eguesibar, Valls, Vendrell (El), Vera, Vic, Vigo, Vila-real, Vila-seca, Viladecans, Vilafranca del Penedès, Vilagarcía de Arousa, Vilanova i la Geltrú, Vilassar de Mar, Villajoyosa/Vila Joiosa (la), Villanueva de la Cañada, Villanueva de la Serena, Villarrobledo, Villaviciosa de Odón, Villena, Vinaròs, Vitoria-Gasteiz, Vélez-Málaga, Vícar, Xirivella, Xàtiva, Yecla, Zamora, Zaragoza, Zarautz, Zubia, La, Águilas, Ávila, Écija, Úbeda; años 2018-2026; último periodo: 2026T2"
+  "durada": 36,
+  "resum": "e los Reyes, San Vicente del Raspeig/Sant Vicent del Raspeig, Sanlúcar de Barrameda, Sant Adrià de Besòs, Sant Andreu de la Barca, Sant Antoni de Portmany, Sant Boi de Llobregat, Sant Cugat del Vallès, Sant Feliu de Guíxols, Sant Feliu de Llobregat, Sant Joan Despí, Sant Joan d'Alacant, Sant Josep de sa Talaia, Sant Just Desvern, Sant Pere de Ribes, Sant Quirze del Vallès, Sant Vicenç dels Horts, Santa Coloma de Gramenet, Santa Cruz de Tenerife, Santa Eulària des Riu, Santa Lucía de Tirajana, Santa Perpètua de Mogoda, Santa Pola, Santander, Santiago de Compostela, Santurtzi, Segovia, Seseña, Sestao, Sevilla, Siero, Silla, Sitges, Soria, Sueca, Tacoronte, Talavera de la Reina, Tarragona, Teguise, Telde, Terrassa, Teruel, Toledo, Tolosa, Tomares, Tomelloso, Torre-Pacheco, Torrejón de Ardoz, Torrelavega, Torrelodones, Torremolinos, Torrent, Torres de Cotillas (Las), Torrevieja, Torrox, Tortosa, Totana, Tres Cantos, Tudela, Tías, Utrera, Valdemoro, Valdepeñas, Valencia, Vall d'Uixó (la), Valladolid, Valle de Egüés/Eguesibar, Valls, Vendrell (El), Vera, Vic, Vigo, Vila-real, Vila-seca, Viladecans, Vilafranca del Penedès, Vilagarcía de Arousa, Vilanova i la Geltrú, Vilassar de Mar, Villajoyosa/Vila Joiosa (la), Villanueva de la Cañada, Villanueva de la Serena, Villarrobledo, Villaviciosa de Odón, Villena, Vinaròs, Vitoria-Gasteiz, Vélez-Málaga, Vícar, Xirivella, Xàtiva, Yecla, Zamora, Zaragoza, Zarautz, Zubia, La, Águilas, Ávila, Écija, Úbeda; años 2018-2026; último periodo: 2026T3"
  },
  "liquidacions": {
   "estat": "ok",
-  "intent": "2026-12-10T16:28:40Z",
-  "ok": "2026-12-10T16:28:40Z",
+  "intent": "2026-12-16T03:02:18Z",
+  "ok": "2026-12-16T03:02:18Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 3885,
-  "resum": "anys 2010-2025 (avanç); 6336 ajuntaments el 2025, 4865 amb taxa d'escombraries"
+  "durada": 0,
+  "resum": "sense baixar (última baixada 2026-12-10); anys 2010-2025"
  },
  "mapaelectoral": {
   "estat": "ok",
-  "intent": "2026-12-11T12:10:41Z",
-  "ok": "2026-12-11T12:10:41Z",
+  "intent": "2026-12-16T03:12:28Z",
+  "ok": "2026-12-16T03:12:28Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 625,
+  "durada": 347,
   "resum": "709, 'MU': 8105}\nE20091: 238064 filas de votos, zonas {'SE': 35544, 'MU': 8108}\nE20141: 325232 filas de votos, zonas {'SE': 36137, 'MU': 8115}\nE20191: 300851 filas de votos, zonas {'SE': 36296, 'MU': 8130}\nE20241: 281851 filas de votos, zonas {'SE': 36490, 'MU': 8131}\nM20071: 23030 filas de votos, zonas {'MU': 8074}\nM20111: 188555 filas de votos, zonas {'SE': 35922, 'MU': 8079}\nM20151: 211596 filas de votos, zonas {'SE': 36200, 'MU': 8088}\nM20191: 215338 filas de votos, zonas {'SE': 36291, 'MU': 8121}\nM20231: 210773 filas de votos, zonas {'SE': 36415, 'MU': 8086}\nG19771: 39980 filas de votos, zonas {'MU': 7984}\nG19791: 40455 filas de votos, zonas {'MU': 7994}\nG19821: 46591 filas de votos, zonas {'MU': 7906}\nG19861: 41267 filas de votos, zonas {'MU': 8038}\nG19891: 41839 filas de votos, zonas {'MU': 8060}\nG19931: 41208 filas de votos, zonas {'MU': 8082}\nG19961: 34158 filas de votos, zonas {'MU': 8090}\nG20001: 36259 filas de votos, zonas {'MU': 8102}\nE19871: 49356 filas de votos, zonas {'MU': 8054}\nE19891: 47792 filas de votos, zonas {'MU': 8057}\nE19941: 45635 filas de votos, zonas {'MU': 8087}\nE19991: 43342 filas de votos, zonas {'MU': 8097}\nM19791: 16874 filas de votos, zonas {'MU': 7644}\nM19831: 18368 filas de votos, zonas {'MU': 7760}\nM19871: 20292 filas de votos, zonas {'MU': 7941}\nM19911: 21461 filas de votos, zonas {'MU': 8025}\nM19951: 21318 filas de votos, zonas {'MU': 8044}\nM19991: 21663 filas de votos, zonas {'MU': 8031}\nM20031: 22109 filas de votos, zonas {'MU': 8067}"
  },
  "mitma": {
   "estat": "ok",
-  "intent": "2026-12-10T08:51:31Z",
-  "ok": "2026-12-10T08:51:31Z",
+  "intent": "2026-12-16T02:30:43Z",
+  "ok": "2026-12-16T02:30:43Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 50,
+  "durada": 55,
   "resum": "incia): 5 hojas, 363 filas\n34010130 (provincia): 5 hojas, 364 filas\n34010140 (provincia): 5 hojas, 363 filas\n34010150 (provincia): 5 hojas, 366 filas\n34010160 (provincia): 5 hojas, 365 filas\n34010170 (provincia): 5 hojas, 364 filas\n34010180 (provincia): 5 hojas, 363 filas\n34010190 (provincia): 5 hojas, 364 filas\n340101a0 (provincia): 86 hojas, 6038 filas\n340101d0 (provincia): 78 hojas, 5612 filas\n340101f0 (provincia): 78 hojas, 4762 filas\n340101h0 (provincia): 78 hojas, 4763 filas\n340101l0 (provincia): 64 hojas, 1024 filas\n34020110 (provincia): 6 hojas, 436 filas\n34020150 (provincia): 6 hojas, 437 filas\n34020160 (provincia): 6 hojas, 437 filas\n34020170 (provincia): 6 hojas, 439 filas\n34020180 (provincia): 30 hojas, 2165 filas\n36100500 (provincia): 1 hojas, 71 filas\n36101000 (provincia): 1 hojas, 72 filas\n36101500 (provincia): 1 hojas, 72 filas\n36200500 (provincia): 1 hojas, 72 filas\n36201000 (provincia): 1 hojas, 73 filas\n36201500 (provincia): 1 hojas, 73 filas\n36300500 (provincia): 1 hojas, 72 filas\n36301000 (provincia): 1 hojas, 73 filas\n36301500 (provincia): 1 hojas, 73 filas\n36400500 (provincia): 1 hojas, 70 filas\n35101000 (provincia): 8 hojas, 581 filas\n35101500 (provincia): 4 hojas, 290 filas\n35102000 (provincia): 4 hojas, 287 filas\n35102500 (provincia): 6 hojas, 439 filas\n35103000 (provincia): 5 hojas, 366 filas\n32100500 (provincia): 1 hojas, 72 filas\n32101000 (provincia): 1 hojas, 71 filas\n32200500 (provincia): 1 hojas, 70 filas\n32201000 (provincia): 1 hojas, 70 filas"
  },
  "nacionalitat": {
@@ -235,44 +235,44 @@
  },
  "notariado": {
   "estat": "ok",
-  "intent": "2026-12-10T14:41:24Z",
-  "ok": "2026-12-10T14:41:24Z",
+  "intent": "2026-12-16T02:52:49Z",
+  "ok": "2026-12-16T02:52:49Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 249,
+  "durada": 247,
   "resum": "población INE 56945: 53 zonas, años 2001-2026\nherencies: 50 provincias, Girona 234 valores, último (2026, 6)\ntestaments: 50 provincias, Girona 78 valores, último (2026, 2)\nabintestat: 50 provincias, Girona 78 valores, último (2026, 2)\ndonacions: 50 provincias, Girona 78 valores, último (2026, 2)\npoder_general: 50 provincias, Girona 78 valores, último (2026, 2)\npoder_plets: 50 provincias, Girona 234 valores, último (2026, 6)\npoder_altres: 50 provincias, Girona 234 valores, último (2026, 6)\nhip_vivenda: 50 provincias, Girona 468 valores, último (2026, 6)\nhip_total: 50 provincias, Girona 468 valores, último (2026, 6)\ncancel_hip: 50 provincias, Girona 468 valores, último (2026, 6)\nsubrogacio: 50 provincias, Girona 156 valores, último (2026, 2)\npolissa: 50 provincias, Girona 468 valores, último (2026, 6)\npolissa_aval: 50 provincias, Girona 468 valores, último (2026, 6)\nsocietats: 50 provincias, Girona 390 valores, último (2026, 2)\nsegregacio: 50 provincias, Girona 78 valores, último (2026, 2)\nsubsanacio: 50 provincias, Girona 78 valores, último (2026, 2)\nactes.csv: 206452 filas, 16 indicadores"
  },
  "padro": {
-  "estat": "avís",
-  "intent": "2026-12-10T10:07:36Z",
-  "ok": null,
-  "falla": 4,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 149,
+  "estat": "ok",
+  "intent": "2026-12-16T01:28:37Z",
+  "ok": "2026-12-16T01:28:37Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 127,
   "resum": " sexo. \nop 22: 65 tablas, 1 de Cantabria: 2893 Cantabria: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Segovia: 2894 Segovia: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Sevilla: 2895 Sevilla: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Soria: 2896 Soria: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Teruel: 2899 Teruel: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Toledo: 2902 Toledo: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Valencia/València: 2903 Valencia/València: Población por municipios y sexo.\nop 22: 65 tablas, 1 de Valladolid: 2904 Valladolid: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Bizkaia: 2905 Bizkaia: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Zamora: 2906 Zamora: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Zaragoza: 2907 Zaragoza: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Ceuta: 2908 Ceuta: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Melilla: 2909 Melilla: Población por municipios y sexo. \ntabla [2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2901, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2900, 2899, 2902, 2903, 2904, 2905, 2906, 2907, 2908, 2909]: 8136 municipios, años 1996-2026"
  },
  "pensions": {
   "estat": "ok",
-  "intent": "2026-12-10T14:29:03Z",
-  "ok": "2026-12-10T14:29:03Z",
+  "intent": "2026-12-16T02:48:01Z",
+  "ok": "2026-12-16T02:48:01Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 3,
-  "resum": "EDPR 2026-11: 954 filas, 53 provincias\nTRPR 2026-11: 2438 filas, 53 provincias"
+  "durada": 1,
+  "resum": "EDPR 2026-11: ya estaba\nTRPR 2026-11: ya estaba"
  },
  "provincia": {
   "estat": "ok",
-  "intent": "2026-12-10T10:10:05Z",
-  "ok": "2026-12-10T10:10:05Z",
+  "intent": "2026-12-16T02:37:17Z",
+  "ok": "2026-12-16T02:37:17Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 928,
+  "durada": 641,
   "resum": "ales por naturaleza de la finca, provincias, interés del préstamo y número e importe. : 180 series\n3237 HPT: Hipotecas anuales por naturaleza de la finca (rústicas), provincias, tramos de extensión y número e importe. : 60 series\n3238 HPT: Hipotecas anuales por naturaleza de la finca (urbanas), provincias, tramos de extensión y número e importe. : 80 series\n3239 HPT: Hipotecas anuales por naturaleza de la finca, provincias, entidad que concede el préstamo y número e importe.: 180 series\n3240 HPT: Hipotecas anuales por naturaleza de la finca, provincias, duración en años y número e importe.: 180 series\n3241 HPT: Resumen anual de hipotecas por provincias, naturaleza de la finca y número e importe.: 24 series\n3242 HPT: Resumen anual de hipotecas por provincias, bienes muebles y número e importe.: 12 series\n3222 HPT: Hipotecas canceladas registralmente por provincias, naturaleza de la finca y entidad prestamista: 18 series\n73035 ECM: Defunciones por causas (capítulos) por sexo y provincia: 108 series\n2063 EOAP: Viajeros y pernoctaciones por provincias: 4 series\n2061 EOAP: Estancia media por provincias: 1 series\n2072 EOAP: Plazas, apartamentos, grados de ocupación y personal empleado por provincias: 6 series\n49380 EOTR: Viajeros y pernoctaciones por provincias: 4 series\n2073 EOTR: Viajeros y pernoctaciones por provincias: 4 series\n2067 EOTR: Estancia media por provincias: 1 series\n2070 EOTR: Establecimientos, plazas, grados de ocupación y personal empleado por provincias: 6 series"
  },
  "territorio": {
   "estat": "ok",
-  "intent": "2026-12-10T08:23:56Z",
-  "ok": "2026-12-10T08:23:56Z",
+  "intent": "2026-12-16T01:27:28Z",
+  "ok": "2026-12-16T01:27:28Z",
   "falla": 0,
   "falla_des": null,
   "durada": 2,
@@ -280,38 +280,38 @@
  },
  "tributs": {
   "estat": "ok",
-  "intent": "2026-12-10T08:52:22Z",
-  "ok": "2026-12-10T08:52:22Z",
+  "intent": "2026-12-16T02:31:37Z",
+  "ok": "2026-12-16T02:31:37Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 2191,
-  "resum": "2000: 7581 municipios de Girona, 7581 de España\n2001: 7585 municipios de Girona, 7585 de España\n2002: 7586 municipios de Girona, 7586 de España\n2003: 7586 municipios de Girona, 7586 de España\n2004: 7499 municipios de Girona, 7499 de España\n2005: 7452 municipios de Girona, 7452 de España\n2006: 7396 municipios de Girona, 7396 de España\n2007: 7474 municipios de Girona, 7474 de España\n2008: 7425 municipios de Girona, 7425 de España\n2009: 7528 municipios de Girona, 7528 de España\n2010: 7574 municipios de Girona, 7574 de España\n2011: 7536 municipios de Girona, 7536 de España\n2012: 7541 municipios de Girona, 7541 de España\n2013: 7567 municipios de Girona, 7567 de España\n2014: 7563 municipios de Girona, 7563 de España\n2015: 7591 municipios de Girona, 7591 de España\n2016: 7583 municipios de Girona, 7583 de España\n2017: 7596 municipios de Girona, 7596 de España\n2018: 7601 municipios de Girona, 7601 de España\n2019: 7607 municipios de Girona, 7607 de España\n2020: 7608 municipios de Girona, 7608 de España\n2021: 7608 municipios de Girona, 7608 de España\n2022: 7486 municipios de Girona, 7486 de España\n2023: 7491 municipios de Girona, 7491 de España\n2024: 7516 municipios de Girona, 7516 de España\n2025: 7399 municipios de Girona, 7399 de España\n2026: 7391 municipios de Girona, 7391 de España"
+  "durada": 195,
+  "resum": "2025: 7399 municipios de Girona, 7399 de España\n2026: 7391 municipios de Girona, 7391 de España"
  },
  "turisme": {
-  "estat": "ok",
-  "intent": "2026-12-11T18:54:13Z",
+  "estat": "avís",
+  "intent": "2026-12-16T03:18:15Z",
   "ok": "2026-12-11T18:54:13Z",
-  "falla": 0,
-  "falla_des": null,
-  "durada": 3231,
-  "resum": "nes en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series\nINE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series\nINE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series\nINE 24745 EGATUR: partidas de gasto por CCAA: 32 series\nINE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series\nINE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series\nINE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series\nXifra: només Girona\nViviendas turísticas viviendas y plazas: CSV 39363: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Viviendas y plazas', 'Periodo', 'Total'], 317265 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\nViviendas turísticas porcentaje sobre las viviendas: CSV 39366: columnas ['Total Nacional', 'Comunidades y Ciudades Autónomas', 'Provincias', 'Municipios', 'Periodo', 'Total'], 105755 filas, periodos ['2020M08', '2021M02', '2021M08']…['2025M05', '2025M11', '2026M05']\nTelefonía móvil rec (52048): 8132 municipios en grupos de 50 × 2 orígenes, 326 consultas bien, 0 con error, 7021 municipios con datos\nTelefonía móvil int (53464): 8132 municipios en grupos de 50 × 1 orígenes, 163 consultas bien, 0 con error, 8015 municipios con datos\n2nmt-74sj → ieet_comarques.csv: 790 files\n83qv-sib8 → platges.csv: 597 files"
+  "falla": 1,
+  "falla_des": "2026-12-16T03:18:15Z",
+  "durada": 2628,
+  "resum": "pación y personal por provincias: 6 series\nINE 2067 Turismo rural: estancia media por provincias: 1 series\nINE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series\nINE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series\nINE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series\nINE 24745 EGATUR: partidas de gasto por CCAA: 32 series\nINE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series\nINE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series\nINE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series\nXifra: només Girona\nViviendas turísticas INE 39363: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/39363.csv (Caused by SSLError(SSLCertVerificationEr\nViviendas turísticas INE 39366: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/39366.csv (Caused by SSLError(SSLCertVerificationEr\nTelefonía móvil rec (52048): 8132 municipios en grupos de 50 × 2 orígenes, 326 consultas bien, 0 con error, 7021 municipios con datos\nTelefonía móvil int (53464): 8132 municipios en grupos de 50 × 1 orígenes, 163 consultas bien, 0 con error, 8015 municipios con datos\n2nmt-74sj → ieet_comarques.csv: 790 files\n83qv-sib8 → platges.csv: 597 files"
  },
  "urbans": {
-  "estat": "avís",
-  "intent": "2026-12-10T09:48:45Z",
-  "ok": null,
-  "falla": 4,
-  "falla_des": "2026-12-09T20:54:23Z",
-  "durada": 1130,
-  "resum": "64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores; municipios 69329: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69329?tip=AM&tv=18:451; municipios 69330: ERROR HTTPError 503 Server Error: Service Unavailable for url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/69330?tip=AM&tv=18:451"
+  "estat": "ok",
+  "intent": "2026-12-16T02:36:03Z",
+  "ok": "2026-12-16T02:36:03Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 74,
+  "resum": "64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores"
  },
  "vehicles": {
   "estat": "ok",
-  "intent": "2026-12-10T15:20:17Z",
-  "ok": "2026-12-10T15:20:17Z",
+  "intent": "2026-12-16T03:04:14Z",
+  "ok": "2026-12-16T03:04:14Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 32,
-  "resum": "2020: 8146 municipios, parque del ámbito 36656957, Cataluña 5651996, España 36656957\n2021: 8146 municipios, parque del ámbito 37046864, Cataluña 5624611, España 37046864\n2022: 8146 municipios, parque del ámbito 37510944, Cataluña 5626952, España 37510944\n2023: 8146 municipios, parque del ámbito 37890861, Cataluña 5643692, España 37890861\n2024: 8146 municipios, parque del ámbito 37862492, Cataluña 5597285, España 37862492\n2025: 8132 municipios, parque del ámbito 38641163, Cataluña 5698722, España 38641163\n2026: todavía no publicado"
+  "durada": 9,
+  "resum": "2025: 8132 municipios, parque del ámbito 38641163, Cataluña 5698722, España 38641163\n2026: todavía no publicado"
  }
 }

@@ -10129,7 +10129,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Especial,AUTRADE,13004961,Centro concertado,"AV. SANTA MARIA DE ALARCOS, S/N                                                 ",13004,926254259
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,ATENEA,13011710,Centro privado,"CL. CALVARIO, 39                                                                ",13004,926231194
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,BAMBINI SCHOOL,13011783,Centro privado,"CL. ROMERO, 38                                                                  ",13005,
-13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,DADU GARDEN,13011734,Centro privado,"CR. VALDEPEÑAS, 34                                                              ",13005,926226266
+13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,DADÚ GARDEN,13011734,Centro privado,"CR. VALDEPEÑAS, 34                                                              ",13005,926226266
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,EL JARDÍN DE ROSITA,13011746,Centro privado,"CL. LUZ, 12                                                                     ",13003,926230276
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,FANTASÍA,13001194,Centro privado,"CL. LAS SABINAS, 3                                                              ",13002,
 13034,COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA,Ciudad Real,Ciudad Real,Centro Privado de Educación Infantil,FANTASÍA II,13011758,Centro privado,"CL. LAS SABINAS, 4                                                              ",13002,926215501
@@ -11347,7 +11347,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Artes Plásticas e Deseño,Liceo la Paz,15032820,Centro privado,RU/Sebastian Martínez Risco 12,00000,981286299
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Enseñanzas Deportivas,FEDERACIÓN GALEGA DE FÚTBOL,15032731,Centro privado,RU/MENÉNDEZ Y PELAYO 18 2,15005,981900600
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Enseñanzas Deportivas,Federación Galega de Judo,15033022,Centro privado,RU/Sebastian Martínez Risco 12,15009,981133758
-15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Enseñanzas Deportivas,Liceo la Paz,15032546,Centro privado,RU/Sebastián Martínez Risco 12,00000,981286299
+15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Enseñanzas Deportivas,Liceo la Paz,15032546,Centro privado,RU/Sebastián Martínez Risco 12                                                  ,15009,981286299
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado de Enseñanzas Deportivas,Top Rescue,15033010,Centro privado,RU/Gambrinus 151 Módulo 0 Nave 3,15008,981977120
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado Elemental  de Danza,Danza 10 Studio,15033095,Centro privado,RU/José María Rivera Corral (CC Comcor) 1 local 8A,32004,
 15030,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,A Coruña,Centro Privado Autorizado Elemental  de Danza,Liceo la Paz,15032297,Centro privado,RU/Sebastián Martónez Risco 12,15009,
@@ -11611,7 +11611,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Docente de Formación Militar,Escuela de Especialidades Antonio de Escaño,15032789,Centro público,RU/Tejeras s/n                                                                  ,15490,981399120
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Integrado de Formación Profesional,Ferrolterra,15006754,Centro público,AV/Ramón y Cajal s/n                                                            ,15403,981333107
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Integrado de Formación Profesional,Rodolfo Ucha Piñeiro,15006778,Centro público,"AV/Castelao, 64 (Caranza)                                                       ",15406,881930145
-15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Privado,Arenales Compa  a,15006481,Centro concertado,RU/SAN AMARO 18                                                                 ,15403,981322796
+15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Privado,Arenales Compañía,15006481,Centro concertado,RU/SAN AMARO 18                                                                 ,15403,981322796
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Privado,Arenales Santa Juana,15006511,Centro concertado,RU/Nai Lestonnac s/n                                                            ,15406,981311449
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Privado,Belén,15006602,Centro concertado,"PRA/do Tronco, 1-3",15403,981312176
 15036,COMUNIDAD AUTÓNOMA DE GALICIA,A Coruña,Ferrol,Centro Privado,Cristo Rey,15006501,Centro concertado,"99/A Coru?a, 35 - 37",15401,981353060
@@ -13926,7 +13926,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 20006,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Alkiza,Escuela Infantil,ALKIZAKO HAURRESKOLA,20013783,Centro público,Peru Bidea 1,20494,943692322
 20007,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Altzo,Colegio de Educación Infantil y Primaria,IMAZ BERTSOLARIA,20009287,Centro público,Altzo-Muino 160,20268,943655732
 20007,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Altzo,Escuela Infantil,ALTZOKO HAURRESKOLA,20013643,Centro público,Altzo-Muino 139,20268,943654737
-20008,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Amezketa,Escuela Infantil,AMEZKETAKO HAURRESKOLA,20013795,Centro público,Bartolome Deuna 34,20268,943650992
+20008,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Amezketa,Escuela Infantil,AMEZKETAKO HAURRESKOLA,20013795,Centro público,Bartolome Deuna 34                                                              ,20268,943650992
 20009,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Andoain,Centro Privado de Educación Infantil,HANDITZEN HANDITZEN,20013746,Centro privado,"Aita Larramendi, 18-20 behekoa",20140,943305852/696127060
 20009,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Andoain,Centro Privado de Educación Infantil Primaria y Secundaria,AITA LARRAMENDI IKASTOLA,20000211,Centro concertado,TXISTOKI PASEALEKUA Z/G-POLIGONO 43,20140,943593525
 20009,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Andoain,Centro Privado de Educación Infantil Primaria y Secundaria,LA SALLE BERROZPE IKASTETXEA,20015330,Centro concertado,La Salle 5                                                                      ,20140,943590557
@@ -13951,7 +13951,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Centro Privado de Educación Infantil,BASABEAZPI IKASTOLA,20000302,Centro concertado,Basabe 2                                                                        ,20550,943772025
 20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Centro Privado de Educación Infantil,LA ASUNCION DE NTRA.SRA.,20000296,Centro privado,AV. NAVARRA 9,20550,
 20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Colegio de Educación Infantil y Primaria,KURTZEBARRI,20000284,Centro público,Santakurtz 19,20550,943790049
-20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Escuela Municipal de Educación Infantil,ARETXABALETA,20012845,Centro público,Belorrieta 8,20550,943770377
+20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Escuela Infantil,ARETXABALETAKO HAURRESKOLA-PAUSOKA,20012845,Centro público,Belorrieta 8                                                                    ,20550,943770377
 20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Escuela Privada de Música,LEIZARRA MUSIKA ESKOLA,20008261,Centro privado,"SANTA KURTZ, 20-ARKUPE KULUR ETXEA",20550,943081001
 20013,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Aretxabaleta,Instituto de Educación Secundaria,KURTZEBARRI,20008696,Centro público,Herriko 1,20550,943899513
 20055,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Arrasate/Mondragón,Centro de Educación de Personas Adultas,ARRASATE,20008076,Centro público,Ferrerias 28,20500,943771172
@@ -14040,7 +14040,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,LICEO VASCO-FRANC S LARRUN,20015433,Centro concertado,Zorroaga 7                                                                      ,20011,600866912
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,LOREKA,20013424,Centro privado,"PORTUEXE, 23A, LOCAL 1-5.",20018,943316804
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,MAGALA,20015470,Centro privado,Biktoriano Iraola 2                                                             ,20013,615742002
-20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,NIÑO JESUS,20012781,Centro privado,"ATEGORRIETA, 4",20013,943283211
+20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,NIÑO JESÚS,20012781,Centro privado,Avenida de Ategorrieta  4                                                       ,20013,943283211
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,N.S.DE LOURDES,20004083,Centro privado,CASA PERUENE,20000,
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,S IGNACIO,20004496,Centro privado,VILLA SACRAMENTO ATEGORRIETA,20013,
 20069,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Gipuzkoa,Donostia/San Sebastián,Centro Privado de Educación Infantil,SAN JOSE DE CALASANZ,20004563,Centro privado,VILLA MAGDA,20000,
@@ -17025,7 +17025,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Dioptra,27020677,Centro privado,"PRA/Conde Fontao, 4 - baixo",27003,982284361
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Divina Pastora,27006231,Centro concertado,PRA/da Milagrosa 10,27003,982214957
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Divino Maestro,27006255,Centro concertado,RU/Portugal 45                                                                  ,27004,982216844
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Dobao Imagen,27016431,Centro privado,RDA/das Fontiñas 222,27002,982240314
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Estudios Rafer,27021025,Centro privado,RU/Pena do Rei 4 baixo                                                          ,27002,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Fingoi,27006279,Centro privado,AV/Aviacion Espa?ola 37,27002,982221630
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Fundación Laboral de la Construcción,27021001,Centro privado,LG/San Xoán do Alto s/n                                                         ,27232,982254578
@@ -23815,7 +23814,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Colegio de Educación Infantil y Primaria / Haur eta Lehen Hezkuntzako Ikastetxea,CATALINA DE FOIX,31013367,Centro público,"CALLE TALLUNTZE, 4",31180,948 287 689
 31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Colegio de Educación Infantil y Primaria / Haur eta Lehen Hezkuntzako Ikastetxea,ERRENIEGA,31008931,Centro público,"PARQUE TALLUNTZE PARKEA, 2",31180,948286355
 31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Escuela Infantil,PAQUITA ANSA,31014049,Centro público,"PARQUE TALLUNTZE, 2 BAJO",31180,948183243
-31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Escuela Infantil,SARASTIGORRI,31015297,Centro público,PARQUE LUIS IBERO PARKEA,31180,
+31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Escuela Infantil,SARASTIGORRI,31015297,Centro público,PARQUE LUIS IBERO PARKEA,31180,848 984684
 31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Escuela Pública de Música,ESCUELA DE MÚSICA DE ZIZUR MAYOR,31008803,Centro público,"C/ ZUBALGAIN, 11 BAJO",31180,948189541
 31907,COMUNIDAD FORAL DE NAVARRA,Navarra,Zizur Mayor/Zizur Nagusia,Instituto de Educación Secundaria/Bigarren Hezkuntzako Institutua,ZIZUR,31008232,Centro público,"RONDA SAN CRISTOBAL, 196",31180,848430660
 31131,COMUNIDAD FORAL DE NAVARRA,Navarra,Zuasti,Escuela Infantil,ESCUELA INFANTIL SARBURU,31013744,Centro público,C/ SAN ANDRÉS 2,31892,948923371
@@ -23939,9 +23938,9 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado,Santo Ángel,32008410,Centro concertado,VLL/Real 6,32002,988220487
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado,Santo Cristo,32008914,Centro concertado,RU/San Pedro 2,32005,988220588
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado,Seminario Menor Diocesano A Inmaculada,32009074,Centro privado,EDA/do Seminario 18,32002,988391104
-32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado de Enseñanzas Deportivas,Cented,32020896,Centro privado,EDA/do Seminario 18,32002,671787412
+32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado de Enseñanzas Deportivas,Cented,32020896,Centro privado,EDA/do Seminario 18                                                             ,32002,671787412
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado de Enseñanzas Deportivas,Escune,32020872,Centro privado,PRA/Don Bosco 1,32003,
-32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado de Enseñanzas Deportivas,Safe Formación,32020835,Centro privado,AV/de Buenos Aires 40 baixo,32004,
+32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado de Enseñanzas Deportivas,Safe Formación,32020835,Centro privado,AV/de Buenos Aires 40 baixo                                                     ,32004,
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado Elemental de Música,Profesional Acordes,32020653,Centro privado,"PRA/ Don Bosco, 1 00",32001,
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado Elemental de Música,Profesional Cantiga,32020884,Centro privado,RU/Bedoya 9,32004,630773232
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Ourense,Centro Privado Autorizado Elemental de Música,Profesional Karl Nielsen,32016650,Centro privado,"RU/do Progreso, 139 - baixo                                                     ",32003,988216484
@@ -24003,9 +24002,9 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 32081,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Toén,Colexio de Educación Infantil e Primaria,Saco e Arce,32012711,Centro público,99/<Sin Especificar>,32930,988685096
 32073,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Trambasaugas,Colexio de Educación Infantil e Primaria,Virxe do Camiño,32011901,Centro público,RU/Terra de Souto s/n,32310,988324205
 32054,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Velle,Colexio de Educación Especial,Miño,32015463,Centro público,RU/Juan Fernández de Gres 13,32960,988687970
-32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Centro Privado,Apostólico Mercedario,32013545,Centro privado,PRA/da Mercé 13-14,32600,988410103
 32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Centro Privado,LUCA DI PAOLA,32020811,Centro privado,AV/Portugal 42,00000,
 32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Centro Privado,María Inmaculada,32013557,Centro concertado,AV/de Portugal 59,32600,988410756
+32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Centro Privado,Mercedarios,32013545,Centro privado,PRA/da Mercé 13-14                                                              ,32600,988410103
 32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Colexio de Educación Infantil e Primaria,Amaro Refojo,32015797,Centro público,AV/Hermanos Fernandez Alvarez 1,32600,988411425
 32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Colexio de Educación Infantil e Primaria,Princesa de España,32013521,Centro público,RU/Antonio Fernandez Perez s/n,32600,988410128
 32085,COMUNIDAD AUTÓNOMA DE GALICIA,Ourense,Verín,Conservatorio Elemental de Música,Profesional de Verín,32016558,Centro público,"RU/Irmáns Sulleiro, s/n                                                         ",32600,988410000
@@ -24157,7 +24156,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,C.E.I. El Bibio,33024290,Centro privado,"Fernando El Santo, 4                                                            ",33204,985370051                     
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,"C.E.I. ""La Quinta""",33027588,Centro privado,"Cam. de los Quiñones 513, Nº 5",33203,985335224                     
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,"C.E.I. ""Primeros Pasos""",33028994,Centro privado,"Niño Jesús 7, bajo 1 (Esquina Pablo Olavide)                                    ",33210,984492020                     
-33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,C.E.I. San Eutiquio,33024231,Centro privado,"Camino de la Iglesia, 73 - Castiello de Bernueces                               ",33394,985363525                     
+33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,C.E.I. San Eutiquio,33024231,Centro concertado,"Camino de la Iglesia, 73 - Castiello de Bernueces                               ",33394,
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,CODES,33005556,Centro privado,PZA.ORIAMENDI 4,33000,
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil,CORAL,33023637,Centro privado,CRA.CARBONERA S/N.PARCELA ES 1 MONTEVIL,33210,
 33024,PRINCIPADO DE ASTURIAS,Asturias,Gijón/Xixón,Centro Privado de Educación Infantil Primaria y Secundaria,"Col. ""Andolina""",33028878,Centro privado,"Camino del Barreo, Cefontes, Cabueñes                                           ",33394,683178194                     
@@ -25933,8 +25932,8 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado,Vivas,36011521,Centro concertado,"99/Principe, 17 - 24",36202,986227085
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Artes Plásticas e Deseño,Aula D,36024011,Centro privado,RU/Baixada ao Forte 2,36202,986213627
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Artes Plásticas e Deseño,Tex-Moda,36024771,Centro privado,"PQE/Tecnolóxico Loxístico. Valadares, Área Texvigo r/C, Ed.Dotacional Bajo",36314,986223620
-36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,Cenafe,36024847,Centro privado,"RU/As Lagoas, Marcosende",00000,
-36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,CIP,36024859,Centro privado,RU/Brasil 48,00000,
+36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,Cenafe,36024847,Centro privado,"RU/As Lagoas, Marcosende                                                        ",36130,
+36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,CIP,36024859,Centro privado,RU/Brasil 48                                                                    ,36204,
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,Constantino Castro Ruso,36024631,Centro privado,TRA/3ª travesía Salgueira nº 46,00000,981134238
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,FDYE-Galicia,36025220,Centro privado,AV/das Camelias 53                                                              ,36211,680831166
 36057,COMUNIDAD AUTÓNOMA DE GALICIA,Pontevedra,Vigo,Centro Privado Autorizado de Enseñanzas Deportivas,FDYE-Galicia 2,36025323,Centro privado,RU/Sanjurjo Badía 79                                                            ,36207,
@@ -33422,7 +33421,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,ABUSU IKASTOLA,48011597,Centro concertado,El Pontón  20                                                                   ,48004,
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,AMOR MISERICORDIOSO,48002201,Centro concertado,Urizar 1                                                                        ,48012,944212109
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,ANGELES CUSTODIOS,48002328,Centro concertado,Zabalbide 21                                                                    ,48006,
-48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,ARTXANDAPE IKASTOLA,48010441,Centro concertado,"C/ ANSELMA DE SALCES, 1-BIS.",48007,944132420
+48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,ARTXANDAPE IKASTOLA,48010441,Centro concertado,"Anselma de Salces, 1 bis                                                        ",48007,944132420
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,BEGOÑAZPI IKASTOLA,48002614,Centro concertado,Jesús Galíndez  15                                                              ,48004,944005300
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,BERRIO-OTXOA,48002857,Centro concertado,MARCELINO MENENDEZ Y PELAYO 25,48004,944334903
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado de Educación Infantil Primaria y Secundaria,CALASANCIO,48002195,Centro concertado,Recalde  19                                                                     ,48009,944241403/944241402
@@ -33482,7 +33481,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,INNOVACION SOCIAL DIEGO BERGUICES-OTXARKOAGA,48003114,Centro privado,Arbolantxabidea 57                                                              ,48004,944124992
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,JESUITAK POLITEKNIKOA,48003096,Centro concertado,Doctor Areilza 32                                                               ,48010,
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,PEÑASCAL,48015839,Centro privado,Belategi 1                                                                      ,48002,944700704
-48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,SALESIANOS DEUSTO-MARIA AUXILIADORA-SAN JUAN BOSCO,48002535,Centro concertado,Lehendakari Aguirre 75                                                          ,48014,944472650/663007072
+48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,SALESIANOS DEUSTO-MARIA AUXILIADORA-SAN JUAN BOSCO,48002535,Centro privado,Lehendakari Aguirre 75                                                          ,48014,944472650/663007072
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Privado Integrado de Formación Profesional,ZABALBURU,48009517,Centro concertado,Esperanza 12                                                                    ,48005,944163195
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Público Integrado,DEUSTUKO IKASTOLA,48002331,Centro público,Iruña 2,48014,944280126
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Centro Público Integrado,KARMELO IKASTOLA,48002675,Centro público,San Joaquín 2,48004,944280128
@@ -33567,7 +33566,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Instituto de Educación Secundaria,SOLOKOETXE,48012048,Centro público,Solokoetxe 17,48006,944280134/944155295
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Instituto de Educación Secundaria,TXURDINAGA BEHEKOA,48003175,Centro público,Gabriel Aresti 8,48004,944288003
 48020,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Bilbao,Instituto de Educación Secundaria,ZORROTZA,48012036,Centro público,San Miguel 10                                                                   ,48013,
-48022,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Concha,Colegio de Educación Infantil y Primaria,CONCHA,48003941,Centro público,Concha 49,48891,946107147
+48022,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Concha,Colegio de Educación Infantil y Primaria,KONTXA,48003941,Centro público,Concha 49                                                                       ,48891,946107147
 48022,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Concha,Escuela Infantil,KARRANTZAKO HAURRESKOLA,48016731,Centro público,Concha 46,48891,946806031
 48022,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Concha,Instituto de Educación Secundaria,CARRANZA,48011925,Centro público,Concha 49,48891,944287831/690839663
 48029,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Doneztebe,Centro Privado de Educación Infantil,BBK-ETXEBARRI,48016455,Centro privado,"ELIZAKO BIDEA,2 SAN ANTONIO",48450,944493326
@@ -33902,6 +33901,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Colegio de Educación Infantil y Primaria,LAS VIÑAS,48007247,Centro público,Doctor Fleming 16,48980,944618834
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Colegio de Educación Infantil y Primaria,MAESTRA EMILIA ZUZA BRUN,48011196,Centro público,Cueto 56,48980,944629088
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Colegio de Educación Infantil y Primaria,SERANTES,48007454,Centro público,Jose María Larrea 7,48980,944839684
+48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Escuela Infantil,MAMARIGA HAURRESKOLA,48020203,Centro público,Plaza Párroco Elías s/n                                                         ,48980,
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Escuela Infantil,SANTURTZIKO HAURRESKOLA-EMILIA ZUZA BRUN,48017423,Centro público,"Axular, 1A",48980,944836389
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Escuela Infantil,SANTURTZIKO HAURRESKOLA-MIRABUENO,48017952,Centro público,Pedro Icaza Aguirre 34,48980,944839770
 48082,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Santurtzi,Escuela Oficial de Idiomas,SANTURTZI,48017241,Centro público,Jose Miguel Barandiaran 12,48980,944834311

@@ -1,40 +1,40 @@
 ind,tabla,ambit,nombre,unidad
-21523,69322,dem,Población residente (Personas),Personas
-23121,69322,dem,Edad mediana de la población (años),Años
-292631,69322,dem,Proporción de población de  0-14 años (Porcentaje),Porcentaje
-292632,69322,dem,Proporción de población de 15-64 años (Porcentaje),Porcentaje
-292633,69322,dem,Proporción de población >=65 años (Porcentaje),Porcentaje
-292634,69322,dem,Proporción de nacionales sobre la población total (Porcentaje),Porcentaje
-292635,69322,dem,Proporción de nativos nacionales sobre la población total (Porcentaje),Porcentaje
-292636,69322,dem,Proporción de nacidos en el extranjero sobre la población total (Porcentaje),Porcentaje
-292637,69322,dem,Proporción de extranjeros sobre la población total (Porcentaje),Porcentaje
-292644,69322,dem,Tasa bruta de natalidad (Tantos por mil de personas),Tanto por mil
-292645,69322,dem,Tasa bruta de mortalidad (Tanto por mil de personas),Tanto por mil
-312422,69322,dem,Esperanza de vida al nacer (Años),Años
-321950,69322,dem,Número medio de hijos por mujer (Número),Número
-292638,69323,soc,Número total de hogares (Número),Número
-292639,69323,soc,Tamaño medio de los hogares (Número),Número
-292640,69323,soc,Proporción de hogares de una persona sobre el total de hogares (Porcentaje),Porcentaje
-292641,69323,soc,Número de viviendas convencionales según Catastro (Número),Número
-292642,69323,soc,Número de viviendas convencionales según Censo (Número),Número
-292643,69323,soc,Proporción de viviendas vacías (Porcentaje),Porcentaje
-311394,69323,soc,Total infracciones penales (Tasa por mil habitantes),Tanto por mil
-417725,69323,soc,Alquiler anual medio por metro cuadrado (Euros/m2),Euros/m2
-417726,69323,soc,Alquiler mensual medio (Euros),Euros
-417727,69323,soc,Mediana del alquiler anual por metro cuadrado (Euros/m2),Euros/m2
-417728,69323,soc,Mediana del alquiler mensual (Euros),Euros
-417729,69323,soc,Primer cuartil del alquiler anual por metro cuadrado (Euros/m2),Euros
-417730,69323,soc,Primer cuartil del alquiler mensual (Euros),Euros
-417731,69323,soc,Tercer cuartil del alquiler anual por metro cuadrado (Euros/m2),Euros/m2
-417732,69323,soc,Tercer cuartil del alquiler mensual (Euros),Euros
-437955,69323,soc,Robos y hurtos (Tasa por mil habitantes),Tanto por mil
-437956,69323,soc,Delitos contra la libertad sexual (Tasa por mil habitantes),Tanto por mil
-438466,69323,soc,Precio medio de la vivienda (Euros),Euros
-438467,69323,soc,Precio medio de la vivienda tipo piso (Euros),Euros
-438468,69323,soc,Precio medio de la vivienda tipo unifamiliar (Euros),Euros
-438469,69323,soc,Precio medio por metro cuadrado de la vivienda (Euros/m2),Euros
-438470,69323,soc,Precio medio por metro cuadrado de la vivienda tipo piso (Euros/m2),Euros/m2
-438471,69323,soc,Precio medio por metro cuadrado de la vivienda tipo unifamiliar (Euros/m2),Euros/m2
+21523,69329,dem,Población residente (Personas),Personas
+23121,69329,dem,Edad mediana de la población (años),Años
+292631,69329,dem,Proporción de población de  0-14 años (Porcentaje),Porcentaje
+292632,69329,dem,Proporción de población de 15-64 años (Porcentaje),Porcentaje
+292633,69329,dem,Proporción de población >=65 años (Porcentaje),Porcentaje
+292634,69329,dem,Proporción de nacionales sobre la población total (Porcentaje),Porcentaje
+292635,69329,dem,Proporción de nativos nacionales sobre la población total (Porcentaje),Porcentaje
+292636,69329,dem,Proporción de nacidos en el extranjero sobre la población total (Porcentaje),Porcentaje
+292637,69329,dem,Proporción de extranjeros sobre la población total (Porcentaje),Porcentaje
+292644,69329,dem,Tasa bruta de natalidad (Tantos por mil de personas),Tanto por mil
+292645,69329,dem,Tasa bruta de mortalidad (Tanto por mil de personas),Tanto por mil
+312422,69329,dem,Esperanza de vida al nacer (Años),Años
+321950,69329,dem,Número medio de hijos por mujer (Número),Número
+292638,69330,soc,Número total de hogares (Número),Número
+292639,69330,soc,Tamaño medio de los hogares (Número),Número
+292640,69330,soc,Proporción de hogares de una persona sobre el total de hogares (Porcentaje),Porcentaje
+292641,69330,soc,Número de viviendas convencionales según Catastro (Número),Número
+292642,69330,soc,Número de viviendas convencionales según Censo (Número),Número
+292643,69330,soc,Proporción de viviendas vacías (Porcentaje),Porcentaje
+311394,69330,soc,Total infracciones penales (Tasa por mil habitantes),Tanto por mil
+417725,69330,soc,Alquiler anual medio por metro cuadrado (Euros/m2),Euros/m2
+417726,69330,soc,Alquiler mensual medio (Euros),Euros
+417727,69330,soc,Mediana del alquiler anual por metro cuadrado (Euros/m2),Euros/m2
+417728,69330,soc,Mediana del alquiler mensual (Euros),Euros
+417729,69330,soc,Primer cuartil del alquiler anual por metro cuadrado (Euros/m2),Euros
+417730,69330,soc,Primer cuartil del alquiler mensual (Euros),Euros
+417731,69330,soc,Tercer cuartil del alquiler anual por metro cuadrado (Euros/m2),Euros/m2
+417732,69330,soc,Tercer cuartil del alquiler mensual (Euros),Euros
+437955,69330,soc,Robos y hurtos (Tasa por mil habitantes),Tanto por mil
+437956,69330,soc,Delitos contra la libertad sexual (Tasa por mil habitantes),Tanto por mil
+438466,69330,soc,Precio medio de la vivienda (Euros),Euros
+438467,69330,soc,Precio medio de la vivienda tipo piso (Euros),Euros
+438468,69330,soc,Precio medio de la vivienda tipo unifamiliar (Euros),Euros
+438469,69330,soc,Precio medio por metro cuadrado de la vivienda (Euros/m2),Euros
+438470,69330,soc,Precio medio por metro cuadrado de la vivienda tipo piso (Euros/m2),Euros/m2
+438471,69330,soc,Precio medio por metro cuadrado de la vivienda tipo unifamiliar (Euros/m2),Euros/m2
 283908,69331,eco,Tasa de actividad (Porcentaje),Porcentaje
 292646,69331,eco,Tasa de desempleo (Porcentaje),Porcentaje
 292647,69331,eco,Proporción de ocupados entre 20-64 años sobre la población activa (Porcentaje),Porcentaje
