@@ -533,6 +533,26 @@
 "h": "35f9951962e797637e5d8498a2b59f79",
 "p": "2026"
 },
+"caixabank/consum.csv": {
+"files": 69320,
+"h": "4680f2db28b83d3b47f99bfe7a68e98d",
+"p": "2026-11"
+},
+"caixabank/habitatge.csv": {
+"files": 11633,
+"h": "8b07ce275aa8b824c0085f311a680333",
+"p": "2026-11"
+},
+"caixabank/salaris.csv": {
+"files": 16472,
+"h": "298b58eff6796f16171b5bbb180240a3",
+"p": "2026-11"
+},
+"caixabank/turisme.csv": {
+"files": 52478,
+"h": "5ebc18bbeccabed60876187cecd7f368",
+"p": "2026-11"
+},
 "centres_es/centres.csv": {
 "files": 34850,
 "h": "4088ac7d1f99a5050e4b0bb53411e0dc"
@@ -6919,6 +6939,11 @@
 },
 "provincia/ine_series.json": {
 "h": "238a359ea8714987b97f303aa401f5a9"
+},
+"sidamun/detall.csv": {
+"files": 1986,
+"h": "d214d099d8ef612f7be64911bef14e21",
+"p": "2026-12-21"
 },
 "sidamun/provincies.csv": {
 "files": 896,

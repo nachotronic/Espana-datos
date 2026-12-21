@@ -62,6 +62,15 @@
   "durada": 467,
   "resum": "rat', 'Aín'], códigos []; )\nAVISO gravamen 15 2026: 1 municipios sin código (ej. ['Abegondo', 'Ames'], códigos []; Oza-Cesuras)\nAVISO gravamen 17 2026: 1 municipios sin código (ej. ['Agullana', 'Aiguaviva'], códigos []; )\nAVISO gravamen 21 2026: 1 municipios sin código (ej. ['Alájar', 'Aljaraque'], códigos []; )\nAVISO gravamen 24 2026: 1 municipios sin código (ej. ['Acebedo', 'Algadefe'], códigos []; )\nAVISO gravamen 26 2026: 1 municipios sin código (ej. ['Ábalos', 'Agoncillo'], códigos []; Lumbreras de Cameros)\nAVISO gravamen 35 2026: 1 municipios sin código (ej. ['Agaete', 'Agüimes'], códigos []; )\nAVISO gravamen 36 2026: 1 municipios sin código (ej. ['Arbo', 'Barro'], códigos []; Cerdedo-Cotobade)\nAVISO gravamen 37 2026: 1 municipios sin código (ej. ['Abusejo', 'Agallas'], códigos []; )\nAVISO gravamen 39 2026: 1 municipios sin código (ej. ['Alfoz de Lloredo', 'Ampuero'], códigos []; )\nAVISO gravamen 42 2026: 1 municipios sin código (ej. ['Abejar', 'Adradas'], códigos []; )\nAVISO gravamen 43 2026: 1 municipios sin código (ej. ['Aiguamúrcia', 'Albinyana'], códigos []; )\nAVISO gravamen 44 2026: 1 municipios sin código (ej. ['Ababuj', 'Abejuela'], códigos []; )\nAVISO gravamen 46 2026: 2 municipios sin código (ej. ['Ademuz', 'Ador'], códigos []; Énova, l')\nAVISO gravamen 47 2026: 2 municipios sin código (ej. ['Adalia', 'Aguasal'], códigos []; )\nAVISO gravamen 49 2026: 1 municipios sin código (ej. ['Abezames', 'Alcañices'], códigos []; )\ngravamen: 8133 municipios, años 2006-2026"
  },
+ "caixabank": {
+  "estat": "ok",
+  "intent": "2026-12-21T12:19:49Z",
+  "ok": "2026-12-21T12:19:49Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 3,
+  "resum": "CaixaBank Research: gasto 69320 filas hasta 2026-11; vivienda hasta 2026-11, salarios hasta 2026-11, turismo hasta 2026-11\n\nNovetat: nou"
+ },
  "centres_es": {
   "estat": "ok",
   "intent": "2026-12-16T04:02:16Z",
@@ -271,12 +280,12 @@
  },
  "sidamun": {
   "estat": "ok",
-  "intent": "2026-12-21T11:53:31Z",
-  "ok": "2026-12-21T11:53:31Z",
+  "intent": "2026-12-21T12:19:53Z",
+  "ok": "2026-12-21T12:19:53Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 151,
-  "resum": "SIDAMUN: 17 indicadores, 8127 municipios del ámbito\n\nNovetat: nou"
+  "durada": 16210,
+  "resum": "SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 1986 municipios (1986 nuevos, faltan 6146)\n\nNovetat: nou"
  },
  "territorio": {
   "estat": "ok",
