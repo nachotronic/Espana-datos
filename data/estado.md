@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-16 11:29 UTC
+Última ejecución: 2026-12-21 11:56 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
-| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis i nacionalitzacions | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | — | — | — | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-16 02:47 | 2026-12-16 02:47 | mensual |
 | eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-16 02:52 | 2026-12-16 02:52 | anual |
@@ -80,33 +80,15 @@
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-16 04:02 | 2026-12-16 04:02 | mensual |
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-16 04:02 | 2026-12-16 04:02 | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | — | — | — | anual |
+| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | — | — | — | trimestral |
+| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 11:53 | 2026-12-21 11:53 | anual |
 
 ## Detalle de la última ejecución
 
-### conjuntura: ok (10 s)
+### sidamun: ok (151 s)
 
 ```
-paro 2019: ya guardado
-paro 2020: ya guardado
-paro 2021: ya guardado
-paro 2022: ya guardado
-paro 2023: ya guardado
-paro 2024: ya guardado
-paro 2025: ya guardado
-paro 2026: 89485 filas de Girona, meses 202601-202611
-contratos 2020: ya guardado
-contratos 2021: ya guardado
-contratos 2022: ya guardado
-contratos 2023: ya guardado
-contratos 2024: ya guardado
-contratos 2025: ya guardado
-contratos 2026: 89485 filas de Girona, meses 202601-202611
-dtes 2019: ya guardado
-dtes 2020: ya guardado
-dtes 2021: ya guardado
-dtes 2022: ya guardado
-dtes 2023: ya guardado
-dtes 2024: 97608 filas de Girona, meses 202401-202412
-dtes 2025: ya guardado
-dtes 2026: 89485 filas de Girona, meses 202601-202611
+SIDAMUN: 17 indicadores, 8127 municipios del ámbito
+
+Novetat: nou
 ```
