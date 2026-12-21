@@ -592,6 +592,11 @@
 "h": "f41ef38049392eaf42575c42b3468971",
 "p": "2025"
 },
+"colegiats/colegiats.csv": {
+"files": 1696,
+"h": "1b72073c208649de54f982f6178a77f6",
+"p": "2025"
+},
 "condemnats/condemnats.csv": {
 "files": 6201,
 "h": "216ef011351f28b8aa737cea444acc6f",
@@ -6941,8 +6946,8 @@
 "h": "238a359ea8714987b97f303aa401f5a9"
 },
 "sidamun/detall.csv": {
-"files": 1986,
-"h": "d214d099d8ef612f7be64911bef14e21",
+"files": 4239,
+"h": "d9913a8011d19cd8a21ef3956303f4b0",
 "p": "2026-12-21"
 },
 "sidamun/provincies.csv": {

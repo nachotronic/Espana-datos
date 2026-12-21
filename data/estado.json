@@ -280,12 +280,12 @@
  },
  "sidamun": {
   "estat": "ok",
-  "intent": "2026-12-21T12:19:53Z",
-  "ok": "2026-12-21T12:19:53Z",
+  "intent": "2026-12-21T17:51:57Z",
+  "ok": "2026-12-21T17:51:57Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 16210,
-  "resum": "SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 1986 municipios (1986 nuevos, faltan 6146)\n\nNovetat: nou"
+  "durada": 16211,
+  "resum": "SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 4239 municipios (2253 nuevos, faltan 3893)\n\nNovetat: revisio"
  },
  "territorio": {
   "estat": "ok",
