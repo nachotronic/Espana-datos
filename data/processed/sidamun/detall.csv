@@ -5143,6 +5143,7 @@ ine,data,nom,hosp,t_hosp,autov,t_autov,m5,t5,m20,t20,m50,t50,degurba,fua
 34107,2026-12-22,Micieces de Ojeda,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),63.1,A-67,11.0,Aguilar de Campoo,29.1,Palencia,68.0,Palencia,68.0,Rural,
 34108,2026-12-22,Monzón de Campos,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),17.1,A-67,1.7,Villamuriel de Cerrato,18.5,Palencia,19.4,Palencia,19.4,Rural,
 34109,2026-12-22,Moratinos,Hospital Hm San Francisco,49.3,A-231,3.2,Valencia de Don Juan,50.7,Palencia,51.9,Palencia,51.9,Rural,
+34110,2026-12-22,Mudá,Hospital Sierrallana,77.5,A-67,24.4,Aguilar de Campoo,19.6,Torrelavega,73.3,Torrelavega,73.3,Rural,
 34112,2026-12-22,Nogal de las Huertas,Hospital Recoletas de Palencia,40.9,A-231,8.8,Guardo,43.8,Palencia,44.9,Palencia,44.9,Rural,
 34113,2026-12-22,Olea de Boedo,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),55.1,A-67,10.5,Aguilar de Campoo,34.6,Palencia,60.0,Palencia,60.0,Rural,
 34114,2026-12-22,Olmos de Ojeda,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),62.3,A-67,9.1,Aguilar de Campoo,23.0,Palencia,67.2,Palencia,67.2,Rural,
@@ -6748,3 +6749,1382 @@ ine,data,nom,hosp,t_hosp,autov,t_autov,m5,t5,m20,t20,m50,t50,degurba,fua
 44230,2026-12-22,Torrevelilla,Hospital de Alcañiz,15.3,AP-2,68.6,Teruel,17.0,Tortosa,81.0,Zaragoza,111.2,Rural,
 44231,2026-12-22,Torrijas,Hospital de San José,53.0,A-23,20.4,Teruel,52.7,Teruel,52.7,Sagunt/Sagunto,72.9,Rural,
 44232,2026-12-22,Torrijo del Campo,Hospital de San José,44.9,A-23,2.6,Teruel,45.4,Teruel,45.4,Zaragoza,76.6,Rural,
+44234,2026-12-22,Tramacastiel,Hospital de San José,29.5,A-23,35.0,Teruel,31.8,Teruel,31.8,Cuenca,122.6,Rural,
+44235,2026-12-22,Tramacastilla,Hospital de San José,49.1,A-23,36.5,Teruel,51.6,Teruel,51.6,Cuenca,94.3,Rural,
+44236,2026-12-22,Tronchón,Hospital de Alcañiz,72.2,AP-7N,77.3,Andorra,64.5,Vinaròs,88.0,Zaragoza,159.4,Rural,
+44237,2026-12-22,Urrea de Gaén,Hospital de Alcañiz,34.3,AP-2,42.6,Andorra,25.1,Zaragoza,71.2,Zaragoza,71.2,Rural,
+44238,2026-12-22,Utrillas,Hospital de San José,61.7,A-23,38.4,Andorra,48.1,Teruel,61.2,Zaragoza,100.5,Rural,
+44239,2026-12-22,Valacloche,Hospital de San José,21.1,A-23,20.8,Teruel,23.4,Teruel,23.4,Cuenca,139.2,Rural,
+44240,2026-12-22,Valbona,Hospital de San José,31.6,A-23,9.8,Teruel,32.0,Teruel,32.0,Sagunt/Sagunto,65.6,Rural,
+44241,2026-12-22,Valdealgorfa,Hospital de San José,14.9,A-23,61.9,Alcañiz,16.7,Teruel,69.5,Lleida,107.4,Rural,
+44243,2026-12-22,Valdecuenca,Hospital de San José,30.1,A-23,26.7,Teruel,32.9,Teruel,32.9,Cuenca,107.0,Rural,
+44244,2026-12-22,Valdelinares,Hospital de San José,62.9,A-23,40.6,Teruel,59.9,Teruel,59.9,Zaragoza,165.0,Rural,
+44245,2026-12-22,Valdeltormo,Hospital de Alcañiz,20.8,AP-2,67.6,Alcañiz,22.7,Tortosa,64.1,Lleida,97.1,Rural,
+44246,2026-12-22,Valderrobres,Hospital de Alcañiz,29.9,C-42,63.8,Alcañiz,31.8,Tortosa,48.4,Reus,98.5,Rural,
+44247,2026-12-22,Valjunquera,Hospital de Alcañiz,17.3,AP-2,66.7,Alcañiz,19.2,Tortosa,63.1,Lleida,105.4,Rural,
+44249,2026-12-22,"Vallecillo, El",Hospital de San José,48.9,A-23,43.1,Teruel,51.7,Teruel,51.7,Cuenca,95.8,Rural,
+44250,2026-12-22,Veguillas de la Sierra,Hospital de San José,47.9,A-23,41.5,Teruel,50.7,Teruel,50.7,Cuenca,105.4,Rural,
+44251,2026-12-22,Villafranca del Campo,Hospital de San José,35.1,A-23,2.2,Teruel,35.6,Teruel,35.6,Zaragoza,86.1,Rural,
+44252,2026-12-22,Villahermosa del Campo,Hospital Ernest Lluch Martin,46.1,A-23,5.2,La Almunia de Doña Godina,43.2,Zaragoza,59.4,Zaragoza,59.4,Rural,
+44256,2026-12-22,Villanueva del Rebollar de la Sierra,Hospital de San José,67.1,A-23,23.8,Andorra,59.5,Teruel,66.6,Zaragoza,93.5,Rural,
+44257,2026-12-22,Villar del Cobo,Hospital de San José,63.4,A-23,48.6,Teruel,65.9,Teruel,65.9,Cuenca,80.4,Rural,
+44258,2026-12-22,Villar del Salz,Hospital de San José,50.4,A-23,14.8,Teruel,50.8,Teruel,50.8,Zaragoza,101.4,Rural,
+44260,2026-12-22,Villarluengo,Hospital de Alcañiz,72.4,A-23,76.7,Andorra,51.2,Teruel,86.0,Zaragoza,138.8,Rural,
+44261,2026-12-22,Villarquemado,Hospital de San José,21.5,A-23,2.5,Teruel,21.9,Teruel,21.9,Zaragoza,98.9,Rural,
+44262,2026-12-22,Villarroya de los Pinares,Hospital de San José,50.4,A-23,42.5,Teruel,47.4,Teruel,47.4,Zaragoza,150.9,Rural,
+44263,2026-12-22,Villastar,Hospital de San José,8.0,A-23,14.3,Teruel,10.3,Teruel,10.3,Cuenca,135.3,Rural,
+44264,2026-12-22,Villel,Hospital de San José,14.0,A-23,20.1,Teruel,16.3,Teruel,16.3,Cuenca,129.0,Rural,
+44265,2026-12-22,Vinaceite,Hospital de Alcañiz,48.9,AP-2,36.7,Andorra,45.0,Zaragoza,65.0,Zaragoza,65.0,Rural,
+44266,2026-12-22,Visiedo,Hospital de San José,42.2,A-23,19.8,Teruel,41.7,Teruel,41.7,Zaragoza,100.6,Rural,
+44267,2026-12-22,Vivel del Río Martín,Hospital de San José,63.8,A-23,27.8,Andorra,54.0,Teruel,63.3,Zaragoza,98.2,Rural,
+44268,2026-12-22,"Zoma, La",Hospital de Alcañiz,53.5,A-23,54.1,Andorra,32.2,Teruel,78.1,Zaragoza,115.9,Rural,
+45001,2026-12-22,Ajofrín,Hospital Geriátrico Virgen del Valle,21.4,A-42,12.9,Sonseca,8.8,Toledo,29.1,Toledo,29.1,Rural,Toledo
+45002,2026-12-22,Alameda de la Sagra,Hospital Universitario Infanta Cristina,24.8,CM-43,2.7,Añover de Tajo,7.3,Illescas,19.2,Aranjuez,29.3,Rural,Madrid
+45003,2026-12-22,Albarreal de Tajo,Hospital Nacional de Parapléjicos,19.9,A-40,8.8,Torrijos,13.2,Toledo,23.9,Toledo,23.9,Rural,
+45004,2026-12-22,Alcabón,Hospital Quironsalud Toledo,26.3,A-40,4.2,Torrijos,9.3,Talavera de la Reina,40.0,Talavera de la Reina,40.0,Rural,
+45005,2026-12-22,Alcañizo,Hospital Parque Marazuela,24.5,A-5,2.4,Talavera de la Reina,26.0,Talavera de la Reina,26.0,Talavera de la Reina,26.0,Rural,
+45006,2026-12-22,Alcaudete de la Jara,Hospital Parque Marazuela,22.9,A-5,23.0,Talavera de la Reina,23.7,Talavera de la Reina,23.7,Talavera de la Reina,23.7,Rural,
+45007,2026-12-22,Alcolea de Tajo,Hospital Parque Marazuela,32.8,A-5,13.9,Talavera de la Reina,33.7,Talavera de la Reina,33.7,Talavera de la Reina,33.7,Rural,
+45008,2026-12-22,Aldea en Cabo,Hospital Virgen de La Poveda,32.3,A-5,17.6,Villa del Prado,27.8,Navalcarnero,49.5,Talavera de la Reina,53.7,Rural,
+45009,2026-12-22,Aldeanueva de Barbarroya,Hospital Parque Marazuela,33.8,A-5,27.6,Talavera de la Reina,34.6,Talavera de la Reina,34.6,Talavera de la Reina,34.6,Rural,
+45010,2026-12-22,Aldeanueva de San Bartolomé,Hospital Parque Marazuela,50.9,A-5,31.5,Talavera de la Reina,51.7,Talavera de la Reina,51.7,Talavera de la Reina,51.7,Rural,
+45011,2026-12-22,Almendral de la Cañada,Hospital Parque Marazuela,35.1,A-5,25.5,Talavera de la Reina,36.5,Talavera de la Reina,36.5,Talavera de la Reina,36.5,Rural,
+45012,2026-12-22,Almonacid de Toledo,Hospital Quironsalud Toledo,19.4,CM-42,1.4,Nambroca,11.4,Toledo,25.9,Toledo,25.9,Rural,
+45013,2026-12-22,Almorox,Hospital Virgen de La Poveda,20.8,A-5,18.0,Villa del Prado,16.2,Navalcarnero,46.5,Talavera de la Reina,53.5,Rural,Madrid
+45014,2026-12-22,Añover de Tajo,Hospital del Tajo S.A.,25.0,CM-43,5.9,Añover de Tajo,0.0,Illescas,25.4,Aranjuez,26.0,Intermedio,Madrid
+45015,2026-12-22,Arcicóllar,Hospital Quironsalud Toledo,24.6,CM-41,11.6,Fuensalida,13.8,Navalcarnero,31.3,Toledo,32.9,Rural,Madrid
+45016,2026-12-22,Argés,Hospital Geriátrico Virgen del Valle,11.1,CM-40,2.7,Argés,0.0,Toledo,14.0,Toledo,14.0,Intermedio,Toledo
+45017,2026-12-22,Azután,Hospital Parque Marazuela,39.2,A-5,17.2,Talavera de la Reina,40.1,Talavera de la Reina,40.1,Talavera de la Reina,40.1,Rural,
+45018,2026-12-22,Barcience,Hospital Quironsalud Toledo,18.3,A-40,3.1,Torrijos,7.4,Toledo,27.8,Toledo,27.8,Rural,
+45019,2026-12-22,Bargas,Hospital Quironsalud Toledo,11.0,A-40,1.8,Bargas,0.0,Toledo,19.1,Toledo,19.1,Intermedio,Toledo
+45020,2026-12-22,Belvís de la Jara,Hospital Parque Marazuela,29.7,A-5,28.1,Talavera de la Reina,30.5,Talavera de la Reina,30.5,Talavera de la Reina,30.5,Rural,
+45021,2026-12-22,Borox,Hospital del Tajo S.A.,21.4,CM-41,4.7,Seseña,11.1,Seseña,11.1,Aranjuez,23.4,Rural,Madrid
+45022,2026-12-22,Buenaventura,Hospital Parque Marazuela,28.9,A-5,20.2,Arenas de San Pedro,26.1,Talavera de la Reina,30.3,Talavera de la Reina,30.3,Rural,
+45023,2026-12-22,Burguillos de Toledo,Hospital Geriátrico Virgen del Valle,10.5,CM-42,4.1,Argés,8.9,Toledo,18.5,Toledo,18.5,Intermedio,Toledo
+45024,2026-12-22,Burujón,Hospital Nacional de Parapléjicos,28.1,A-40,9.8,La Puebla de Montalbán,12.4,Talavera de la Reina,55.2,Talavera de la Reina,55.2,Rural,
+45025,2026-12-22,Cabañas de la Sagra,Hospital Quironsalud Toledo,14.8,A-42,2.0,Olías del Rey,10.5,Illescas,15.7,Toledo,22.9,Rural,Madrid
+45026,2026-12-22,Cabañas de Yepes,Hospital del Tajo S.A.,31.0,A-40,5.5,Ocaña,11.3,Aranjuez,25.9,Aranjuez,25.9,Rural,Madrid
+45027,2026-12-22,Cabezamesada,Hospital General La Mancha Centro,55.5,AP-36,13.1,Corral de Almaguer,8.4,Aranjuez,55.5,Aranjuez,55.5,Rural,
+45028,2026-12-22,Calera y Chozas,Hospital Parque Marazuela,20.0,A-5,5.8,Talavera de la Reina,20.1,Talavera de la Reina,20.1,Talavera de la Reina,20.1,Rural,Talavera de la Reina
+45029,2026-12-22,Caleruela,Hospital Campo Arañuelo,25.2,A-5,3.6,Navalmoral de la Mata,25.1,Talavera de la Reina,34.2,Talavera de la Reina,34.2,Rural,
+45030,2026-12-22,Calzada de Oropesa,Hospital Campo Arañuelo,21.6,A-5,2.1,Navalmoral de la Mata,21.4,Talavera de la Reina,33.6,Talavera de la Reina,33.6,Rural,
+45031,2026-12-22,Camarena,Hospital Quironsalud Toledo,29.8,CM-41,8.2,Fuensalida,14.3,Navalcarnero,24.5,Toledo,38.1,Rural,Madrid
+45032,2026-12-22,Camarenilla,Hospital Quironsalud Toledo,19.3,A-40,7.2,Bargas,10.1,Toledo,27.6,Toledo,27.6,Rural,
+45033,2026-12-22,"Campillo de la Jara, El",Hospital Parque Marazuela,51.2,A-5,37.4,Talavera de la Reina,52.0,Talavera de la Reina,52.0,Talavera de la Reina,52.0,Rural,
+45034,2026-12-22,Camuñas,Hospital General La Mancha Centro,24.2,CM-42,0.6,Madridejos,8.9,Alcázar de San Juan,21.8,Aranjuez,56.5,Rural,
+45035,2026-12-22,Cardiel de los Montes,Hospital General Nuestra Señora del Prado,23.7,A-5,5.3,Talavera de la Reina,27.1,Talavera de la Reina,27.1,Talavera de la Reina,27.1,Rural,
+45036,2026-12-22,Carmena,Hospital Quironsalud Toledo,32.1,A-5,11.7,Torrijos,13.2,Talavera de la Reina,43.0,Talavera de la Reina,43.0,Rural,
+45037,2026-12-22,"Carpio de Tajo, El",Hospital General Nuestra Señora del Prado,35.8,A-5,20.6,La Puebla de Montalbán,12.8,Talavera de la Reina,40.5,Talavera de la Reina,40.5,Rural,
+45038,2026-12-22,Carranque,Hospital Universitario Infanta Cristina,20.0,AP-41,2.9,Carranque,0.0,Illescas,10.8,Fuenlabrada,27.6,Intermedio,Madrid
+45039,2026-12-22,Carriches,Hospital General Nuestra Señora del Prado,37.0,A-5,11.4,Torrijos,19.8,Talavera de la Reina,40.9,Talavera de la Reina,40.9,Rural,
+45040,2026-12-22,"Casar de Escalona, El",Hospital General Nuestra Señora del Prado,26.3,A-5,2.3,Torrijos,24.0,Talavera de la Reina,30.2,Talavera de la Reina,30.2,Rural,
+45041,2026-12-22,Casarrubios del Monte,Hospital Universitario Rey Juan Carlos,27.5,CM-41,5.0,Casarrubios del Monte,0.0,Navalcarnero,19.5,Móstoles,32.8,Rural,Madrid
+45042,2026-12-22,Casasbuenas,Hospital Geriátrico Virgen del Valle,23.2,CM-40,13.9,Argés,14.7,Toledo,26.1,Toledo,26.1,Rural,
+45043,2026-12-22,Castillo de Bayuela,Hospital Parque Marazuela,21.5,A-5,10.0,Talavera de la Reina,24.6,Talavera de la Reina,24.6,Talavera de la Reina,24.6,Rural,
+45045,2026-12-22,Cazalegas,Hospital General Nuestra Señora del Prado,17.3,A-5,2.0,Talavera de la Reina,21.2,Talavera de la Reina,21.2,Talavera de la Reina,21.2,Rural,
+45046,2026-12-22,Cebolla,Hospital General Nuestra Señora del Prado,23.7,A-5,10.1,La Puebla de Montalbán,24.8,Talavera de la Reina,28.4,Talavera de la Reina,28.4,Rural,
+45047,2026-12-22,Cedillo del Condado,Hospital Universitario Infanta Cristina,19.3,CM-41,1.4,Yuncos,6.4,Talavera de la Reina,11.6,Parla,24.4,Rural,Madrid
+45048,2026-12-22,"Cerralbos, Los",Hospital General Nuestra Señora del Prado,23.3,A-5,4.8,Talavera de la Reina,27.2,Talavera de la Reina,27.2,Talavera de la Reina,27.2,Rural,
+45049,2026-12-22,Cervera de los Montes,Hospital Parque Marazuela,14.0,A-5,5.4,Talavera de la Reina,15.4,Talavera de la Reina,15.4,Talavera de la Reina,15.4,Rural,
+45050,2026-12-22,Ciruelos,Hospital del Tajo S.A.,24.9,A-4,6.2,Yepes,7.1,Aranjuez,18.5,Aranjuez,18.5,Rural,Madrid
+45051,2026-12-22,Cobeja,Hospital Quironsalud Toledo,23.5,AP-41,2.5,Numancia de la Sagra,10.7,Illescas,17.4,Toledo,29.9,Rural,Madrid
+45052,2026-12-22,Cobisa,Hospital Geriátrico Virgen del Valle,6.6,CM-40,1.2,Argés,5.0,Toledo,14.6,Toledo,14.6,Intermedio,Toledo
+45053,2026-12-22,Consuegra,Hospital General La Mancha Centro,34.6,CM-42,2.8,Consuegra,0.0,Alcázar de San Juan,32.2,Toledo,50.0,Intermedio,
+45054,2026-12-22,Corral de Almaguer,Hospital General La Mancha Centro,47.1,AP-36,5.1,Corral de Almaguer,0.0,Aranjuez,47.4,Aranjuez,47.4,Intermedio,
+45055,2026-12-22,Cuerva,Hospital Geriátrico Virgen del Valle,33.6,CM-40,25.3,Argés,22.5,Toledo,36.4,Toledo,36.4,Rural,
+45056,2026-12-22,Chozas de Canales,Hospital Universitario Infanta Cristina,27.8,CM-41,3.5,Casarrubios del Monte,14.3,Illescas,21.8,Parla,33.0,Rural,Madrid
+45057,2026-12-22,Chueca,Hospital Geriátrico Virgen del Valle,20.3,CM-42,6.5,Sonseca,11.9,Toledo,27.9,Toledo,27.9,Rural,
+45058,2026-12-22,Domingo Pérez,Hospital General Nuestra Señora del Prado,30.0,A-5,5.1,Torrijos,24.2,Talavera de la Reina,33.8,Talavera de la Reina,33.8,Rural,
+45059,2026-12-22,Dosbarrios,Hospital del Tajo S.A.,30.1,A-4,1.7,Ocaña,14.2,Aranjuez,24.9,Aranjuez,24.9,Rural,Madrid
+45060,2026-12-22,Erustes,Hospital General Nuestra Señora del Prado,31.7,A-5,7.0,La Puebla de Montalbán,23.2,Talavera de la Reina,35.5,Talavera de la Reina,35.5,Rural,
+45061,2026-12-22,Escalona,Hospital Virgen de La Poveda,29.7,A-5,11.1,Torrijos,24.4,Navalcarnero,42.9,Talavera de la Reina,47.0,Rural,Madrid
+45062,2026-12-22,Escalonilla,Hospital Quironsalud Toledo,26.7,A-40,9.7,La Puebla de Montalbán,9.9,Talavera de la Reina,48.9,Talavera de la Reina,48.9,Rural,
+45063,2026-12-22,Espinoso del Rey,Hospital Parque Marazuela,38.5,A-5,40.4,Talavera de la Reina,39.8,Talavera de la Reina,39.8,Talavera de la Reina,39.8,Rural,
+45064,2026-12-22,Esquivias,Hospital Universitario Infanta Cristina,17.5,CM-41,5.7,Esquivias,0.0,Seseña,8.8,Valdemoro,23.4,Intermedio,Madrid
+45065,2026-12-22,"Estrella, La",Hospital Parque Marazuela,45.7,A-5,25.9,Talavera de la Reina,46.5,Talavera de la Reina,46.5,Talavera de la Reina,46.5,Rural,
+45066,2026-12-22,Fuensalida,Hospital Quironsalud Toledo,26.5,A-40,10.8,Fuensalida,0.0,Navalcarnero,33.2,Toledo,36.9,Intermedio,Madrid
+45067,2026-12-22,Gálvez,Hospital Geriátrico Virgen del Valle,32.1,CM-40,23.4,Argés,30.3,Toledo,35.0,Toledo,35.0,Rural,Toledo
+45068,2026-12-22,Garciotum,Hospital Parque Marazuela,24.8,A-5,11.8,Talavera de la Reina,27.8,Talavera de la Reina,27.8,Talavera de la Reina,27.8,Rural,
+45069,2026-12-22,Gerindote,Hospital Quironsalud Toledo,22.7,A-40,5.1,Torrijos,5.2,Toledo,33.1,Toledo,33.1,Intermedio,
+45070,2026-12-22,Guadamur,Hospital Geriátrico Virgen del Valle,16.6,CM-40,8.7,Argés,14.8,Toledo,19.4,Toledo,19.4,Rural,Toledo
+45071,2026-12-22,"Guardia, La",Hospital del Tajo S.A.,35.4,A-4,1.2,Ocaña,19.5,Aranjuez,30.3,Aranjuez,30.3,Rural,
+45072,2026-12-22,"Herencias, Las",Hospital Parque Marazuela,15.7,A-5,15.1,Talavera de la Reina,16.5,Talavera de la Reina,16.5,Talavera de la Reina,16.5,Rural,Talavera de la Reina
+45073,2026-12-22,Herreruela de Oropesa,Hospital Campo Arañuelo,23.6,A-5,1.0,Navalmoral de la Mata,23.5,Talavera de la Reina,32.1,Talavera de la Reina,32.1,Rural,
+45074,2026-12-22,Hinojosa de San Vicente,Hospital Parque Marazuela,19.0,A-5,10.0,Talavera de la Reina,22.0,Talavera de la Reina,22.0,Talavera de la Reina,22.0,Rural,
+45075,2026-12-22,Hontanar,Hospital Geriátrico Virgen del Valle,57.2,CM-40,49.6,La Puebla de Montalbán,43.5,Talavera de la Reina,57.1,Talavera de la Reina,57.1,Rural,
+45076,2026-12-22,Hormigos,Hospital General Nuestra Señora del Prado,36.1,A-5,9.6,Torrijos,23.0,Talavera de la Reina,39.9,Talavera de la Reina,39.9,Rural,
+45077,2026-12-22,Huecas,Hospital Quironsalud Toledo,20.5,A-40,8.5,Fuensalida,7.0,Toledo,30.9,Toledo,30.9,Rural,
+45078,2026-12-22,Huerta de Valdecarábanos,Hospital del Tajo S.A.,32.9,A-40,13.4,Yepes,8.3,Aranjuez,26.4,Aranjuez,26.4,Rural,Madrid
+45079,2026-12-22,"Iglesuela del Tiétar, La",Hospital Parque Marazuela,36.8,A-5,28.1,San Martín de Valdeiglesias,35.3,Talavera de la Reina,38.2,Talavera de la Reina,38.2,Rural,
+45080,2026-12-22,Illán de Vacas,Hospital General Nuestra Señora del Prado,24.4,A-5,5.9,La Puebla de Montalbán,26.1,Talavera de la Reina,28.3,Talavera de la Reina,28.3,Rural,
+45081,2026-12-22,Illescas,Hospital Universitario Infanta Cristina,12.2,A-42,1.8,Illescas,0.0,Illescas,0.0,Parla,17.3,Intermedio,Madrid
+45082,2026-12-22,Lagartera,Hospital Campo Arañuelo,25.6,A-5,2.9,Navalmoral de la Mata,25.5,Talavera de la Reina,30.6,Talavera de la Reina,30.6,Rural,
+45083,2026-12-22,Layos,Hospital Geriátrico Virgen del Valle,15.0,CM-40,6.9,Argés,3.9,Toledo,17.9,Toledo,17.9,Rural,Toledo
+45084,2026-12-22,Lillo,Hospital General La Mancha Centro,40.6,A-4,15.0,Villacañas,13.2,Alcázar de San Juan,42.0,Aranjuez,45.0,Rural,
+45085,2026-12-22,Lominchar,Hospital Universitario Infanta Cristina,22.4,CM-41,2.7,Yuncos,11.2,Illescas,16.4,Parla,27.6,Rural,Madrid
+45086,2026-12-22,Lucillos,Hospital General Nuestra Señora del Prado,20.4,A-5,3.8,Talavera de la Reina,25.2,Talavera de la Reina,25.2,Talavera de la Reina,25.2,Rural,
+45087,2026-12-22,Madridejos,Hospital General La Mancha Centro,31.5,A-4,2.2,Madridejos,0.0,Alcázar de San Juan,29.1,Toledo,53.4,Intermedio,
+45088,2026-12-22,Magán,Hospital Quironsalud Toledo,17.7,A-42,4.8,Mocejón,5.4,Illescas,22.0,Toledo,22.6,Intermedio,Madrid
+45089,2026-12-22,Malpica de Tajo,Hospital General Nuestra Señora del Prado,29.2,A-5,15.5,La Puebla de Montalbán,20.6,Talavera de la Reina,34.0,Talavera de la Reina,34.0,Rural,
+45090,2026-12-22,Manzaneque,Hospital Quironsalud Toledo,28.0,CM-42,3.1,Mora,9.6,Toledo,34.5,Toledo,34.5,Rural,Toledo
+45091,2026-12-22,Maqueda,Hospital Quironsalud Toledo,28.1,A-5,0.0,Torrijos,14.1,Navalcarnero,32.1,Talavera de la Reina,36.7,Rural,
+45092,2026-12-22,Marjaliza,Hospital Geriátrico Virgen del Valle,40.4,CM-42,18.1,Los Yébenes,6.7,Toledo,48.1,Toledo,48.1,Rural,
+45093,2026-12-22,Marrupe,Hospital Parque Marazuela,18.4,A-5,9.7,Talavera de la Reina,19.9,Talavera de la Reina,19.9,Talavera de la Reina,19.9,Rural,
+45094,2026-12-22,Mascaraque,Hospital Quironsalud Toledo,22.7,CM-42,2.3,Mora,10.1,Toledo,29.2,Toledo,29.2,Rural,
+45095,2026-12-22,"Mata, La",Hospital Quironsalud Toledo,36.0,A-5,11.1,La Puebla de Montalbán,16.4,Talavera de la Reina,41.9,Talavera de la Reina,41.9,Rural,
+45096,2026-12-22,Mazarambroz,Hospital Geriátrico Virgen del Valle,25.2,A-42,16.4,Sonseca,8.8,Toledo,32.8,Toledo,32.8,Rural,Toledo
+45097,2026-12-22,Mejorada,Hospital Parque Marazuela,10.2,A-5,4.3,Talavera de la Reina,11.6,Talavera de la Reina,11.6,Talavera de la Reina,11.6,Rural,Talavera de la Reina
+45098,2026-12-22,Menasalbas,Hospital Geriátrico Virgen del Valle,40.9,CM-40,31.8,Argés,31.0,Toledo,43.7,Toledo,43.7,Rural,Toledo
+45099,2026-12-22,Méntrida,Hospital Virgen de La Poveda,25.6,A-5,7.8,Méntrida,0.0,Navalcarnero,20.7,Móstoles,34.0,Rural,Madrid
+45100,2026-12-22,Mesegar de Tajo,Hospital General Nuestra Señora del Prado,31.1,A-5,11.7,La Puebla de Montalbán,18.4,Talavera de la Reina,35.9,Talavera de la Reina,35.9,Rural,
+45101,2026-12-22,Miguel Esteban,Hospital General La Mancha Centro,22.3,AP-36,11.9,Quintanar de la Orden,10.7,Alcázar de San Juan,22.8,Aranjuez,67.6,Rural,
+45102,2026-12-22,Mocejón,Hospital Quironsalud Toledo,15.7,TO-22,4.1,Mocejón,0.0,Toledo,19.5,Toledo,19.5,Intermedio,Toledo
+45103,2026-12-22,Mohedas de la Jara,Hospital Parque Marazuela,57.2,A-5,38.0,Talavera de la Reina,58.0,Talavera de la Reina,58.0,Talavera de la Reina,58.0,Rural,
+45104,2026-12-22,Montearagón,Hospital General Nuestra Señora del Prado,18.3,A-5,8.4,Talavera de la Reina,23.1,Talavera de la Reina,23.1,Talavera de la Reina,23.1,Rural,
+45105,2026-12-22,Montesclaros,Hospital Parque Marazuela,24.8,A-5,16.1,Arenas de San Pedro,21.9,Talavera de la Reina,26.2,Talavera de la Reina,26.2,Rural,
+45106,2026-12-22,Mora,Hospital Quironsalud Toledo,29.3,CM-42,7.0,Mora,0.0,Toledo,35.8,Toledo,35.8,Intermedio,Toledo
+45107,2026-12-22,Nambroca,Hospital Quironsalud Toledo,14.9,CM-42,1.2,Nambroca,0.0,Toledo,21.4,Toledo,21.4,Rural,Toledo
+45108,2026-12-22,"Nava de Ricomalillo, La",Hospital Parque Marazuela,41.4,A-5,35.7,Talavera de la Reina,42.2,Talavera de la Reina,42.2,Talavera de la Reina,42.2,Rural,
+45109,2026-12-22,Navahermosa,Hospital Geriátrico Virgen del Valle,48.0,CM-40,43.6,La Puebla de Montalbán,34.3,Talavera de la Reina,54.3,Talavera de la Reina,54.3,Rural,
+45110,2026-12-22,Navalcán,Hospital Parque Marazuela,32.4,A-5,19.5,Candeleda,22.4,Talavera de la Reina,31.9,Talavera de la Reina,31.9,Rural,
+45111,2026-12-22,Navalmoralejo,Hospital Parque Marazuela,45.1,A-5,21.0,Talavera de la Reina,46.0,Talavera de la Reina,46.0,Talavera de la Reina,46.0,Rural,
+45112,2026-12-22,"Navalmorales, Los",Hospital Parque Marazuela,34.7,A-5,34.2,Talavera de la Reina,36.1,Talavera de la Reina,36.1,Talavera de la Reina,36.1,Rural,
+45113,2026-12-22,"Navalucillos, Los",Hospital Parque Marazuela,42.8,A-5,41.3,Talavera de la Reina,44.2,Talavera de la Reina,44.2,Talavera de la Reina,44.2,Rural,
+45114,2026-12-22,Navamorcuende,Hospital Parque Marazuela,26.0,A-5,17.4,Talavera de la Reina,27.4,Talavera de la Reina,27.4,Talavera de la Reina,27.4,Rural,
+45115,2026-12-22,Noblejas,Hospital del Tajo S.A.,33.3,A-40,1.7,Talavera de la Reina,10.4,Aranjuez,28.2,Aranjuez,28.2,Rural,Madrid
+45116,2026-12-22,Noez,Hospital Geriátrico Virgen del Valle,25.2,CM-40,16.8,Argés,19.8,Toledo,28.0,Toledo,28.0,Rural,
+45117,2026-12-22,Nombela,Hospital Virgen de La Poveda,39.8,A-5,20.0,Torrijos,35.4,Talavera de la Reina,44.3,Talavera de la Reina,44.3,Rural,
+45118,2026-12-22,Novés,Hospital Quironsalud Toledo,24.4,A-40,6.7,Torrijos,9.6,Navalcarnero,31.2,Toledo,34.8,Rural,Madrid
+45119,2026-12-22,Numancia de la Sagra,Hospital Universitario Infanta Cristina,14.7,AP-41,0.6,Numancia de la Sagra,0.0,Illescas,9.0,Parla,19.8,Intermedio,Madrid
+45120,2026-12-22,Nuño Gómez,Hospital Parque Marazuela,28.1,A-5,14.3,Talavera de la Reina,31.1,Talavera de la Reina,31.1,Talavera de la Reina,31.1,Rural,
+45121,2026-12-22,Ocaña,Hospital del Tajo S.A.,25.1,A-4,1.1,Ocaña,0.0,Aranjuez,19.9,Aranjuez,19.9,Intermedio,Madrid
+45122,2026-12-22,Olías del Rey,Hospital Quironsalud Toledo,10.5,A-42,1.7,Olías del Rey,0.0,Toledo,18.6,Toledo,18.6,Rural,Toledo
+45123,2026-12-22,Ontígola,Hospital del Tajo S.A.,20.2,A-4,1.8,Aranjuez,10.4,Aranjuez,10.4,Aranjuez,10.4,Rural,Madrid
+45124,2026-12-22,Orgaz,Hospital Quironsalud Toledo,28.9,CM-42,5.1,Los Yébenes,9.6,Toledo,35.4,Toledo,35.4,Rural,Toledo
+45125,2026-12-22,Oropesa,Hospital Parque Marazuela,28.9,A-5,2.5,Navalmoral de la Mata,29.1,Talavera de la Reina,30.3,Talavera de la Reina,30.3,Rural,
+45126,2026-12-22,Otero,Hospital General Nuestra Señora del Prado,26.8,A-5,2.0,Torrijos,20.9,Talavera de la Reina,30.6,Talavera de la Reina,30.6,Rural,
+45127,2026-12-22,Palomeque,Hospital Universitario Infanta Cristina,23.3,CM-41,1.2,El Viso de San Juan,10.3,Illescas,17.1,Parla,28.5,Rural,Madrid
+45128,2026-12-22,Pantoja,Hospital Universitario Infanta Cristina,19.7,CM-43,3.3,Numancia de la Sagra,6.0,Illescas,14.1,Parla,24.8,Rural,Madrid
+45129,2026-12-22,Paredes de Escalona,Hospital Virgen de La Poveda,27.8,A-5,16.0,Villa del Prado,23.3,Navalcarnero,48.6,Talavera de la Reina,52.7,Rural,Madrid
+45130,2026-12-22,Parrillas,Hospital Parque Marazuela,29.8,A-5,17.7,Arenas de San Pedro,26.3,Talavera de la Reina,29.4,Talavera de la Reina,29.4,Rural,
+45131,2026-12-22,Pelahustán,Hospital Parque Marazuela,34.5,A-5,24.9,San Martín de Valdeiglesias,36.6,Talavera de la Reina,37.5,Talavera de la Reina,37.5,Rural,
+45132,2026-12-22,Pepino,Hospital Parque Marazuela,12.3,A-5,3.5,Talavera de la Reina,13.7,Talavera de la Reina,13.7,Talavera de la Reina,13.7,Rural,Talavera de la Reina
+45133,2026-12-22,Polán,Hospital Geriátrico Virgen del Valle,18.8,CM-40,10.9,Argés,17.0,Toledo,21.6,Toledo,21.6,Rural,Toledo
+45134,2026-12-22,Portillo de Toledo,Hospital Quironsalud Toledo,28.3,A-5,7.6,Fuensalida,5.6,Navalcarnero,28.1,Toledo,37.6,Intermedio,
+45135,2026-12-22,"Puebla de Almoradiel, La",Hospital General La Mancha Centro,33.0,AP-36,9.1,Quintanar de la Orden,7.2,Alcázar de San Juan,33.5,Aranjuez,64.9,Rural,
+45136,2026-12-22,"Puebla de Montalbán, La",Hospital Nacional de Parapléjicos,30.5,A-40,18.3,La Puebla de Montalbán,0.0,Talavera de la Reina,48.9,Talavera de la Reina,48.9,Intermedio,
+45137,2026-12-22,"Pueblanueva, La",Hospital General Nuestra Señora del Prado,23.1,A-5,13.8,Talavera de la Reina,24.7,Talavera de la Reina,24.7,Talavera de la Reina,24.7,Rural,
+45138,2026-12-22,"Puente del Arzobispo, El",Hospital Parque Marazuela,35.8,A-5,12.5,Talavera de la Reina,36.7,Talavera de la Reina,36.7,Talavera de la Reina,36.7,Rural,
+45139,2026-12-22,Puerto de San Vicente,Hospital Parque Marazuela,58.4,A-5,43.8,Talavera de la Reina,59.2,Talavera de la Reina,59.2,Talavera de la Reina,59.2,Rural,
+45140,2026-12-22,Pulgar,Hospital Geriátrico Virgen del Valle,27.3,CM-40,19.1,Argés,16.2,Toledo,30.1,Toledo,30.1,Rural,
+45141,2026-12-22,Quero,Hospital General La Mancha Centro,17.7,CM-42,15.6,Alcázar de San Juan,19.1,Alcázar de San Juan,19.1,Aranjuez,69.3,Rural,
+45142,2026-12-22,Quintanar de la Orden,Hospital General La Mancha Centro,31.1,AP-36,5.4,Quintanar de la Orden,0.0,Alcázar de San Juan,31.6,Aranjuez,60.7,Intermedio,
+45143,2026-12-22,Quismondo,Hospital Quironsalud Toledo,33.0,A-5,2.0,Torrijos,19.0,Navalcarnero,28.2,Talavera de la Reina,41.3,Rural,Madrid
+45144,2026-12-22,"Real de San Vicente, El",Hospital Parque Marazuela,23.9,A-5,14.8,Talavera de la Reina,26.9,Talavera de la Reina,26.9,Talavera de la Reina,26.9,Rural,
+45145,2026-12-22,Recas,Hospital Quironsalud Toledo,22.0,A-42,8.1,Yuncos,16.4,Illescas,21.5,Toledo,30.1,Rural,Madrid
+45146,2026-12-22,Retamoso de la Jara,Hospital Parque Marazuela,28.4,A-5,31.0,Talavera de la Reina,29.8,Talavera de la Reina,29.8,Talavera de la Reina,29.8,Rural,
+45147,2026-12-22,Rielves,Hospital Quironsalud Toledo,16.0,A-40,2.1,Torrijos,10.9,Toledo,26.4,Toledo,26.4,Rural,
+45148,2026-12-22,Robledo del Mazo,Hospital Parque Marazuela,53.7,A-5,47.1,Talavera de la Reina,54.5,Talavera de la Reina,54.5,Talavera de la Reina,54.5,Rural,
+45149,2026-12-22,"Romeral, El",Hospital del Tajo S.A.,45.5,A-4,4.6,Madridejos,26.9,Aranjuez,40.4,Aranjuez,40.4,Rural,
+45150,2026-12-22,San Bartolomé de las Abiertas,Hospital Parque Marazuela,19.0,A-5,21.6,Talavera de la Reina,20.3,Talavera de la Reina,20.3,Talavera de la Reina,20.3,Rural,
+45151,2026-12-22,San Martín de Montalbán,Hospital Geriátrico Virgen del Valle,43.1,A-40,34.3,La Puebla de Montalbán,19.8,Talavera de la Reina,58.2,Talavera de la Reina,58.2,Rural,
+45152,2026-12-22,San Martín de Pusa,Hospital Parque Marazuela,27.8,A-5,27.5,Talavera de la Reina,29.2,Talavera de la Reina,29.2,Talavera de la Reina,29.2,Rural,
+45153,2026-12-22,San Pablo de los Montes,Hospital Geriátrico Virgen del Valle,54.7,CM-40,44.0,Argés,44.4,Toledo,57.6,Toledo,57.6,Rural,
+45154,2026-12-22,San Román de los Montes,Hospital Parque Marazuela,15.0,A-5,7.6,Talavera de la Reina,18.0,Talavera de la Reina,18.0,Talavera de la Reina,18.0,Rural,Talavera de la Reina
+45155,2026-12-22,Santa Ana de Pusa,Hospital Parque Marazuela,30.1,A-5,33.9,Talavera de la Reina,31.5,Talavera de la Reina,31.5,Talavera de la Reina,31.5,Rural,
+45156,2026-12-22,Santa Cruz de la Zarza,Hospital del Tajo S.A.,48.1,A-40,3.5,Tarancón,22.3,Aranjuez,42.5,Aranjuez,42.5,Rural,
+45157,2026-12-22,Santa Cruz del Retamar,Hospital Universitario Rey Juan Carlos,31.9,A-5,2.6,Fuensalida,12.5,Navalcarnero,23.9,Móstoles,37.2,Rural,Madrid
+45158,2026-12-22,Santa Olalla,Hospital General Nuestra Señora del Prado,29.2,A-5,1.7,Torrijos,16.3,Talavera de la Reina,33.1,Talavera de la Reina,33.1,Rural,
+45159,2026-12-22,Sartajada,Hospital Parque Marazuela,35.7,A-5,25.3,Talavera de la Reina,37.1,Talavera de la Reina,37.1,Talavera de la Reina,37.1,Rural,
+45160,2026-12-22,Segurilla,Hospital Parque Marazuela,11.7,A-5,5.6,Talavera de la Reina,13.1,Talavera de la Reina,13.1,Talavera de la Reina,13.1,Rural,Talavera de la Reina
+45161,2026-12-22,Seseña,Hospital del Tajo S.A.,16.1,R-4,4.4,Seseña,0.0,Seseña,0.0,Valdemoro,20.4,Intermedio,Madrid
+45162,2026-12-22,Sevilleja de la Jara,Hospital Parque Marazuela,50.9,A-5,45.6,Talavera de la Reina,51.8,Talavera de la Reina,51.8,Talavera de la Reina,51.8,Rural,
+45163,2026-12-22,Sonseca,Hospital Geriátrico Virgen del Valle,25.6,CM-42,16.7,Sonseca,0.0,Toledo,33.3,Toledo,33.3,Intermedio,Toledo
+45164,2026-12-22,Sotillo de las Palomas,Hospital Parque Marazuela,21.9,A-5,12.8,Talavera de la Reina,23.3,Talavera de la Reina,23.3,Talavera de la Reina,23.3,Rural,
+45165,2026-12-22,Talavera de la Reina,Hospital Parque Marazuela,3.6,A-5,6.1,Talavera de la Reina,0.0,Talavera de la Reina,0.0,Talavera de la Reina,0.0,Urbano,Talavera de la Reina
+45166,2026-12-22,Tembleque,Hospital del Tajo S.A.,42.3,A-4,1.4,Madridejos,21.6,Aranjuez,37.1,Aranjuez,37.1,Rural,
+45167,2026-12-22,"Toboso, El",Hospital General La Mancha Centro,30.7,AP-36,9.0,Quintanar de la Orden,10.1,Alcázar de San Juan,31.2,Aranjuez,69.0,Rural,
+45168,2026-12-22,Toledo,Hospital Geriátrico Virgen del Valle,7.8,A-42,9.2,Toledo,0.0,Toledo,0.0,Toledo,0.0,Urbano,Toledo
+45169,2026-12-22,Torralba de Oropesa,Hospital Parque Marazuela,24.3,A-5,0.4,Talavera de la Reina,25.7,Talavera de la Reina,25.7,Talavera de la Reina,25.7,Rural,
+45170,2026-12-22,Torrecilla de la Jara,Hospital Parque Marazuela,33.1,A-5,35.1,Talavera de la Reina,34.5,Talavera de la Reina,34.5,Talavera de la Reina,34.5,Rural,
+45171,2026-12-22,"Torre de Esteban Hambrán, La",Hospital Universitario Rey Juan Carlos,30.2,A-5,4.1,Méntrida,8.5,Navalcarnero,22.2,Móstoles,35.1,Rural,Madrid
+45172,2026-12-22,Torrico,Hospital Campo Arañuelo,34.6,A-5,11.8,Navalmoral de la Mata,34.5,Talavera de la Reina,41.1,Talavera de la Reina,41.1,Rural,
+45173,2026-12-22,Torrijos,Hospital Quironsalud Toledo,19.3,A-40,2.3,Torrijos,0.0,Toledo,29.7,Toledo,29.7,Intermedio,
+45174,2026-12-22,Totanés,Hospital Geriátrico Virgen del Valle,30.3,CM-40,21.5,Argés,25.1,Toledo,33.1,Toledo,33.1,Rural,
+45175,2026-12-22,Turleque,Hospital Quironsalud Toledo,39.6,CM-42,6.9,Consuegra,17.0,Alcázar de San Juan,45.3,Toledo,46.1,Rural,
+45176,2026-12-22,Ugena,Hospital Universitario Infanta Cristina,17.3,AP-41,4.2,Ugena,0.0,Illescas,7.3,Parla,22.5,Intermedio,Madrid
+45177,2026-12-22,Urda,Hospital General La Mancha Centro,43.5,CM-42,11.2,Consuegra,13.7,Alcázar de San Juan,41.1,Ciudad Real,56.4,Rural,
+45179,2026-12-22,Valdeverdeja,Hospital Campo Arañuelo,36.8,A-5,13.8,Navalmoral de la Mata,36.7,Talavera de la Reina,45.8,Talavera de la Reina,45.8,Rural,
+45180,2026-12-22,Valmojado,Hospital Universitario Rey Juan Carlos,22.1,A-5,1.7,Casarrubios del Monte,7.4,Navalcarnero,14.1,Móstoles,27.3,Rural,Madrid
+45181,2026-12-22,Velada,Hospital Parque Marazuela,17.7,A-5,4.9,Talavera de la Reina,17.3,Talavera de la Reina,17.3,Talavera de la Reina,17.3,Rural,Talavera de la Reina
+45182,2026-12-22,"Ventas con Peña Aguilera, Las",Hospital Geriátrico Virgen del Valle,40.2,A-5,31.8,Argés,29.1,Toledo,43.1,Toledo,43.1,Rural,
+45183,2026-12-22,"Ventas de Retamosa, Las",Hospital Universitario Rey Juan Carlos,26.0,CM-41,1.8,Casarrubios del Monte,12.1,Navalcarnero,18.0,Parla,36.7,Rural,Madrid
+45184,2026-12-22,"Ventas de San Julián, Las",Hospital Campo Arañuelo,30.9,A-5,9.8,Candeleda,22.5,Talavera de la Reina,37.1,Talavera de la Reina,37.1,Rural,
+45185,2026-12-22,Villacañas,Hospital General La Mancha Centro,40.1,A-4,20.2,Villacañas,0.0,Alcázar de San Juan,41.5,Aranjuez,54.7,Intermedio,
+45186,2026-12-22,"Villa de Don Fadrique, La",Hospital General La Mancha Centro,31.4,AP-36,17.8,Villacañas,15.8,Alcázar de San Juan,32.8,Aranjuez,57.1,Rural,
+45187,2026-12-22,Villafranca de los Caballeros,Hospital General La Mancha Centro,18.1,CM-42,3.5,Herencia,8.8,Alcázar de San Juan,17.8,Aranjuez,64.2,Rural,
+45188,2026-12-22,Villaluenga de la Sagra,Hospital Quironsalud Toledo,17.9,A-42,1.6000000000000003,Yuncos,10.2,Illescas,14.6,Toledo,26.0,Intermedio,Madrid
+45189,2026-12-22,Villamiel de Toledo,Hospital Quironsalud Toledo,14.5,A-40,4.0,Bargas,13.8,Toledo,24.9,Toledo,24.9,Rural,
+45190,2026-12-22,Villaminaya,Hospital Quironsalud Toledo,22.8,CM-42,2.1,Sonseca,12.5,Toledo,29.3,Toledo,29.3,Rural,
+45191,2026-12-22,Villamuelas,Hospital Universitario de Toledo (Hut),33.1,CM-42,20.6,Mora,21.9,Aranjuez,37.9,Aranjuez,37.9,Rural,
+45192,2026-12-22,Villanueva de Alcardete,Hospital General La Mancha Centro,40.9,AP-36,10.3,Quintanar de la Orden,11.5,Alcázar de San Juan,41.4,Aranjuez,66.1,Rural,
+45193,2026-12-22,Villanueva de Bogas,Hospital Quironsalud Toledo,38.6,CM-42,14.3,Mora,16.6,Aranjuez,42.9,Aranjuez,42.9,Rural,
+45194,2026-12-22,Villarejo de Montalbán,Hospital Parque Marazuela,35.0,A-5,33.0,Talavera de la Reina,36.4,Talavera de la Reina,36.4,Talavera de la Reina,36.4,Rural,
+45195,2026-12-22,Villarrubia de Santiago,Hospital del Tajo S.A.,36.0,A-40,4.4,Ocaña,16.7,Aranjuez,32.5,Aranjuez,32.5,Rural,
+45196,2026-12-22,Villaseca de la Sagra,Hospital Quironsalud Toledo,18.8,AP-41,2.7,Mocejón,5.0,Illescas,21.1,Toledo,22.7,Rural,Madrid
+45197,2026-12-22,Villasequilla,Hospital Universitario de Toledo (Hut),25.7,CM-43,14.2,Mocejón,17.6,Aranjuez,30.5,Aranjuez,30.5,Rural,
+45198,2026-12-22,Villatobas,Hospital del Tajo S.A.,42.1,A-40,7.3,Corral de Almaguer,20.1,Aranjuez,37.0,Aranjuez,37.0,Rural,Madrid
+45199,2026-12-22,"Viso de San Juan, El",Hospital Universitario Infanta Cristina,24.1,AP-41,4.3,El Viso de San Juan,0.0,Illescas,14.6,Parla,29.8,Rural,Madrid
+45200,2026-12-22,"Yébenes, Los",Hospital Quironsalud Toledo,36.7,CM-42,11.8,Los Yébenes,0.0,Toledo,43.2,Toledo,43.2,Intermedio,
+45201,2026-12-22,Yeles,Hospital Universitario Infanta Cristina,13.7,A-42,3.6,Yeles,0.0,Illescas,6.7,Parla,18.8,Intermedio,Madrid
+45202,2026-12-22,Yepes,Hospital del Tajo S.A.,29.2,A-4,10.8,Yepes,0.0,Aranjuez,22.7,Aranjuez,22.7,Intermedio,Madrid
+45203,2026-12-22,Yuncler,Hospital Quironsalud Toledo,19.0,A-42,3.0,Yuncos,9.5,Illescas,13.9,Parla,24.7,Intermedio,Madrid
+45204,2026-12-22,Yunclillos,Hospital Quironsalud Toledo,17.3,A-42,5.6,Olías del Rey,12.9,Illescas,22.0,Toledo,25.3,Rural,Toledo
+45205,2026-12-22,Yuncos,Hospital Universitario Infanta Cristina,15.9,A-42,2.1,Yuncos,0.0,Illescas,6.5,Parla,21.1,Intermedio,Madrid
+45901,2026-12-22,Santo Domingo - Caudilla,Hospital Quironsalud Toledo,23.2,A-40,2.2,Torrijos,7.5,Navalcarnero,37.7,Talavera de la Reina,42.2,Rural,
+46001,2026-12-22,Ademuz,Hospital de San José,38.2,A-23,44.6,Teruel,40.5,Teruel,40.5,Cuenca,114.6,Rural,
+46002,2026-12-22,Ador,Hospital Francesc de Borja de Gandia,11.8,CV-60,2.7,Gandia,13.0,Gandia,13.0,Gandia,13.0,Rural,Valencia
+46003,2026-12-22,Atzeneta d'Albaida,Hospital General de Ontinyent,14.3,A-7,1.3,Albaida,5.3,Ontinyent,15.9,Alcoi/Alcoy,22.7,Intermedio,
+46004,2026-12-22,Agullent,Hospital General de Ontinyent,8.9,A-7,0.7,Albaida,8.6,Ontinyent,10.5,Alcoi/Alcoy,23.3,Rural,
+46005,2026-12-22,Alaquàs,Hospital de Manises,9.3,CV-36,3.4,Alaquàs,0.0,Alaquàs,0.0,Torrent,6.1,Urbano,Valencia
+46006,2026-12-22,Albaida,Hospital General de Ontinyent,13.8,A-7,3.3,Albaida,0.0,Ontinyent,15.4,Alcoi/Alcoy,25.4,Intermedio,
+46007,2026-12-22,Albal,Hospital Universitario y Politecnico La Fe,11.0,CV-33,1.4,Catarroja,2.5,Catarroja,2.5,Torrent,12.1,Urbano,Valencia
+46008,2026-12-22,Albalat de la Ribera,Hospital Universitario de La Ribera,9.1,AP-7N,3.9,Sueca,8.2,Sueca,8.2,Torrent,34.1,Intermedio,Valencia
+46009,2026-12-22,Albalat dels Sorells,Hospital Clinico Universitario de Valencia,17.2,V-21,6.0,Foios,3.8,Puçol,13.2,València,22.4,Intermedio,Valencia
+46010,2026-12-22,Albalat dels Tarongers,Hospital de Sagunto,16.1,A-23,0.7,Sagunt/Sagunto,11.6,Sagunt/Sagunto,11.6,Sagunt/Sagunto,11.6,Rural,Valencia
+46011,2026-12-22,Alberic,Hospital Lluis Alcanyis de Xativa,15.4,A-7,3.2,Alberic,0.0,Alzira,12.8,Torrent,36.1,Intermedio,Valencia
+46012,2026-12-22,Alborache,Hospital de Manises,32.5,A-3,7.3,Buñol,6.1,Picassent,32.5,Torrent,36.3,Rural,Valencia
+46013,2026-12-22,Alboraia / Alboraya,Hospital Clinico Universitario de Valencia,8.9,V-21,2.8,Alboraia/Alboraya,0.0,Alboraia/Alboraya,0.0,València,14.6,Urbano,Valencia
+46014,2026-12-22,Albuixech,Hospital Clinico Universitario de Valencia,15.8,V-21,6.8,Museros,6.1,Puçol,14.2,València,22.7,Intermedio,Valencia
+46015,2026-12-22,Alcàsser,Hospital Universitario y Politecnico La Fe,14.0,V-31,2.9,Alcàsser,0.0,Picassent,3.8,Torrent,14.8,Intermedio,Valencia
+46016,2026-12-22,Alcàntera de Xúquer,Hospital Lluis Alcanyis de Xativa,13.8,A-7,1.8,Castelló,7.7,Xàtiva,16.7,Torrent,39.6,Rural,
+46017,2026-12-22,Alzira,Hospital Universitario de La Ribera,7.9,CV-50,4.9,Alzira,0.0,Alzira,0.0,Torrent,35.8,Intermedio,Valencia
+46018,2026-12-22,Alcublas,Hospital de Lliria,22.8,CV-35,14.4,Segorbe,25.9,Llíria,27.8,Paterna,41.1,Rural,
+46019,2026-12-22,"Alcúdia, l'",Hospital Universitario de La Ribera,14.2,A-7,3.1,l'Alcúdia,0.0,Alzira,12.6,Torrent,31.3,Intermedio,Valencia
+46020,2026-12-22,"Alcúdia de Crespins, l'",Hospital Lluis Alcanyis de Xativa,11.9,A-7,2.4,l'Alcúdia de Crespins,0.0,Xàtiva,10.6,Alcoi/Alcoy,36.4,Intermedio,
+46021,2026-12-22,Aldaia,Hospital de Manises,7.1,A-3,3.0,Aldaia,0.0,Aldaia,0.0,Torrent,7.5,Urbano,Valencia
+46022,2026-12-22,Alfafar,Hospital Universitario y Politecnico La Fe,7.5,V-31,2.7,Alfafar,0.0,Alfafar,0.0,Torrent,14.0,Urbano,Valencia
+46023,2026-12-22,Alfauir,Hospital Francesc de Borja de Gandia,14.5,CV-60,0.5,Gandia,14.5,Gandia,14.5,Gandia,14.5,Rural,
+46024,2026-12-22,Alfara de la Baronia,Hospital de Sagunto,22.5,A-23,3.1,Almenara,16.4,Sagunt/Sagunto,17.9,Sagunt/Sagunto,17.9,Rural,Valencia
+46025,2026-12-22,Alfara del Patriarca,Hospital Arnau de Vilanova,13.5,CV-30,7.6,Moncada,3.9,Moncada,3.9,Paterna,15.5,Urbano,Valencia
+46026,2026-12-22,Alfarb,Hospital Universitario y Politecnico La Fe,24.7,A-7,7.7,Carlet,9.2,Picassent,20.1,Torrent,30.8,Intermedio,Valencia
+46027,2026-12-22,Alfarrasí,Hospital Lluis Alcanyis de Xativa,18.1,CV-60,7.0,l'Olleria,8.5,Xàtiva,17.3,Alcoi/Alcoy,32.1,Rural,
+46028,2026-12-22,Algar de Palància,Hospital de Sagunto,24.2,A-23,2.2,Segorbe,15.5,la Vall d'Uixó,20.7,Sagunt/Sagunto,20.8,Rural,
+46029,2026-12-22,Algemesí,Hospital Universitario de La Ribera,10.4,CV-50,5.2,Algemesí,0.0,Algemesí,0.0,Torrent,34.3,Intermedio,Valencia
+46030,2026-12-22,Algímia d'Alfara,Hospital de Sagunto,20.3,A-23,1.5,Almenara,15.3,Sagunt/Sagunto,16.7,Sagunt/Sagunto,16.7,Rural,Valencia
+46031,2026-12-22,Alginet,Hospital Universitario de La Ribera,19.8,A-7,3.2,Alginet,0.0,Algemesí,14.7,Torrent,27.0,Intermedio,Valencia
+46032,2026-12-22,Almàssera,Hospital Clinico Universitario de Valencia,10.6,V-21,3.5,Almàssera,0.0,Alboraia/Alboraya,4.6,València,16.7,Urbano,Valencia
+46033,2026-12-22,Almiserà,Hospital Francesc de Borja de Gandia,16.1,CV-60,0.7,Gandia,16.8,Gandia,16.8,Gandia,16.8,Rural,
+46034,2026-12-22,Almoines,Hospital Francesc de Borja de Gandia,5.1,AP-7N,4.3,Gandia,6.9,Gandia,6.9,Gandia,6.9,Urbano,Valencia
+46035,2026-12-22,Almussafes,Hospital Universitario y Politecnico La Fe,17.3,AP-7N,2.8,Benifaió,4.2,Picassent,14.2,Torrent,23.2,Intermedio,Valencia
+46036,2026-12-22,Alpuente,Hospital de Lliria,50.8,CV-35,34.8,Llíria,56.0,Llíria,56.0,Paterna,69.1,Rural,
+46037,2026-12-22,"Alqueria de la Comtessa, l'",Hospital Francesc de Borja de Gandia,7.1,AP-7N,2.1,Oliva,4.9,Oliva,4.9,Gandia,8.8,Intermedio,Valencia
+46038,2026-12-22,Andilla,Hospital de Lliria,39.3,CV-35,20.9,Segorbe,43.5,Llíria,44.5,Paterna,57.6,Rural,
+46039,2026-12-22,Anna,Hospital Lluis Alcanyis de Xativa,19.0,A-35,7.4,l'Alcúdia de Crespins,13.2,Xàtiva,17.7,Alcoi/Alcoy,43.5,Rural,
+46040,2026-12-22,Antella,Hospital Lluis Alcanyis de Xativa,19.7,A-7,6.1,Alberic,13.0,Carcaixent,19.0,Torrent,42.3,Rural,
+46041,2026-12-22,Aras de los Olmos,Hospital de Lliria,50.9,CV-35,36.3,Llíria,56.1,Llíria,56.1,Cuenca,125.5,Rural,
+46042,2026-12-22,Aielo de Malferit,Hospital General de Ontinyent,12.7,A-7,2.6,l'Olleria,9.9,Ontinyent,12.7,Alcoi/Alcoy,28.3,Rural,
+46043,2026-12-22,Aielo de Rugat,Hospital Francesc de Borja de Gandia,22.0,CV-60,3.6,Benigànim,17.9,Gandia,22.0,Gandia,22.0,Rural,
+46044,2026-12-22,Ayora,Hospital General de Almansa,19.7,A-31,17.5,Ayora,0.0,Almansa,23.6,Albacete,69.3,Rural,
+46045,2026-12-22,Barxeta,Hospital Lluis Alcanyis de Xativa,12.1,A-7,14.9,Benigànim,13.4,Xàtiva,13.7,Gandia,35.5,Rural,
+46046,2026-12-22,Barx,Hospital Nisa Aguas Vivas,14.2,CV-60,14.8,Tavernes de la Valldigna,13.9,Gandia,20.9,Gandia,20.9,Rural,Valencia
+46047,2026-12-22,Bèlgida,Hospital General de Ontinyent,17.8,A-7,5.0,Albaida,9.5,Ontinyent,19.4,Alcoi/Alcoy,26.2,Rural,
+46048,2026-12-22,Bellreguard,Hospital Francesc de Borja de Gandia,5.2,AP-7N,3.9,Oliva,6.0,Oliva,6.0,Gandia,8.3,Rural,Valencia
+46049,2026-12-22,Bellús,Hospital Lluis Alcanyis de Xativa,14.6,CV-60,12.1,Benigànim,6.8,Xàtiva,13.9,Alcoi/Alcoy,36.9,Rural,
+46050,2026-12-22,Benagéber,Hospital General de Requena,40.8,A-3,26.0,Utiel,25.6,Requena,38.0,Torrent,77.0,Rural,
+46051,2026-12-22,Benaguasil,Hospital de Lliria,12.8,CV-35,2.0,Benaguasil,0.0,la Pobla de Vallbona,6.9,Paterna,20.6,Intermedio,Valencia
+46052,2026-12-22,Benavites,Hospital de Sagunto,12.1,A-7,1.5,Almenara,5.9,Sagunt/Sagunto,11.3,Sagunt/Sagunto,11.3,Rural,Valencia
+46053,2026-12-22,Beneixida,Hospital Lluis Alcanyis de Xativa,13.8,A-7,1.3,Castelló,8.5,Xàtiva,13.9,Torrent,39.7,Rural,
+46054,2026-12-22,Benetússer,Hospital Universitario y Politecnico La Fe,7.8,V-30,2.1,Benetússer,0.0,Alfafar,3.1,Torrent,12.2,Urbano,Valencia
+46055,2026-12-22,Beniarjó,Hospital Francesc de Borja de Gandia,6.5,CV-60,3.1,Gandia,8.3,Gandia,8.3,Gandia,8.3,Intermedio,Valencia
+46056,2026-12-22,Beniatjar,Hospital General de Ontinyent,24.2,CV-60,10.4,Benigànim,15.1,Ontinyent,25.8,Gandia,28.8,Rural,
+46057,2026-12-22,Benicolet,Hospital Francesc de Borja de Gandia,20.1,CV-60,2.2,Benigànim,13.9,Gandia,20.9,Gandia,20.9,Rural,
+46058,2026-12-22,Benifairó de les Valls,Hospital de Sagunto,11.3,A-7,4.0,Almenara,8.1,Sagunt/Sagunto,10.1,Sagunt/Sagunto,10.1,Intermedio,Valencia
+46059,2026-12-22,Benifairó de la Valldigna,Hospital Nisa Aguas Vivas,7.0,A-38,12.5,Tavernes de la Valldigna,7.1,Carcaixent,16.7,Gandia,23.5,Rural,Valencia
+46060,2026-12-22,Benifaió,Hospital Universitario y Politecnico La Fe,18.8,A-7,4.1,Benifaió,0.0,Picassent,16.0,Torrent,25.0,Intermedio,Valencia
+46061,2026-12-22,Beniflá,Hospital Francesc de Borja de Gandia,7.1,CV-60,2.6,Oliva,8.7,Oliva,8.7,Gandia,8.9,Intermedio,Valencia
+46062,2026-12-22,Benigànim,Hospital Lluis Alcanyis de Xativa,15.3,CV-60,15.1,Benigànim,0.0,Xàtiva,16.2,Gandia,34.3,Intermedio,
+46063,2026-12-22,Benimodo,Hospital Universitario de La Ribera,19.1,A-7,6.5,Carlet,5.1,Algemesí,16.4,Torrent,32.9,Intermedio,Valencia
+46064,2026-12-22,Benimuslem,Hospital Universitario de La Ribera,12.7,A-7,2.6,Alberic,4.4,Alzira,8.6,Torrent,34.9,Rural,Valencia
+46065,2026-12-22,Beniparrell,Hospital Universitario y Politecnico La Fe,9.8,CV-33,1.2,Catarroja,3.9,Catarroja,3.9,Torrent,11.4,Intermedio,Valencia
+46066,2026-12-22,Benirredrà,Hospital Francesc de Borja de Gandia,7.1,A-38,5.7,Gandia,5.5,Gandia,5.5,Gandia,5.5,Urbano,Valencia
+46067,2026-12-22,Benissanó,Hospital de Lliria,7.8,CV-35,0.6,Llíria,4.9,Llíria,4.9,Paterna,18.0,Intermedio,Valencia
+46068,2026-12-22,Benissoda,Hospital General de Ontinyent,11.0,A-7,0.0,Albaida,3.8,Ontinyent,12.6,Alcoi/Alcoy,22.5,Rural,
+46069,2026-12-22,Benissuera,Hospital Lluis Alcanyis de Xativa,18.5,CV-60,8.8,l'Olleria,9.0,Xàtiva,17.8,Alcoi/Alcoy,33.3,Rural,
+46070,2026-12-22,Bétera,Hospital Intermutual de Levante,9.6,A-7,5.0,Bétera,0.0,Bétera,0.0,Paterna,17.9,Intermedio,Valencia
+46071,2026-12-22,Bicorp,Hospital Lluis Alcanyis de Xativa,43.8,A-35,29.4,l'Alcúdia de Crespins,38.1,Xàtiva,42.6,Alcoi/Alcoy,68.3,Rural,
+46072,2026-12-22,Bocairent,Hospital General de Ontinyent,11.1,A-7,12.4,Ontinyent,12.6,Ontinyent,12.6,Alcoi/Alcoy,31.2,Rural,
+46073,2026-12-22,Bolbaite,Hospital Lluis Alcanyis de Xativa,26.3,A-35,14.1,l'Alcúdia de Crespins,20.6,Xàtiva,25.1,Alcoi/Alcoy,50.8,Rural,
+46074,2026-12-22,Bonrepòs i Mirambell,Hospital Arnau de Vilanova,13.4,V-21,7.6,Tavernes Blanques,4.2,Alboraia/Alboraya,7.0,Paterna,15.8,Urbano,Valencia
+46075,2026-12-22,Bufali,Hospital General de Ontinyent,14.5,A-7,5.7,Albaida,4.5,Ontinyent,15.7,Alcoi/Alcoy,27.2,Rural,
+46076,2026-12-22,Bugarra,Hospital de Lliria,21.7,CV-35,10.3,Vilamarxant,17.5,Llíria,22.1,Paterna,37.5,Rural,
+46077,2026-12-22,Buñol,Hospital de Manises,28.5,A-3,2.4,Buñol,0.0,Requena,29.3,Torrent,32.2,Intermedio,Valencia
+46078,2026-12-22,Burjassot,Imed Valencia,3.9,CV-30,2.3,Burjassot,0.0,Burjassot,0.0,Paterna,9.3,Urbano,Valencia
+46079,2026-12-22,Calles,Hospital de Lliria,25.7,CV-35,11.1,Llíria,30.9,Llíria,30.9,Paterna,44.0,Rural,
+46080,2026-12-22,Camporrobles,Hospital General de Requena,40.6,A-3,14.0,Utiel,23.7,Requena,37.8,Torrent,76.8,Rural,
+46081,2026-12-22,Canals,Hospital Lluis Alcanyis de Xativa,12.5,A-7,1.5,Canals,0.0,Xàtiva,11.1,Alcoi/Alcoy,34.7,Intermedio,
+46082,2026-12-22,Canet d'En Berenguer,Hospital de Sagunto,3.2,AP-7N,6.7,Canet d'En Berenguer,0.0,Sagunt/Sagunto,8.4,Sagunt/Sagunto,8.4,Urbano,Valencia
+46083,2026-12-22,Carcaixent,Hospital Nisa Aguas Vivas,10.1,CV-50,9.6,Carcaixent,0.0,Carcaixent,0.0,Gandia,36.2,Intermedio,Valencia
+46084,2026-12-22,Càrcer,Hospital Lluis Alcanyis de Xativa,14.2,A-7,2.6,Castelló,8.1,Xàtiva,17.1,Torrent,40.0,Rural,
+46085,2026-12-22,Carlet,Hospital Universitario de La Ribera,18.4,A-7,4.9,Carlet,0.0,Algemesí,15.0,Torrent,31.5,Intermedio,Valencia
+46086,2026-12-22,Carrícola,Hospital General de Ontinyent,16.4,A-7,4.9,Albaida,8.6,Ontinyent,18.0,Alcoi/Alcoy,24.8,Rural,
+46087,2026-12-22,Casas Altas,Hospital de San José,40.2,A-23,46.4,Teruel,42.5,Teruel,42.5,Cuenca,118.0,Rural,
+46088,2026-12-22,Casas Bajas,Hospital de San José,42.1,A-23,48.4,Teruel,44.4,Teruel,44.4,Cuenca,119.9,Rural,
+46089,2026-12-22,Casinos,Hospital de Lliria,9.8,CV-35,2.1,Llíria,15.1,Llíria,15.1,Paterna,28.1,Rural,Valencia
+46090,2026-12-22,Castelló de Rugat,Hospital Francesc de Borja de Gandia,24.6,CV-60,6.5,Benigànim,16.7,Gandia,24.6,Gandia,24.6,Rural,
+46091,2026-12-22,Castellonet de la Conquesta,Hospital Francesc de Borja de Gandia,16.0,CV-60,0.7,Gandia,16.0,Gandia,16.0,Gandia,16.0,Rural,
+46092,2026-12-22,Castielfabib,Hospital de San José,38.8,A-23,39.5,Teruel,41.1,Teruel,41.1,Cuenca,107.5,Rural,
+46093,2026-12-22,Catadau,Hospital Universitario y Politecnico La Fe,26.0,A-7,8.9,Carlet,9.6,Picassent,21.4,Torrent,32.2,Intermedio,Valencia
+46094,2026-12-22,Catarroja,Hospital Universitario y Politecnico La Fe,9.6,CV-33,2.6,Catarroja,0.0,Catarroja,0.0,Torrent,11.7,Urbano,Valencia
+46095,2026-12-22,Caudete de las Fuentes,Hospital General de Requena,21.3,A-3,0.5,Utiel,7.7,Requena,18.4,Torrent,57.4,Rural,
+46096,2026-12-22,Cerdà,Hospital Lluis Alcanyis de Xativa,8.1,A-7,0.2,l'Alcúdia de Crespins,4.4,Xàtiva,6.9,Alcoi/Alcoy,34.8,Rural,
+46097,2026-12-22,Cofrentes,Hospital General de Requena,37.0,A-3,36.1,Ayora,21.8,Requena,33.8,Torrent,82.1,Rural,Valencia
+46098,2026-12-22,Corbera,Hospital Universitario de La Ribera,7.8,A-38,5.7,Sueca,9.4,Sueca,9.4,Gandia,31.5,Rural,Valencia
+46099,2026-12-22,Cortes de Pallás,Hospital General de Requena,49.7,A-3,35.7,Buñol,41.8,Requena,46.6,Torrent,72.0,Rural,Valencia
+46100,2026-12-22,Cotes,Hospital Lluis Alcanyis de Xativa,16.2,A-7,3.9,Castelló,10.0,Xàtiva,19.0,Torrent,42.0,Rural,
+46101,2026-12-22,Quart de les Valls,Hospital de Sagunto,12.8,A-7,3.6,Almenara,7.3,Sagunt/Sagunto,11.8,Sagunt/Sagunto,11.8,Intermedio,Valencia
+46102,2026-12-22,Quart de Poblet,Hospital de Manises,2.0,V-30,0.8,Quart de Poblet,0.0,Quart de Poblet,0.0,Paterna,6.1,Urbano,Valencia
+46103,2026-12-22,Quartell,Hospital de Sagunto,11.9,A-7,3.2,Almenara,6.5,Sagunt/Sagunto,11.0,Sagunt/Sagunto,11.0,Intermedio,Valencia
+46104,2026-12-22,Quatretonda,Hospital Lluis Alcanyis de Xativa,15.9,CV-60,10.8,Benigànim,6.0,Xàtiva,16.8,Gandia,29.9,Rural,
+46105,2026-12-22,Cullera,Hospital Universitario de La Ribera,23.1,A-38,5.6,Cullera,0.0,Cullera,0.0,Gandia,29.4,Intermedio,Valencia
+46106,2026-12-22,Chelva,Hospital de Lliria,28.2,CV-35,13.3,Llíria,33.4,Llíria,33.4,Paterna,46.5,Rural,
+46107,2026-12-22,Chella,Hospital Lluis Alcanyis de Xativa,22.1,A-35,10.4,l'Alcúdia de Crespins,16.3,Xàtiva,20.8,Alcoi/Alcoy,46.5,Rural,
+46108,2026-12-22,Chera,Hospital General de Requena,25.2,A-3,13.8,Requena,22.4,Requena,22.4,Torrent,63.2,Rural,
+46109,2026-12-22,Cheste,Hospital de Manises,20.9,A-3,4.1,Cheste,0.0,Riba-roja de Túria,21.0,Torrent,24.6,Intermedio,Valencia
+46110,2026-12-22,Xirivella,Consorcio Hospital General Universitario de Valencia,8.1,V-30,2.3,Xirivella,0.0,Xirivella,0.0,Torrent,10.0,Urbano,Valencia
+46111,2026-12-22,Chiva,Hospital de Manises,20.8,A-3,1.9,Chiva,0.0,Torrent,24.6,Torrent,24.6,Intermedio,Valencia
+46112,2026-12-22,Chulilla,Hospital de Lliria,21.9,CV-35,6.0,Llíria,27.2,Llíria,27.2,Paterna,40.2,Rural,
+46113,2026-12-22,Daimús,Hospital Francesc de Borja de Gandia,6.3,AP-7N,8.0,Gandia,8.5,Gandia,8.5,Gandia,8.5,Intermedio,Valencia
+46114,2026-12-22,Domeño,Hospital de Lliria,5.7,CV-35,0.9,Llíria,10.9,Llíria,10.9,Paterna,24.0,Rural,
+46115,2026-12-22,Dos Aguas,Hospital Universitario y Politecnico La Fe,56.4,A-3,25.5,Montserrat,28.6,Picassent,44.1,Torrent,49.0,Rural,Valencia
+46116,2026-12-22,"Eliana, l'",Hospital Intermutual de Levante,8.2,CV-35,3.1,l'Eliana,0.0,la Pobla de Vallbona,7.6,Paterna,15.6,Intermedio,Valencia
+46117,2026-12-22,Emperador,Hospital Clinico Universitario de Valencia,16.4,V-21,4.6,Museros,2.7,Puçol,11.7,Sagunt/Sagunto,20.6,Intermedio,Valencia
+46118,2026-12-22,Enguera,Hospital Lluis Alcanyis de Xativa,20.9,A-35,10.2,l'Alcúdia de Crespins,15.2,Xàtiva,19.7,Alcoi/Alcoy,45.4,Rural,
+46119,2026-12-22,"Énova, l'",Hospital Lluis Alcanyis de Xativa,8.4,A-7,8.3,Castelló,8.9,Xàtiva,12.8,Gandia,44.9,Rural,
+46120,2026-12-22,Estivella,Hospital de Sagunto,18.1,A-23,2.0,Sagunt/Sagunto,13.7,Sagunt/Sagunto,13.7,Sagunt/Sagunto,13.7,Rural,Valencia
+46121,2026-12-22,Estubeny,Hospital Lluis Alcanyis de Xativa,15.3,A-7,4.3,l'Alcúdia de Crespins,11.8,Xàtiva,15.4,Alcoi/Alcoy,40.9,Rural,
+46122,2026-12-22,Faura,Hospital de Sagunto,10.2,A-7,2.5,Almenara,6.9,Sagunt/Sagunto,9.2,Sagunt/Sagunto,9.2,Intermedio,Valencia
+46123,2026-12-22,Favara,Hospital Universitario de La Ribera,14.9,AP-7N,0.0,Cullera,10.4,Cullera,10.4,Gandia,22.5,Rural,Valencia
+46124,2026-12-22,Fontanars dels Alforins,Hospital General de Ontinyent,18.2,A-33,9.8,Ontinyent,18.1,Ontinyent,18.1,Elda,42.2,Rural,
+46125,2026-12-22,Fortaleny,Hospital Universitario de La Ribera,13.4,A-38,1.5,Sueca,3.8,Sueca,3.8,Gandia,29.1,Rural,Valencia
+46126,2026-12-22,Foios,Hospital Clinico Universitario de Valencia,16.8,A-7,7.2,Foios,0.0,Puçol,15.4,València,21.9,Intermedio,Valencia
+46127,2026-12-22,"Font d'en Carròs, la",Hospital Francesc de Borja de Gandia,10.0,AP-7N,3.7,Oliva,6.5,Oliva,6.5,Gandia,11.7,Intermedio,Valencia
+46128,2026-12-22,"Font de la Figuera, la",Hospital General de Almansa,21.9,A-33,1.9,Caudete,18.0,Almansa,22.1,Elda,36.1,Rural,
+46129,2026-12-22,Fuenterrobles,Hospital General de Requena,30.8,A-3,5.3,Utiel,17.2,Requena,27.9,Torrent,66.9,Rural,
+46130,2026-12-22,Gavarda,Hospital Lluis Alcanyis de Xativa,17.0,A-7,1.0,Alberic,10.4,Carcaixent,16.7,Torrent,38.2,Rural,
+46131,2026-12-22,Gandia,Hospital Imed Gandia,4.5,A-38,8.5,Gandia,0.0,Gandia,0.0,Gandia,0.0,Urbano,Valencia
+46132,2026-12-22,"Genovés, el",Hospital Lluis Alcanyis de Xativa,7.2,A-7,11.2,Xàtiva,7.9,Xàtiva,7.9,Gandia,38.3,Rural,
+46133,2026-12-22,Gestalgar,Hospital de Lliria,29.1,CV-35,14.8,Chiva,24.3,Llíria,29.5,Paterna,44.9,Rural,
+46134,2026-12-22,Gilet,Hospital de Sagunto,15.8,A-23,0.0,Sagunt/Sagunto,11.7,Sagunt/Sagunto,11.7,Sagunt/Sagunto,11.7,Rural,Valencia
+46135,2026-12-22,Godella,Imed Valencia,5.1,CV-30,3.4,Godella,0.0,Burjassot,2.8,Paterna,10.1,Urbano,Valencia
+46136,2026-12-22,Godelleta,Hospital de Manises,24.2,A-3,5.9,Turís,6.5,Picassent,26.2,Torrent,28.0,Rural,Valencia
+46137,2026-12-22,"Granja de la Costera, la",Hospital Lluis Alcanyis de Xativa,8.5,A-7,3.3,Xàtiva,7.3,Xàtiva,7.3,Alcoi/Alcoy,38.9,Rural,
+46138,2026-12-22,Guadasséquies,Hospital Lluis Alcanyis de Xativa,16.6,CV-60,9.7,Benigànim,8.2,Xàtiva,15.9,Alcoi/Alcoy,34.9,Rural,
+46139,2026-12-22,Guadassuar,Hospital Universitario de La Ribera,11.2,CV-50,1.2,Guadassuar,0.0,Algemesí,7.0,Torrent,30.0,Intermedio,Valencia
+46140,2026-12-22,Guardamar de la Safor,Hospital Francesc de Borja de Gandia,7.1,AP-7N,7.1,Gandia,9.2,Gandia,9.2,Gandia,9.2,Intermedio,Valencia
+46141,2026-12-22,Higueruelas,Hospital de Lliria,27.8,CV-35,12.3,Llíria,33.1,Llíria,33.1,Paterna,46.1,Rural,
+46142,2026-12-22,Jalance,Hospital General de Almansa,34.4,A-31,32.8,Ayora,16.9,Requena,37.3,Albacete,77.1,Rural,
+46143,2026-12-22,Xeraco,Hospital Imed Gandia,10.5,A-38,2.8,Xeraco,0.0,Gandia,12.5,Gandia,12.5,Intermedio,Valencia
+46144,2026-12-22,Jarafuel,Hospital General de Almansa,28.0,A-31,25.6,Ayora,10.5,Almansa,31.9,Albacete,71.1,Rural,
+46145,2026-12-22,Xàtiva,Hospital Lluis Alcanyis de Xativa,4.6,A-7,6.2,Xàtiva,0.0,Xàtiva,0.0,Alcoi/Alcoy,40.6,Intermedio,
+46146,2026-12-22,Xeresa,Hospital Imed Gandia,11.3,A-38,3.0,Xeraco,5.1,Gandia,13.3,Gandia,13.3,Intermedio,Valencia
+46147,2026-12-22,Llíria,Hospital de Lliria,7.5,CV-35,2.6,Llíria,0.0,Llíria,0.0,Paterna,20.9,Intermedio,Valencia
+46148,2026-12-22,Loriguilla,Hospital de Manises,18.3,A-3,3.7,Riba-roja de Túria,10.7,Riba-roja de Túria,10.7,Torrent,20.5,Rural,Valencia
+46149,2026-12-22,Losa del Obispo,Hospital de Lliria,16.1,CV-35,1.4,Llíria,21.4,Llíria,21.4,Paterna,34.4,Rural,
+46150,2026-12-22,Llutxent,Hospital Lluis Alcanyis de Xativa,20.8,CV-60,5.1,Benigànim,11.0,Xàtiva,21.7,Gandia,24.3,Rural,
+46151,2026-12-22,Llocnou d'En Fenollet,Hospital Lluis Alcanyis de Xativa,7.2,A-7,11.1,Xàtiva,8.8,Xàtiva,8.8,Gandia,39.3,Rural,
+46152,2026-12-22,Llocnou de la Corona,Hospital Universitario y Politecnico La Fe,5.5,V-31,1.3,Sedaví,1.8,Alfafar,1.8,Torrent,14.8,Urbano,Valencia
+46153,2026-12-22,Llocnou de Sant Jeroni,Hospital Francesc de Borja de Gandia,15.6,CV-60,0.3,Gandia,16.5,Gandia,16.5,Gandia,16.5,Rural,
+46154,2026-12-22,Llanera de Ranes,Hospital Lluis Alcanyis de Xativa,10.2,A-7,4.0,l'Alcúdia de Crespins,7.7,Xàtiva,8.9,Alcoi/Alcoy,38.4,Rural,
+46155,2026-12-22,Llaurí,Hospital Universitario de La Ribera,10.5,A-38,5.6,Sueca,9.0,Sueca,9.0,Gandia,27.8,Rural,Valencia
+46156,2026-12-22,Llombai,Hospital Universitario y Politecnico La Fe,27.4,A-7,11.0,Carlet,11.9,Picassent,22.8,Torrent,33.5,Intermedio,Valencia
+46157,2026-12-22,"Llosa de Ranes, la",Hospital Lluis Alcanyis de Xativa,4.2,A-7,4.5,Xàtiva,8.2,Xàtiva,8.2,Alcoi/Alcoy,41.7,Rural,Valencia
+46158,2026-12-22,Macastre,Hospital de Manises,33.8,A-3,8.7,Buñol,7.3,Picassent,37.0,Torrent,37.5,Rural,Valencia
+46159,2026-12-22,Manises,Hospital de Manises,1.4,V-30,1.4,Manises,0.0,Manises,0.0,Paterna,3.5,Urbano,Valencia
+46160,2026-12-22,Manuel,Hospital Lluis Alcanyis de Xativa,6.3,A-7,7.2,Castelló,6.8,Xàtiva,10.7,Torrent,44.8,Rural,Valencia
+46161,2026-12-22,Marines,Hospital de Lliria,8.7,CV-35,4.5,Llíria,9.8,Llíria,9.8,Paterna,23.3,Rural,Valencia
+46162,2026-12-22,Massalavés,Hospital Universitario de La Ribera,16.4,A-7,0.8,Alberic,6.1,Alzira,13.2,Torrent,34.2,Rural,Valencia
+46163,2026-12-22,Massalfassar,Hospital Clinico Universitario de Valencia,14.3,V-21,2.7,Museros,3.0,Puçol,10.8,Sagunt/Sagunto,19.5,Intermedio,Valencia
+46164,2026-12-22,Massamagrell,Hospital Clinico Universitario de Valencia,16.6,V-21,3.7,Massamagrell,0.0,Puçol,9.9,Sagunt/Sagunto,18.8,Intermedio,Valencia
+46165,2026-12-22,Massanassa,Hospital Universitario y Politecnico La Fe,8.1,V-31,2.4,Massanassa,0.0,Catarroja,1.6000000000000003,Torrent,13.3,Urbano,Valencia
+46166,2026-12-22,Meliana,Hospital Clinico Universitario de Valencia,13.0,V-21,4.3,Meliana,0.0,Alboraia/Alboraya,7.1,València,19.6,Intermedio,Valencia
+46167,2026-12-22,Millares,Hospital Universitario y Politecnico La Fe,64.1,A-3,32.4,Montserrat,36.4,Picassent,51.9,Torrent,56.8,Rural,
+46168,2026-12-22,Miramar,Hospital Francesc de Borja de Gandia,8.2,AP-7N,6.4,Oliva,8.0,Oliva,8.0,Gandia,11.1,Intermedio,Valencia
+46169,2026-12-22,Mislata,Hospital de Cronicos de Mislata (Antiguo Hospital Militar de Valencia),1.0,V-30,1.5,Mislata,0.0,Mislata,0.0,Paterna,6.8,Urbano,Valencia
+46170,2026-12-22,Moixent / Mogente,Hospital General de Ontinyent,26.0,A-35,4.0,Canals,18.7,Ontinyent,25.6,Alcoi/Alcoy,48.6,Rural,
+46171,2026-12-22,Montcada / Moncada,Imed Valencia,11.4,A-7,7.2,Moncada,0.0,Moncada,0.0,Paterna,12.0,Urbano,Valencia
+46172,2026-12-22,Montserrat,Hospital Universitario y Politecnico La Fe,30.7,A-7,11.5,Montserrat,0.0,Picassent,17.7,Torrent,22.6,Intermedio,Valencia
+46173,2026-12-22,Montaverner,Hospital General de Ontinyent,17.1,CV-60,6.4,l'Olleria,9.1,Ontinyent,18.3,Alcoi/Alcoy,28.9,Rural,
+46174,2026-12-22,Montesa,Hospital Lluis Alcanyis de Xativa,17.6,A-35,1.8,Canals,9.2,Xàtiva,17.7,Alcoi/Alcoy,41.7,Rural,
+46175,2026-12-22,Montitxelvo / Montichelvo,Hospital Francesc de Borja de Gandia,19.1,CV-60,1.3,Benigànim,17.4,Gandia,19.2,Gandia,19.2,Rural,
+46176,2026-12-22,Montroi / Montroy,Hospital Universitario y Politecnico La Fe,32.7,A-7,15.0,Montserrat,4.3,Picassent,19.8,Torrent,24.6,Rural,Valencia
+46177,2026-12-22,Museros,Hospital Clinico Universitario de Valencia,16.4,A-7,3.4,Museros,0.0,Puçol,11.6,Sagunt/Sagunto,20.5,Intermedio,Valencia
+46178,2026-12-22,Nàquera / Náquera,Hospital Doctor Moliner,9.4,A-7,10.0,Nàquera/Náquera,0.0,Bétera,13.9,Sagunt/Sagunto,26.5,Rural,Valencia
+46179,2026-12-22,Navarrés,Hospital Lluis Alcanyis de Xativa,31.4,A-35,18.5,l'Alcúdia de Crespins,25.7,Xàtiva,30.2,Alcoi/Alcoy,55.9,Rural,
+46180,2026-12-22,Novetlè,Hospital Lluis Alcanyis de Xativa,6.6,A-7,1.7,Xàtiva,4.8,Xàtiva,4.8,Alcoi/Alcoy,35.8,Intermedio,
+46181,2026-12-22,Oliva,Hospital Francesc de Borja de Gandia,11.2,AP-7N,1.3,Oliva,0.0,Oliva,0.0,Gandia,13.0,Intermedio,Valencia
+46182,2026-12-22,Olocau,Hospital de Lliria,12.9,CV-35,9.1,Llíria,14.0,Llíria,14.0,Paterna,27.5,Rural,Valencia
+46183,2026-12-22,"Olleria, l'",Hospital General de Ontinyent,17.2,A-7,3.9,l'Olleria,0.0,Xàtiva,18.0,Alcoi/Alcoy,32.7,Intermedio,
+46184,2026-12-22,Ontinyent,Hospital General de Ontinyent,1.7,A-7,6.3,Ontinyent,0.0,Ontinyent,0.0,Alcoi/Alcoy,29.6,Intermedio,
+46185,2026-12-22,Otos,Hospital General de Ontinyent,20.6,A-7,7.7,Albaida,11.5,Ontinyent,22.2,Alcoi/Alcoy,29.0,Rural,
+46186,2026-12-22,Paiporta,Hospital Universitario y Politecnico La Fe,10.8,CV-36,3.1,Paiporta,0.0,Paiporta,0.0,Torrent,9.8,Urbano,Valencia
+46187,2026-12-22,Palma de Gandía,Hospital Francesc de Borja de Gandia,11.3,CV-60,1.7,Gandia,11.5,Gandia,11.5,Gandia,11.5,Rural,Valencia
+46188,2026-12-22,Palmera,Hospital Francesc de Borja de Gandia,6.3,AP-7N,3.4,Oliva,4.9,Oliva,4.9,Gandia,9.4,Intermedio,Valencia
+46189,2026-12-22,"Palomar, el",Hospital General de Ontinyent,16.0,A-7,3.7,Albaida,5.1,Ontinyent,17.7,Alcoi/Alcoy,24.5,Intermedio,
+46190,2026-12-22,Paterna,Hospital de Manises,4.0,V-30,1.3,Paterna,0.0,Paterna,0.0,Paterna,0.0,Urbano,Valencia
+46191,2026-12-22,Pedralba,Hospital de Lliria,15.5,CV-35,8.3,Vilamarxant,11.6,Llíria,15.9,Paterna,31.3,Rural,Valencia
+46192,2026-12-22,Petrés,Hospital de Sagunto,13.2,A-23,2.4,Sagunt/Sagunto,8.4,Sagunt/Sagunto,8.4,Sagunt/Sagunto,8.4,Rural,Valencia
+46193,2026-12-22,Picanya,Hospital Universitario y Politecnico La Fe,10.8,CV-33,0.9,Picanya,0.0,Paiporta,4.2,Torrent,6.6,Urbano,Valencia
+46194,2026-12-22,Picassent,Hospital Universitario y Politecnico La Fe,14.1,A-7,2.2,Picassent,0.0,Picassent,0.0,Torrent,14.5,Intermedio,Valencia
+46195,2026-12-22,Piles,Hospital Francesc de Borja de Gandia,10.0,AP-7N,4.4,Oliva,5.6,Oliva,5.6,Gandia,13.4,Intermedio,Valencia
+46196,2026-12-22,Pinet,Hospital Lluis Alcanyis de Xativa,26.4,CV-60,10.9,Benigànim,16.7,Xàtiva,27.3,Gandia,29.5,Rural,
+46197,2026-12-22,Polinyà de Xúquer,Hospital Universitario de La Ribera,10.0,A-38,4.8,Sueca,7.3,Sueca,7.3,Gandia,33.3,Intermedio,Valencia
+46198,2026-12-22,Potries,Hospital Francesc de Borja de Gandia,9.1,CV-60,2.8,Oliva,10.0,Oliva,10.0,Gandia,10.8,Intermedio,Valencia
+46199,2026-12-22,"Pobla de Farnals, la",Hospital Clinico Universitario de Valencia,16.4,V-21,2.7,la Pobla de Farnals,0.0,Puçol,8.6,Sagunt/Sagunto,17.6,Intermedio,Valencia
+46200,2026-12-22,"Pobla del Duc, la",Hospital Lluis Alcanyis de Xativa,22.5,CV-60,9.9,Benigànim,7.2,Xàtiva,23.4,Gandia,28.8,Rural,
+46201,2026-12-22,Puebla de San Miguel,Hospital de San José,53.7,A-23,50.6,Teruel,56.0,Teruel,56.0,Cuenca,135.3,Rural,
+46202,2026-12-22,"Pobla de Vallbona, la",Hospital Intermutual de Levante,9.4,CV-35,2.6,la Pobla de Vallbona,0.0,la Pobla de Vallbona,0.0,Paterna,16.8,Intermedio,Valencia
+46203,2026-12-22,"Pobla Llarga, la",Hospital Lluis Alcanyis de Xativa,9.1,A-7,7.5,Castelló,5.6,Carcaixent,7.6,Torrent,41.8,Rural,Valencia
+46204,2026-12-22,"Puig de Santa Maria, el",Hospital Clinico Universitario de Valencia,16.4,V-21,3.0,el Puig de Santa Maria,0.0,Puçol,5.8,Sagunt/Sagunto,17.1,Intermedio,Valencia
+46205,2026-12-22,Puçol,Hospital de Sagunto,16.7,V-21,1.7,Puçol,0.0,Puçol,0.0,Sagunt/Sagunto,14.2,Intermedio,Valencia
+46206,2026-12-22,Quesa,Hospital Lluis Alcanyis de Xativa,36.2,A-35,23.7,l'Alcúdia de Crespins,30.4,Xàtiva,34.9,Alcoi/Alcoy,60.6,Rural,
+46207,2026-12-22,Rafelbunyol,Hospital Intermutual de Levante,20.4,A-7,4.0,Rafelbunyol,0.0,Puçol,8.9,Sagunt/Sagunto,17.9,Intermedio,Valencia
+46208,2026-12-22,Rafelcofer,Hospital Francesc de Borja de Gandia,6.7,AP-7N,2.8,Oliva,5.3,Oliva,5.3,Gandia,8.4,Intermedio,Valencia
+46209,2026-12-22,Rafelguaraf,Hospital Lluis Alcanyis de Xativa,10.2,A-7,9.9,Castelló,10.6,Carcaixent,12.1,Gandia,41.8,Rural,
+46210,2026-12-22,Ráfol de Salem,Hospital Francesc de Borja de Gandia,25.6,CV-60,7.5,Benigànim,16.3,Gandia,25.8,Gandia,25.8,Rural,
+46211,2026-12-22,"Real de Gandia, el",Hospital Francesc de Borja de Gandia,6.6,CV-60,5.2,Gandia,7.7,Gandia,7.7,Gandia,7.7,Urbano,Valencia
+46212,2026-12-22,Real,Hospital Universitario y Politecnico La Fe,34.1,A-7,17.1,Montserrat,5.6,Picassent,21.1,Torrent,26.0,Rural,Valencia
+46213,2026-12-22,Requena,Hospital General de Requena,5.4,A-3,2.7,Requena,0.0,Requena,0.0,Torrent,48.7,Intermedio,Valencia
+46214,2026-12-22,Riba - roja de Túria,Hospital Intermutual de Levante,16.0,A-7,7.4,Riba-roja de Túria,0.0,Riba-roja de Túria,0.0,Paterna,18.9,Intermedio,Valencia
+46215,2026-12-22,Riola,Hospital Universitario de La Ribera,11.9,A-38,2.2,Sueca,3.3,Sueca,3.3,Gandia,30.2,Intermedio,Valencia
+46216,2026-12-22,Rocafort,Imed Valencia,7.4,CV-35,3.6,Rocafort,0.0,Moncada,4.1,Paterna,8.0,Urbano,Valencia
+46217,2026-12-22,Rotglà i Corberà,Hospital Lluis Alcanyis de Xativa,10.5,A-7,0.3,l'Alcúdia de Crespins,9.1,Xàtiva,9.3,Alcoi/Alcoy,38.2,Rural,
+46218,2026-12-22,Ròtova,Hospital Francesc de Borja de Gandia,13.7,CV-60,0.0,Gandia,14.2,Gandia,14.2,Gandia,14.2,Rural,Valencia
+46219,2026-12-22,Rugat,Hospital Francesc de Borja de Gandia,22.2,CV-60,3.8,Benigànim,17.1,Gandia,22.2,Gandia,22.2,Rural,
+46220,2026-12-22,Sagunt / Sagunto,Hospital de Sagunto,8.6,AP-7N,3.2,Sagunt/Sagunto,0.0,Sagunt/Sagunto,0.0,Sagunt/Sagunto,0.0,Urbano,Valencia
+46221,2026-12-22,Salem,Hospital Francesc de Borja de Gandia,26.8,CV-60,8.4,Muro de Alcoy,16.0,Gandia,26.8,Gandia,26.8,Rural,
+46222,2026-12-22,Sant Joanet,Hospital Lluis Alcanyis de Xativa,8.1,A-7,5.0,Castelló,4.3,Carcaixent,9.7,Torrent,42.8,Rural,Valencia
+46223,2026-12-22,Sedaví,Hospital Universitario y Politecnico La Fe,7.3,V-31,2.4,Sedaví,0.0,Alfafar,2.0,Torrent,13.3,Urbano,Valencia
+46224,2026-12-22,Segart,Hospital de Sagunto,19.4,A-23,3.8,Sagunt/Sagunto,16.5,Sagunt/Sagunto,16.5,Sagunt/Sagunto,16.5,Rural,Valencia
+46225,2026-12-22,Sellent,Hospital Lluis Alcanyis de Xativa,14.4,A-7,3.0,l'Alcúdia de Crespins,10.9,Xàtiva,14.5,Alcoi/Alcoy,40.0,Rural,
+46226,2026-12-22,Sempere,Hospital Lluis Alcanyis de Xativa,17.8,CV-60,9.3,l'Olleria,9.2,Xàtiva,17.1,Alcoi/Alcoy,34.1,Rural,
+46227,2026-12-22,Senyera,Hospital Lluis Alcanyis de Xativa,8.0,A-7,4.0,Castelló,3.9,Xàtiva,12.4,Torrent,41.8,Intermedio,Valencia
+46228,2026-12-22,Serra,Hospital Doctor Moliner,10.0,A-23,10.9,Nàquera/Náquera,5.0,Bétera,18.5,Sagunt/Sagunto,26.8,Rural,Valencia
+46229,2026-12-22,Siete Aguas,Hospital General de Requena,18.9,A-3,1.8,Buñol,16.3,Requena,19.5,Torrent,38.1,Rural,Valencia
+46230,2026-12-22,Silla,Hospital Universitario y Politecnico La Fe,9.5,V-31,1.9,Silla,0.0,Catarroja,9.1,Torrent,16.7,Intermedio,Valencia
+46231,2026-12-22,Simat de la Valldigna,Hospital Nisa Aguas Vivas,7.2,A-38,13.0,Tavernes de la Valldigna,8.6,Carcaixent,16.9,Gandia,23.8,Rural,Valencia
+46232,2026-12-22,Sinarcas,Hospital General de Requena,36.1,A-3,19.8,Utiel,22.0,Requena,33.3,Torrent,72.3,Rural,
+46233,2026-12-22,Sollana,Hospital Universitario y Politecnico La Fe,21.1,A-38,3.0,Almussafes,6.3,Sueca,14.1,Torrent,26.4,Rural,Valencia
+46234,2026-12-22,Sot de Chera,Hospital de Lliria,33.1,CV-35,16.9,Requena,33.9,Requena,33.9,Paterna,51.4,Rural,
+46235,2026-12-22,Sueca,Hospital Universitario de La Ribera,15.0,A-38,2.0,Sueca,0.0,Sueca,0.0,Gandia,29.1,Intermedio,Valencia
+46236,2026-12-22,Sumacàrcer,Hospital Lluis Alcanyis de Xativa,23.8,A-7,10.4,Castelló,17.6,Xàtiva,24.4,Torrent,48.8,Rural,
+46237,2026-12-22,Tavernes Blanques,Hospital Clinico Universitario de Valencia,10.3,V-21,6.2,Tavernes Blanques,0.0,Alboraia/Alboraya,2.8,València,13.9,Urbano,Valencia
+46238,2026-12-22,Tavernes de la Valldigna,Hospital Nisa Aguas Vivas,10.3,A-38,7.5,Tavernes de la Valldigna,0.0,Sueca,17.3,Gandia,20.3,Intermedio,Valencia
+46239,2026-12-22,Teresa de Cofrentes,Hospital General de Almansa,25.2,A-31,23.4,Ayora,7.8,Almansa,29.1,Albacete,74.8,Rural,
+46240,2026-12-22,Terrateig,Hospital Francesc de Borja de Gandia,18.5,CV-60,0.5,Benigànim,16.7,Gandia,18.5,Gandia,18.5,Rural,
+46241,2026-12-22,Titaguas,Hospital de Lliria,43.6,CV-35,28.6,Llíria,48.8,Llíria,48.8,Paterna,61.9,Rural,
+46242,2026-12-22,Torrebaja,Hospital de San José,31.4,A-23,38.5,Teruel,33.7,Teruel,33.7,Cuenca,110.7,Rural,
+46243,2026-12-22,Torrella,Hospital Lluis Alcanyis de Xativa,9.1,A-7,1.6000000000000003,l'Alcúdia de Crespins,5.5,Xàtiva,7.8,Alcoi/Alcoy,35.9,Rural,
+46244,2026-12-22,Torrent,Hospital de Manises,13.0,CV-33,3.6,Torrent,0.0,Torrent,0.0,Torrent,0.0,Urbano,Valencia
+46245,2026-12-22,Torres Torres,Hospital de Sagunto,20.4,A-23,2.1,Almenara,15.5,Sagunt/Sagunto,15.7,Sagunt/Sagunto,15.7,Rural,Valencia
+46246,2026-12-22,Tous,Hospital Lluis Alcanyis de Xativa,22.6,A-7,4.5,Alberic,11.1,Alzira,20.2,Torrent,39.0,Rural,
+46247,2026-12-22,Tuéjar,Hospital de Lliria,34.2,CV-35,19.5,Llíria,39.4,Llíria,39.4,Paterna,52.5,Rural,
+46248,2026-12-22,Turís,Hospital de Manises,27.6,A-3,10.4,Turís,0.0,Picassent,25.7,Torrent,30.5,Intermedio,Valencia
+46249,2026-12-22,Utiel,Hospital General de Requena,18.6,A-3,0.8,Utiel,0.0,Requena,15.7,Torrent,54.7,Intermedio,Valencia
+46250,2026-12-22,València,Hospital Quironsalud Valencia,4.6,CV-30,12.4,València,0.0,València,0.0,València,0.0,Urbano,Valencia
+46251,2026-12-22,Vallada,Hospital General de Ontinyent,20.7,A-35,4.2,Canals,15.5,Ontinyent,20.3,Alcoi/Alcoy,43.3,Rural,
+46252,2026-12-22,Vallanca,Hospital de San José,45.8,A-23,51.3,Teruel,48.1,Teruel,48.1,Cuenca,122.2,Rural,
+46253,2026-12-22,Vallés,Hospital Lluis Alcanyis de Xativa,7.0,A-7,1.5,l'Alcúdia de Crespins,5.2,Xàtiva,5.7,Alcoi/Alcoy,36.3,Rural,
+46254,2026-12-22,Venta del Moro,Hospital General de Requena,30.9,A-3,5.6,Utiel,19.3,Requena,27.9,Torrent,67.1,Rural,
+46255,2026-12-22,Vilallonga / Villalonga,Hospital Francesc de Borja de Gandia,14.5,CV-60,9.1,Oliva,15.6,Oliva,15.6,Gandia,16.1,Rural,Valencia
+46256,2026-12-22,Vilamarxant,Hospital de Lliria,15.2,CV-35,4.9,Vilamarxant,0.0,Riba-roja de Túria,9.7,Paterna,24.1,Intermedio,Valencia
+46257,2026-12-22,Castelló,Hospital Lluis Alcanyis de Xativa,10.1,A-7,5.2,Castelló,0.0,Carcaixent,11.3,Torrent,41.7,Intermedio,Valencia
+46258,2026-12-22,Villar del Arzobispo,Hospital de Lliria,19.0,CV-35,4.0,Llíria,24.2,Llíria,24.2,Paterna,37.3,Rural,Valencia
+46259,2026-12-22,Villargordo del Cabriel,Hospital General de Requena,32.1,A-3,3.5,Utiel,20.4,Requena,29.2,Torrent,68.2,Rural,
+46260,2026-12-22,Vinalesa,Hospital Arnau de Vilanova,14.1,V-21,7.9,Meliana,5.5,Moncada,7.8,Paterna,16.6,Urbano,Valencia
+46261,2026-12-22,Yátova,Hospital de Manises,36.2,A-3,10.0,Buñol,9.8,Picassent,39.5,Torrent,40.0,Rural,Valencia
+46262,2026-12-22,"Yesa, La",Hospital de Lliria,49.6,CV-35,29.3,Llíria,54.8,Llíria,54.8,Paterna,67.9,Rural,
+46263,2026-12-22,Zarra,Hospital General de Almansa,25.5,A-31,22.8,Ayora,7.9,Almansa,29.4,Albacete,71.5,Rural,
+46902,2026-12-22,Gátova,Hospital de Lliria,22.5,A-23,13.8,Segorbe,17.9,Llíria,23.6,Paterna,37.1,Rural,
+46903,2026-12-22,San Antonio de Benagéber,Hospital Intermutual de Levante,4.2,CV-35,0.0,San Antonio de Benagéber,0.0,la Pobla de Vallbona,8.1,Paterna,11.5,Intermedio,Valencia
+46904,2026-12-22,Benicull de Xúquer,Hospital Universitario de La Ribera,7.1,AP-7N,6.2,Algemesí,9.5,Algemesí,9.5,Torrent,36.8,Intermedio,Valencia
+47001,2026-12-22,Adalia,Hospital Medina del Campo,39.7,A-6,5.9,Tordesillas,23.0,Arroyo de la Encomienda,38.2,Valladolid,43.0,Rural,
+47002,2026-12-22,Aguasal,Hospital Medina del Campo,25.3,A-6,17.3,Íscar,21.3,Medina del Campo,24.6,Valladolid,49.3,Rural,
+47003,2026-12-22,Aguilar de Campos,Hospital de Benavente Complejo Asistencial de Zamora,52.0,A-6,28.3,Zaratán,47.2,Arroyo de la Encomienda,53.9,Valladolid,56.5,Rural,
+47004,2026-12-22,Alaejos,Hospital Medina del Campo,28.8,A-62,1.5,Tordesillas,23.8,Medina del Campo,27.6,Salamanca,44.3,Rural,
+47005,2026-12-22,Alcazarén,Hospital Universitario Rio Hortega,31.3,A-601,14.4,Íscar,18.8,Laguna de Duero,27.8,Valladolid,38.5,Rural,Valladolid
+47006,2026-12-22,Aldea de San Miguel,Hospital Universitario Rio Hortega,18.0,A-601,1.7,Aldeamayor de San Martín,7.5,Laguna de Duero,20.2,Valladolid,28.9,Rural,Valladolid
+47007,2026-12-22,Aldeamayor de San Martín,Hospital Universitario Rio Hortega,13.0,A-601,0.5,Aldeamayor de San Martín,0.0,Laguna de Duero,16.9,Valladolid,23.9,Rural,Valladolid
+47008,2026-12-22,Almenara de Adaja,Hospital Medina del Campo,29.6,A-6,15.8,Arévalo,17.4,Medina del Campo,28.8,Valladolid,53.5,Rural,
+47009,2026-12-22,Amusquillo,Hospital Universitario Rio Hortega,36.4,A-62,22.3,Peñafiel,28.5,Laguna de Duero,43.8,Valladolid,44.2,Rural,
+47010,2026-12-22,Arroyo de la Encomienda,Hospital Universitario Rio Hortega,13.0,A-62,1.9,Arroyo de la Encomienda,0.0,Arroyo de la Encomienda,0.0,Valladolid,16.3,Urbano,Valladolid
+47011,2026-12-22,Ataquines,Hospital Medina del Campo,12.6,A-6,0.3,Arévalo,13.4,Medina del Campo,14.1,Valladolid,54.1,Rural,
+47012,2026-12-22,Bahabón,Hospital Universitario Rio Hortega,40.3,A-601,7.4,Cuéllar,10.9,Laguna de Duero,45.4,Segovia,49.7,Rural,
+47013,2026-12-22,Barcial de la Loma,Hospital de Benavente Complejo Asistencial de Zamora,37.4,A-6,20.4,Benavente,38.3,Arroyo de la Encomienda,57.4,Valladolid,60.0,Rural,
+47014,2026-12-22,Barruelo del Valle,Hospital Recoletas Campo Grande,36.3,A-6,10.3,Tordesillas,22.5,Arroyo de la Encomienda,34.9,Valladolid,39.4,Rural,
+47015,2026-12-22,Becilla de Valderaduey,Hospital de Benavente Complejo Asistencial de Zamora,41.9,A-6,30.7,Valencia de Don Juan,41.1,Palencia,56.9,Palencia,56.9,Rural,
+47016,2026-12-22,Benafarces,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),33.8,A-6,8.9,Toro,15.3,Zamora,42.1,Zamora,42.1,Rural,
+47017,2026-12-22,Bercero,Hospital Medina del Campo,28.4,A-6,1.9,Tordesillas,11.7,Arroyo de la Encomienda,26.8,Valladolid,37.1,Rural,
+47018,2026-12-22,Berceruelo,Hospital Medina del Campo,31.0,A-6,4.7,Tordesillas,14.2,Arroyo de la Encomienda,27.4,Valladolid,37.7,Rural,
+47019,2026-12-22,Berrueces,Hospital Recoletas Campo Grande,44.6,A-60,24.1,Zaratán,38.3,Arroyo de la Encomienda,45.0,Valladolid,47.6,Rural,
+47020,2026-12-22,Bobadilla del Campo,Hospital Medina del Campo,19.6,A-6,16.0,Medina del Campo,19.1,Medina del Campo,19.1,Salamanca,64.7,Rural,
+47021,2026-12-22,Bocigas,Hospital Medina del Campo,27.9,A-6,17.3,Arévalo,18.9,Medina del Campo,27.1,Valladolid,52.1,Rural,
+47022,2026-12-22,Bocos de Duero,Hospital Santos Reyes,38.8,A-11,28.1,Peñafiel,9.6,Aranda de Duero,38.8,Valladolid,62.9,Rural,
+47023,2026-12-22,Boecillo,Hospital Universitario Rio Hortega,14.1,A-601,4.1,Aldeamayor de San Martín,9.9,Laguna de Duero,10.9,Valladolid,21.7,Rural,Valladolid
+47024,2026-12-22,Bolaños de Campos,Hospital de Benavente Complejo Asistencial de Zamora,37.3,A-6,19.7,Benavente,38.2,Arroyo de la Encomienda,62.4,Valladolid,65.0,Rural,
+47025,2026-12-22,Brahojos de Medina,Hospital Medina del Campo,20.3,A-6,17.2,Medina del Campo,17.9,Medina del Campo,17.9,Valladolid,63.5,Rural,
+47026,2026-12-22,Bustillo de Chaves,Hospital Recoletas de Palencia,46.0,A-231,29.7,Valencia de Don Juan,41.4,Palencia,48.4,Palencia,48.4,Rural,
+47027,2026-12-22,Cabezón de Pisuerga,Hospital Universitario Rio Hortega,14.8,A-62,2.2,Cigales,8.8,Arroyo de la Encomienda,19.5,Valladolid,22.2,Rural,Valladolid
+47028,2026-12-22,Cabezón de Valderaduey,Hospital Recoletas de Palencia,51.5,A-231,26.2,Valencia de Don Juan,35.7,Palencia,53.9,Palencia,53.9,Rural,
+47029,2026-12-22,Cabreros del Monte,Hospital de Benavente Complejo Asistencial de Zamora,39.2,A-6,9.6,Benavente,40.2,Arroyo de la Encomienda,55.2,Valladolid,57.8,Rural,
+47030,2026-12-22,Campaspero,Hospital Universitario Rio Hortega,42.9,A-601,10.3,Cuéllar,13.5,Laguna de Duero,48.0,Segovia,51.3,Rural,
+47031,2026-12-22,"Campillo, El",Hospital Medina del Campo,17.1,A-6,15.4,Medina del Campo,14.8,Medina del Campo,14.8,Valladolid,60.4,Rural,
+47032,2026-12-22,Camporredondo,Hospital Universitario Rio Hortega,22.7,A-601,2.7,Aldeamayor de San Martín,14.1,Laguna de Duero,27.7,Valladolid,33.6,Rural,Valladolid
+47033,2026-12-22,Canalejas de Peñafiel,Hospital Santos Reyes,51.3,A-601,18.7,Peñafiel,11.0,Aranda de Duero,51.2,Segovia,60.6,Rural,
+47034,2026-12-22,Canillas de Esgueva,Hospital Santos Reyes,43.8,A-62,34.0,Peñafiel,24.8,Aranda de Duero,43.7,Palencia,57.0,Rural,
+47035,2026-12-22,Carpio,Hospital Medina del Campo,25.5,A-62,14.4,Medina del Campo,25.0,Medina del Campo,25.0,Salamanca,57.9,Rural,
+47036,2026-12-22,Casasola de Arión,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),34.1,A-6,6.2,Toro,17.2,Arroyo de la Encomienda,39.1,Zamora,42.4,Rural,
+47037,2026-12-22,Castrejón de Trabancos,Hospital Medina del Campo,28.8,A-62,8.6,Medina del Campo,27.6,Medina del Campo,27.6,Salamanca,52.4,Rural,
+47038,2026-12-22,Castrillo de Duero,Hospital Santos Reyes,33.9,A-11,21.2,Peñafiel,10.4,Aranda de Duero,33.8,Valladolid,65.5,Rural,
+47039,2026-12-22,Castrillo - Tejeriego,Hospital Universitario Rio Hortega,33.0,A-11,18.5,Tudela de Duero,26.2,Laguna de Duero,41.5,Valladolid,41.9,Rural,
+47040,2026-12-22,Castrobol,Hospital de Benavente Complejo Asistencial de Zamora,42.0,A-66,28.3,Valencia de Don Juan,29.1,León,57.9,León,57.9,Rural,
+47041,2026-12-22,Castrodeza,Hospital Recoletas Campo Grande,24.6,A-6,14.4,Zaratán,16.2,Arroyo de la Encomienda,23.2,Valladolid,27.7,Rural,
+47042,2026-12-22,Castromembibre,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),42.1,A-6,7.9,Toro,23.6,Arroyo de la Encomienda,44.8,Zamora,50.5,Rural,
+47043,2026-12-22,Castromonte,Hospital Recoletas Campo Grande,30.8,A-60,11.2,Zaratán,24.6,Arroyo de la Encomienda,31.3,Valladolid,33.9,Rural,
+47044,2026-12-22,Castronuevo de Esgueva,Hospital Universitario Rio Hortega,15.7,VA-30,6.4,Cistérniga,16.1,Arroyo de la Encomienda,23.2,Valladolid,23.6,Rural,Valladolid
+47045,2026-12-22,Castronuño,Hospital Medina del Campo,35.7,A-62,9.9,Toro,22.1,Medina del Campo,34.5,Valladolid,52.3,Rural,
+47046,2026-12-22,Castroponce,Hospital de Benavente Complejo Asistencial de Zamora,47.6,A-231,29.1,Valencia de Don Juan,41.0,Palencia,57.2,Palencia,57.2,Rural,
+47047,2026-12-22,Castroverde de Cerrato,Hospital Universitario Rio Hortega,43.1,A-62,28.3,Peñafiel,26.2,Laguna de Duero,50.5,Valladolid,50.9,Rural,
+47048,2026-12-22,Ceinos de Campos,Hospital de Benavente Complejo Asistencial de Zamora,50.3,A-6,31.5,Zaratán,46.5,Arroyo de la Encomienda,53.3,Valladolid,55.9,Rural,
+47049,2026-12-22,Cervillego de la Cruz,Hospital Medina del Campo,13.9,A-6,10.7,Medina del Campo,17.4,Medina del Campo,17.4,Valladolid,61.3,Rural,
+47050,2026-12-22,Cigales,Hospital Universitario Rio Hortega,18.4,A-62,4.1,Cigales,0.0,Arroyo de la Encomienda,20.1,Valladolid,22.9,Intermedio,Valladolid
+47051,2026-12-22,Ciguñuela,Hospital Recoletas Campo Grande,17.4,A-62,7.8,Zaratán,9.0,Arroyo de la Encomienda,11.7,Valladolid,20.5,Rural,Valladolid
+47052,2026-12-22,Cistérniga,Hospital Universitario Rio Hortega,5.4,A-11,0.6,Cistérniga,0.0,Laguna de Duero,14.4,Valladolid,16.1,Intermedio,Valladolid
+47053,2026-12-22,Cogeces de Íscar,Hospital Universitario Rio Hortega,25.1,A-601,5.8,Íscar,6.1,Laguna de Duero,30.2,Valladolid,36.0,Rural,
+47054,2026-12-22,Cogeces del Monte,Hospital Universitario Rio Hortega,36.9,A-601,9.8,Cuéllar,12.4,Laguna de Duero,45.9,Valladolid,47.6,Rural,
+47055,2026-12-22,Corcos,Hospital Universitario Rio Hortega,23.3,A-62,7.9,Cigales,7.2,Arroyo de la Encomienda,24.9,Valladolid,27.8,Rural,Valladolid
+47056,2026-12-22,Corrales de Duero,Hospital Santos Reyes,40.0,A-11,29.2,Peñafiel,16.3,Aranda de Duero,40.0,Valladolid,69.7,Rural,
+47057,2026-12-22,Cubillas de Santa Marta,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),21.9,A-62,2.8,Cigales,14.6,Arroyo de la Encomienda,25.4,Valladolid,28.3,Rural,
+47058,2026-12-22,Cuenca de Campos,Hospital Recoletas de Palencia,45.2,A-60,33.7,Zaratán,47.6,Palencia,47.6,Palencia,47.6,Rural,
+47059,2026-12-22,Curiel de Duero,Hospital Santos Reyes,44.3,A-601,30.1,Peñafiel,8.1,Aranda de Duero,44.3,Valladolid,61.4,Rural,
+47060,2026-12-22,Encinas de Esgueva,Hospital Santos Reyes,43.1,A-1,31.6,Peñafiel,24.5,Aranda de Duero,43.0,Palencia,57.5,Rural,
+47061,2026-12-22,Esguevillas de Esgueva,Hospital Universitario Rio Hortega,31.5,A-62,16.5,Venta de Baños,27.1,Laguna de Duero,39.0,Valladolid,39.4,Rural,
+47062,2026-12-22,Fombellida,Hospital Universitario Rio Hortega,47.0,A-62,31.5,Peñafiel,29.7,Aranda de Duero,47.3,Valladolid,54.9,Rural,
+47063,2026-12-22,Fompedraza,Hospital Santos Reyes,48.5,A-601,16.4,Peñafiel,9.1,Aranda de Duero,48.4,Segovia,57.2,Rural,
+47064,2026-12-22,Fontihoyuelo,Hospital Recoletas de Palencia,49.7,A-231,25.5,Valencia de Don Juan,51.7,Palencia,52.2,Palencia,52.2,Rural,
+47065,2026-12-22,Fresno el Viejo,Hospital Medina del Campo,30.2,A-62,14.0,Medina del Campo,29.7,Medina del Campo,29.7,Salamanca,56.8,Rural,
+47066,2026-12-22,Fuensaldaña,Hospital Clínico Universitario de Valladolid,11.9,A-62,3.5,Cigales,10.4,Arroyo de la Encomienda,13.3,Valladolid,15.3,Rural,Valladolid
+47067,2026-12-22,Fuente el Sol,Hospital Medina del Campo,11.5,A-6,9.1,Medina del Campo,15.1,Medina del Campo,15.1,Valladolid,58.9,Rural,
+47068,2026-12-22,Fuente - Olmedo,Hospital Medina del Campo,30.0,A-6,18.9,Arévalo,20.7,Medina del Campo,29.3,Valladolid,53.9,Rural,
+47069,2026-12-22,Gallegos de Hornija,Hospital Medina del Campo,32.6,A-6,2.5,Tordesillas,15.8,Arroyo de la Encomienda,31.0,Valladolid,41.3,Rural,
+47070,2026-12-22,Gatón de Campos,Hospital Recoletas de Palencia,36.5,A-65,27.6,Palencia,38.9,Palencia,38.9,Palencia,38.9,Rural,
+47071,2026-12-22,Geria,Hospital Universitario Rio Hortega,17.5,A-62,1.9,Simancas,6.0,Arroyo de la Encomienda,10.4,Valladolid,20.7,Rural,Valladolid
+47073,2026-12-22,Herrín de Campos,Hospital Recoletas de Palencia,39.5,A-231,29.0,Palencia,41.9,Palencia,41.9,Palencia,41.9,Rural,
+47074,2026-12-22,Hornillos de Eresma,Hospital Medina del Campo,26.3,A-601,18.2,Aldeamayor de San Martín,22.9,Medina del Campo,25.1,Valladolid,42.2,Rural,Valladolid
+47075,2026-12-22,Íscar,Hospital Universitario Rio Hortega,31.0,A-601,11.5,Íscar,0.0,Laguna de Duero,36.0,Valladolid,41.9,Intermedio,Valladolid
+47076,2026-12-22,Laguna de Duero,Hospital Universitario Rio Hortega,11.4,A-601,8.4,Laguna de Duero,0.0,Laguna de Duero,0.0,Valladolid,18.6,Intermedio,Valladolid
+47077,2026-12-22,Langayo,Hospital Santos Reyes,48.0,A-601,20.5,Peñafiel,9.3,Aranda de Duero,47.9,Valladolid,58.6,Rural,
+47078,2026-12-22,Lomoviejo,Hospital Medina del Campo,16.1,A-6,12.2,Medina del Campo,19.6,Medina del Campo,19.6,Valladolid,63.5,Rural,
+47079,2026-12-22,Llano de Olmedo,Hospital Medina del Campo,28.6,A-6,20.2,Íscar,24.6,Medina del Campo,27.9,Valladolid,52.5,Rural,
+47080,2026-12-22,Manzanillo,Hospital Santos Reyes,46.0,A-601,21.8,Peñafiel,7.3,Aranda de Duero,45.9,Valladolid,59.9,Rural,
+47081,2026-12-22,Marzales,Hospital Medina del Campo,30.2,A-6,0.9,Tordesillas,13.5,Arroyo de la Encomienda,28.6,Valladolid,38.9,Rural,
+47082,2026-12-22,Matapozuelos,Hospital Medina del Campo,18.1,A-6,15.6,Medina del Campo,16.9,Medina del Campo,16.9,Valladolid,40.2,Rural,Valladolid
+47083,2026-12-22,Matilla de los Caños,Hospital Universitario Rio Hortega,24.9,A-62,5.9,Tordesillas,7.9,Arroyo de la Encomienda,17.9,Valladolid,28.2,Rural,
+47084,2026-12-22,Mayorga,Hospital de Benavente Complejo Asistencial de Zamora,47.7,A-60,26.0,Valencia de Don Juan,27.2,León,54.5,Valladolid,54.5,Rural,
+47085,2026-12-22,Medina del Campo,Hospital Medina del Campo,3.4,A-6,3.1,Medina del Campo,0.0,Medina del Campo,0.0,Valladolid,46.5,Intermedio,
+47086,2026-12-22,Medina de Rioseco,Hospital Recoletas Campo Grande,36.0,A-60,16.3,Zaratán,29.7,Arroyo de la Encomienda,36.4,Valladolid,39.0,Rural,
+47087,2026-12-22,Megeces,Hospital Universitario Rio Hortega,26.2,A-601,7.5,Íscar,7.8,Laguna de Duero,29.0,Valladolid,37.1,Rural,Valladolid
+47088,2026-12-22,Melgar de Abajo,Hospital Hm San Francisco,54.7,A-231,18.1,Valencia de Don Juan,39.4,León,57.3,León,57.3,Rural,
+47089,2026-12-22,Melgar de Arriba,Hospital Hm San Francisco,53.2,A-231,12.6,Valencia de Don Juan,43.7,León,55.8,León,55.8,Rural,
+47090,2026-12-22,Mojados,Hospital Universitario Rio Hortega,21.3,A-601,4.7,Aldeamayor de San Martín,9.2,Laguna de Duero,18.9,Valladolid,29.7,Rural,Valladolid
+47091,2026-12-22,Monasterio de Vega,Hospital Hm San Francisco,50.9,A-231,20.7,Valencia de Don Juan,35.6,León,53.5,León,53.5,Rural,
+47092,2026-12-22,Montealegre de Campos,Hospital Clínico Universitario de Valladolid,34.5,A-60,15.4,Cigales,25.8,Arroyo de la Encomienda,36.0,Palencia,36.0,Rural,
+47093,2026-12-22,Montemayor de Pililla,Hospital Universitario Rio Hortega,28.9,A-601,8.3,Tudela de Duero,17.1,Laguna de Duero,34.9,Valladolid,39.6,Rural,Valladolid
+47094,2026-12-22,Moral de la Reina,Hospital Recoletas Campo Grande,47.1,A-60,26.3,Zaratán,40.8,Arroyo de la Encomienda,47.6,Valladolid,50.1,Rural,
+47095,2026-12-22,Moraleja de las Panaderas,Hospital Medina del Campo,12.6,A-6,6.6,Medina del Campo,11.3,Medina del Campo,11.3,Valladolid,52.3,Rural,
+47096,2026-12-22,Morales de Campos,Hospital de Benavente Complejo Asistencial de Zamora,44.3,A-6,15.8,Tordesillas,39.7,Arroyo de la Encomienda,47.5,Valladolid,50.1,Rural,
+47097,2026-12-22,Mota del Marqués,Hospital Medina del Campo,34.1,A-6,0.4,Tordesillas,17.4,Arroyo de la Encomienda,32.6,Valladolid,42.9,Rural,
+47098,2026-12-22,Mucientes,Hospital Clínico Universitario de Valladolid,16.5,A-62,7.0,Cigales,7.6,Arroyo de la Encomienda,17.9,Valladolid,19.9,Rural,Valladolid
+47099,2026-12-22,"Mudarra, La",Hospital Recoletas Campo Grande,24.9,A-60,5.3,Zaratán,18.6,Arroyo de la Encomienda,25.3,Valladolid,27.9,Rural,
+47100,2026-12-22,Muriel,Hospital Medina del Campo,21.5,A-6,5.7,Arévalo,19.6,Medina del Campo,22.9,Valladolid,62.9,Rural,
+47101,2026-12-22,Nava del Rey,Hospital Medina del Campo,17.0,A-62,7.9,Medina del Campo,15.8,Medina del Campo,15.8,Valladolid,51.4,Rural,
+47102,2026-12-22,Nueva Villa de las Torres,Hospital Medina del Campo,17.1,A-6,15.6,Medina del Campo,15.9,Medina del Campo,15.9,Valladolid,59.8,Rural,
+47103,2026-12-22,Olivares de Duero,Hospital Universitario Rio Hortega,30.7,A-11,16.6,Tudela de Duero,24.4,Laguna de Duero,39.7,Valladolid,41.4,Rural,
+47104,2026-12-22,Olmedo,Hospital Medina del Campo,22.3,A-6,14.2,Íscar,19.7,Medina del Campo,21.5,Valladolid,47.4,Rural,Valladolid
+47105,2026-12-22,Olmos de Esgueva,Hospital Universitario Rio Hortega,20.5,VA-30,11.9,Cistérniga,20.9,Laguna de Duero,28.0,Valladolid,28.4,Rural,Valladolid
+47106,2026-12-22,Olmos de Peñafiel,Hospital Santos Reyes,36.5,A-11,23.3,Peñafiel,8.2,Aranda de Duero,36.4,Valladolid,63.3,Rural,
+47109,2026-12-22,Palazuelo de Vedija,Hospital de Benavente Complejo Asistencial de Zamora,48.9,A-6,23.6,Zaratán,40.5,Arroyo de la Encomienda,47.2,Valladolid,49.8,Rural,
+47110,2026-12-22,"Parrilla, La",Hospital Universitario Rio Hortega,21.3,A-11,7.9,Tudela de Duero,9.4,Laguna de Duero,28.1,Valladolid,32.0,Rural,Valladolid
+47111,2026-12-22,"Pedraja de Portillo, La",Hospital Universitario Rio Hortega,16.7,A-601,3.9,Aldeamayor de San Martín,4.4,Laguna de Duero,17.1,Valladolid,27.6,Rural,Valladolid
+47112,2026-12-22,Pedrajas de San Esteban,Hospital Medina del Campo,32.2,A-601,20.2,Íscar,8.5,Medina del Campo,31.4,Valladolid,47.1,Rural,Valladolid
+47113,2026-12-22,Pedrosa del Rey,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),37.6,A-11,3.8,Tordesillas,19.2,Arroyo de la Encomienda,36.2,Zamora,45.9,Rural,
+47114,2026-12-22,Peñafiel,Hospital Santos Reyes,41.1,A-601,24.1,Peñafiel,0.0,Aranda de Duero,41.0,Valladolid,57.4,Rural,
+47115,2026-12-22,Peñaflor de Hornija,Hospital Recoletas Campo Grande,29.2,A-60,8.2,Zaratán,20.7,Arroyo de la Encomienda,27.7,Valladolid,32.2,Rural,
+47116,2026-12-22,Pesquera de Duero,Hospital Santos Reyes,45.4,A-601,31.4,Peñafiel,8.7,Aranda de Duero,45.3,Valladolid,59.8,Rural,
+47117,2026-12-22,Piña de Esgueva,Hospital Universitario Rio Hortega,26.7,VA-30,18.6,Cistérniga,27.1,Laguna de Duero,34.2,Valladolid,34.6,Rural,
+47118,2026-12-22,Piñel de Abajo,Hospital Santos Reyes,49.7,A-601,35.1,Peñafiel,13.0,Aranda de Duero,49.6,Valladolid,64.1,Rural,
+47119,2026-12-22,Piñel de Arriba,Hospital Santos Reyes,50.8,A-1,36.9,Peñafiel,16.9,Aranda de Duero,50.7,Palencia,64.3,Rural,
+47121,2026-12-22,Pollos,Hospital Medina del Campo,31.6,A-62,3.2,Tordesillas,12.7,Arroyo de la Encomienda,30.1,Valladolid,40.5,Rural,
+47122,2026-12-22,Portillo,Hospital Universitario Rio Hortega,17.0,A-601,2.2,Aldeamayor de San Martín,8.4,Laguna de Duero,22.0,Valladolid,27.8,Rural,Valladolid
+47123,2026-12-22,Pozal de Gallinas,Hospital Medina del Campo,9.1,A-6,4.2,Medina del Campo,8.3,Medina del Campo,8.3,Valladolid,48.5,Rural,
+47124,2026-12-22,Pozaldez,Hospital Medina del Campo,12.4,A-6,9.1,Medina del Campo,11.2,Medina del Campo,11.2,Valladolid,47.4,Rural,
+47125,2026-12-22,Pozuelo de la Orden,Hospital de Benavente Complejo Asistencial de Zamora,35.6,A-6,7.1,Benavente,36.5,Arroyo de la Encomienda,52.0,Valladolid,54.6,Rural,
+47126,2026-12-22,Puras,Hospital Medina del Campo,32.8,A-6,12.5,Arévalo,14.0,Medina del Campo,32.0,Valladolid,56.7,Rural,
+47127,2026-12-22,Quintanilla de Arriba,Hospital Universitario Rio Hortega,38.0,A-11,24.8,Peñafiel,12.7,Laguna de Duero,46.9,Valladolid,48.6,Rural,
+47128,2026-12-22,Quintanilla del Molar,Hospital de Benavente Complejo Asistencial de Zamora,22.4,A-6,12.4,Benavente,23.4,Zamora,59.4,Zamora,59.4,Rural,
+47129,2026-12-22,Quintanilla de Onésimo,Hospital Universitario Rio Hortega,27.5,A-11,13.4,Tudela de Duero,21.9,Laguna de Duero,36.5,Valladolid,38.2,Rural,
+47130,2026-12-22,Quintanilla de Trigueros,Hospital Rio Carrión (Complejo Asistencial Universitario de Palencia),24.8,A-62,7.9,Cigales,12.6,Palencia,24.9,Palencia,24.9,Rural,
+47131,2026-12-22,Rábano,Hospital Santos Reyes,45.3,A-601,25.4,Peñafiel,9.4,Aranda de Duero,45.2,Valladolid,64.8,Rural,
+47132,2026-12-22,Ramiro,Hospital Medina del Campo,15.3,A-6,5.5,Medina del Campo,16.8,Medina del Campo,16.8,Valladolid,56.8,Rural,
+47133,2026-12-22,Renedo de Esgueva,Hospital Universitario Rio Hortega,10.4,VA-30,3.6,Cistérniga,12.2,Laguna de Duero,19.3,Valladolid,19.5,Rural,Valladolid
+47134,2026-12-22,Roales de Campos,Hospital de Benavente Complejo Asistencial de Zamora,24.1,A-6,13.5,Benavente,25.0,Zamora,61.0,Zamora,61.0,Rural,
+47135,2026-12-22,Robladillo,Hospital Universitario Rio Hortega,21.9,A-62,6.9,Simancas,10.5,Arroyo de la Encomienda,14.9,Valladolid,25.2,Rural,
+47137,2026-12-22,Roturas,Hospital Santos Reyes,49.0,A-601,34.2,Peñafiel,12.3,Aranda de Duero,48.9,Valladolid,64.8,Rural,
+47138,2026-12-22,Rubí de Bracamonte,Hospital Medina del Campo,8.6,A-6,10.2,Medina del Campo,12.2,Medina del Campo,12.2,Valladolid,56.0,Rural,
+47139,2026-12-22,Rueda,Hospital Medina del Campo,13.8,A-6,0.6,Tordesillas,11.3,Medina del Campo,13.3,Valladolid,35.9,Rural,
+47140,2026-12-22,Saelices de Mayorga,Hospital Hm San Francisco,48.5,A-60,22.7,Valencia de Don Juan,33.2,León,51.0,León,51.0,Rural,
+47141,2026-12-22,Salvador de Zapardiel,Hospital Medina del Campo,21.1,A-6,8.2,Arévalo,17.7,Medina del Campo,24.6,Ávila,63.9,Rural,
+47142,2026-12-22,San Cebrián de Mazote,Hospital Medina del Campo,41.7,A-6,4.2,Tordesillas,25.0,Arroyo de la Encomienda,40.1,Valladolid,46.4,Rural,
+47143,2026-12-22,San Llorente,Hospital Santos Reyes,43.0,A-11,31.7,Peñafiel,19.3,Aranda de Duero,42.9,Palencia,67.7,Rural,
+47144,2026-12-22,San Martín de Valvení,Hospital Universitario Rio Hortega,20.9,VA-30,9.0,Cigales,18.3,Valladolid,28.3,Valladolid,28.3,Rural,
+47145,2026-12-22,San Miguel del Arroyo,Hospital Universitario Rio Hortega,24.8,A-601,1.1,Cuéllar,13.1,Laguna de Duero,29.9,Valladolid,35.7,Rural,Valladolid
+47146,2026-12-22,San Miguel del Pino,Hospital Universitario Rio Hortega,21.3,A-62,1.6000000000000003,Simancas,10.2,Arroyo de la Encomienda,14.3,Valladolid,24.6,Rural,
+47147,2026-12-22,San Pablo de la Moraleja,Hospital Medina del Campo,16.3,A-6,1.2,Arévalo,11.0,Medina del Campo,17.8,Ávila,55.1,Rural,
+47148,2026-12-22,San Pedro de Latarce,Hospital de Benavente Complejo Asistencial de Zamora,35.2,A-6,4.0,Toro,28.7,Arroyo de la Encomienda,47.5,Zamora,52.9,Rural,
+47149,2026-12-22,San Pelayo,Hospital Recoletas Campo Grande,34.2,A-6,12.6,Tordesillas,20.3,Arroyo de la Encomienda,32.7,Valladolid,37.2,Rural,
+47150,2026-12-22,San Román de Hornija,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),38.5,A-6,8.1,Toro,15.1,Arroyo de la Encomienda,42.6,Zamora,46.8,Rural,
+47151,2026-12-22,San Salvador,Hospital Medina del Campo,34.2,A-6,4.0,Tordesillas,17.5,Arroyo de la Encomienda,32.6,Valladolid,40.7,Rural,
+47152,2026-12-22,Santa Eufemia del Arroyo,Hospital de Benavente Complejo Asistencial de Zamora,35.7,A-6,14.0,Benavente,36.6,Arroyo de la Encomienda,54.2,Valladolid,56.8,Rural,
+47153,2026-12-22,Santervás de Campos,Hospital Recoletas de Palencia,53.4,A-231,18.8,Valencia de Don Juan,43.6,Arroyo de la Encomienda,57.4,Palencia,57.4,Rural,
+47154,2026-12-22,Santibáñez de Valcorba,Hospital Universitario Rio Hortega,21.7,A-11,8.1,Tudela de Duero,16.2,Laguna de Duero,30.7,Valladolid,32.4,Rural,
+47155,2026-12-22,Santovenia de Pisuerga,Hospital Universitario Rio Hortega,11.5,VA-30,5.7,Cistérniga,14.6,Valladolid,16.7,Valladolid,16.7,Rural,Valladolid
+47156,2026-12-22,San Vicente del Palacio,Hospital Medina del Campo,10.4,A-6,0.4,Medina del Campo,11.9,Medina del Campo,11.9,Valladolid,51.9,Rural,
+47157,2026-12-22,Sardón de Duero,Hospital Universitario Rio Hortega,21.0,A-11,7.0,Tudela de Duero,15.4,Laguna de Duero,29.9,Valladolid,31.6,Rural,Valladolid
+47158,2026-12-22,"Seca, La",Hospital Medina del Campo,14.6,A-6,5.5,Medina del Campo,13.3,Medina del Campo,13.3,Valladolid,41.3,Rural,
+47159,2026-12-22,Serrada,Hospital Medina del Campo,19.4,A-6,10.5,Tordesillas,12.3,Medina del Campo,18.1,Valladolid,36.1,Rural,
+47160,2026-12-22,Siete Iglesias de Trabancos,Hospital Medina del Campo,28.7,A-62,2.3,Tordesillas,20.9,Medina del Campo,27.5,Valladolid,48.0,Rural,
+47161,2026-12-22,Simancas,Hospital Universitario Rio Hortega,13.8,A-62,0.3,Simancas,0.0,Arroyo de la Encomienda,6.8,Valladolid,17.1,Rural,Valladolid
+47162,2026-12-22,Tamariz de Campos,Hospital Recoletas de Palencia,43.2,A-60,25.7,Zaratán,39.6,Palencia,45.7,Palencia,45.7,Rural,
+47163,2026-12-22,Tiedra,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),37.7,A-6,5.0,Toro,19.2,Arroyo de la Encomienda,40.8,Zamora,46.0,Rural,
+47164,2026-12-22,Tordehumos,Hospital de Benavente Complejo Asistencial de Zamora,45.0,A-6,11.6,Tordesillas,36.1,Arroyo de la Encomienda,43.9,Valladolid,46.4,Rural,
+47165,2026-12-22,Tordesillas,Hospital Medina del Campo,22.3,A-11,2.9,Tordesillas,0.0,Medina del Campo,21.8,Valladolid,33.3,Intermedio,
+47166,2026-12-22,Torrecilla de la Abadesa,Hospital Medina del Campo,30.1,A-11,4.2,Tordesillas,9.8,Arroyo de la Encomienda,28.5,Valladolid,38.8,Rural,
+47167,2026-12-22,Torrecilla de la Orden,Hospital Medina del Campo,33.1,A-62,12.7,Medina del Campo,31.8,Medina del Campo,31.8,Salamanca,54.4,Rural,
+47168,2026-12-22,Torrecilla de la Torre,Hospital Recoletas Campo Grande,34.1,A-6,11.7,Tordesillas,20.2,Arroyo de la Encomienda,32.6,Valladolid,37.1,Rural,
+47169,2026-12-22,Torre de Esgueva,Hospital Universitario Rio Hortega,47.1,A-62,31.9,Peñafiel,30.2,Aranda de Duero,49.3,Valladolid,55.0,Rural,
+47170,2026-12-22,Torre de Peñafiel,Hospital Santos Reyes,48.6,A-601,23.3,Peñafiel,10.1,Aranda de Duero,48.5,Valladolid,64.8,Rural,
+47171,2026-12-22,Torrelobatón,Hospital Recoletas Campo Grande,30.7,A-6,9.7,Tordesillas,16.8,Arroyo de la Encomienda,29.2,Valladolid,33.7,Rural,
+47172,2026-12-22,Torrescárcela,Hospital Universitario Rio Hortega,38.1,A-601,6.5,Cuéllar,9.4,Laguna de Duero,43.1,Segovia,48.2,Rural,
+47173,2026-12-22,Traspinedo,Hospital Universitario Rio Hortega,18.8,A-11,6.2,Tudela de Duero,13.3,Laguna de Duero,27.8,Valladolid,29.5,Rural,Valladolid
+47174,2026-12-22,Trigueros del Valle,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),24.6,A-62,5.3,Cigales,10.4,Arroyo de la Encomienda,26.5,Palencia,28.3,Rural,Valladolid
+47175,2026-12-22,Tudela de Duero,Hospital Universitario Rio Hortega,13.5,A-11,2.5,Tudela de Duero,0.0,Laguna de Duero,22.5,Valladolid,24.2,Intermedio,Valladolid
+47176,2026-12-22,"Unión de Campos, La",Hospital de Benavente Complejo Asistencial de Zamora,36.3,A-66,24.7,Valencia de Don Juan,32.6,Palencia,65.5,Palencia,65.5,Rural,
+47177,2026-12-22,Urones de Castroponce,Hospital de Benavente Complejo Asistencial de Zamora,40.5,A-66,28.1,Valencia de Don Juan,36.8,Palencia,62.3,Palencia,62.3,Rural,
+47178,2026-12-22,Urueña,Hospital de Benavente Complejo Asistencial de Zamora,42.8,A-6,4.7,Tordesillas,27.3,Arroyo de la Encomienda,42.5,Valladolid,50.5,Rural,
+47179,2026-12-22,Valbuena de Duero,Hospital Universitario Rio Hortega,36.9,A-11,22.2,Peñafiel,21.1,Laguna de Duero,45.8,Valladolid,47.6,Rural,
+47180,2026-12-22,Valdearcos de la Vega,Hospital Santos Reyes,36.3,A-11,26.0,Peñafiel,12.6,Aranda de Duero,36.2,Valladolid,65.9,Rural,
+47181,2026-12-22,Valdenebro de los Valles,Hospital Recoletas Campo Grande,32.5,A-60,11.2,Zaratán,26.3,Arroyo de la Encomienda,33.0,Valladolid,35.6,Rural,
+47182,2026-12-22,Valdestillas,Hospital Universitario Rio Hortega,23.0,A-601,15.3,Simancas,17.3,Arroyo de la Encomienda,22.7,Valladolid,32.3,Rural,Valladolid
+47183,2026-12-22,Valdunquillo,Hospital de Benavente Complejo Asistencial de Zamora,33.1,A-6,21.9,Benavente,34.1,Palencia,66.1,Palencia,66.1,Rural,
+47184,2026-12-22,Valoria la Buena,Hospital San Telmo (Complejo Asistencial Universitario de Palencia),21.3,A-62,4.2,Venta de Baños,15.2,Arroyo de la Encomienda,26.9,Palencia,28.6,Rural,Valladolid
+47185,2026-12-22,Valverde de Campos,Hospital Recoletas Campo Grande,37.5,A-60,17.4,Zaratán,31.2,Arroyo de la Encomienda,37.9,Valladolid,40.5,Rural,
+47186,2026-12-22,Valladolid,Sanatorio Sagrado Corazón,2.4,A-62,11.7,Valladolid,0.0,Valladolid,0.0,Valladolid,0.0,Urbano,Valladolid
+47187,2026-12-22,Vega de Ruiponce,Hospital Recoletas de Palencia,54.1,A-231,21.0,Valencia de Don Juan,40.3,Palencia,56.5,Palencia,56.5,Rural,
+47188,2026-12-22,Vega de Valdetronco,Hospital Medina del Campo,29.6,A-6,0.3,Tordesillas,12.9,Arroyo de la Encomienda,28.0,Valladolid,38.4,Rural,
+47189,2026-12-22,Velascálvaro,Hospital Medina del Campo,14.9,A-6,13.7,Medina del Campo,13.4,Medina del Campo,13.4,Valladolid,59.2,Rural,
+47190,2026-12-22,Velilla,Hospital Universitario Rio Hortega,29.3,A-62,9.4,Tordesillas,7.6,Arroyo de la Encomienda,22.3,Valladolid,32.6,Rural,
+47191,2026-12-22,Velliza,Hospital Universitario Rio Hortega,24.5,A-62,5.0,Simancas,13.0,Arroyo de la Encomienda,17.4,Valladolid,27.7,Rural,Valladolid
+47192,2026-12-22,Ventosa de la Cuesta,Hospital Medina del Campo,20.3,A-6,18.2,Medina del Campo,19.1,Medina del Campo,19.1,Valladolid,45.0,Rural,
+47193,2026-12-22,Viana de Cega,Hospital Universitario Rio Hortega,18.6,A-601,9.3,Simancas,13.6,Laguna de Duero,15.0,Valladolid,25.7,Rural,Valladolid
+47194,2026-12-22,Viloria,Hospital Universitario Rio Hortega,29.4,A-601,1.5,Cuéllar,7.5,Laguna de Duero,34.4,Valladolid,40.2,Rural,
+47195,2026-12-22,Villabáñez,Hospital Universitario Rio Hortega,16.8,A-11,5.2,Tudela de Duero,10.0,Laguna de Duero,25.8,Valladolid,27.5,Rural,Valladolid
+47196,2026-12-22,Villabaruz de Campos,Hospital Recoletas de Palencia,40.1,A-60,29.8,Palencia,42.6,Palencia,42.6,Palencia,42.6,Rural,
+47197,2026-12-22,Villabrágima,Hospital Recoletas Campo Grande,38.7,A-6,13.0,Zaratán,32.4,Arroyo de la Encomienda,39.1,Valladolid,41.7,Rural,
+47198,2026-12-22,Villacarralón,Hospital Recoletas de Palencia,52.4,A-231,22.7,Valencia de Don Juan,48.8,Palencia,55.5,Palencia,55.5,Rural,
+47199,2026-12-22,Villacid de Campos,Hospital de Benavente Complejo Asistencial de Zamora,49.3,A-231,36.2,Valencia de Don Juan,47.6,Palencia,49.4,Palencia,49.4,Rural,
+47200,2026-12-22,Villaco,Hospital Universitario Rio Hortega,40.3,A-62,25.5,Peñafiel,26.3,Laguna de Duero,47.7,Valladolid,48.1,Rural,
+47203,2026-12-22,Villafrades de Campos,Hospital Recoletas de Palencia,34.0,A-65,25.8,Palencia,36.5,Palencia,36.5,Palencia,36.5,Rural,
+47204,2026-12-22,Villafranca de Duero,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),38.5,A-62,14.4,Toro,15.4,Medina del Campo,39.7,Zamora,46.8,Rural,
+47205,2026-12-22,Villafrechós,Hospital de Benavente Complejo Asistencial de Zamora,38.8,A-6,17.3,Benavente,39.8,Arroyo de la Encomienda,49.6,Valladolid,52.1,Rural,
+47206,2026-12-22,Villafuerte,Hospital Universitario Rio Hortega,35.4,A-62,22.4,Peñafiel,26.1,Laguna de Duero,42.8,Valladolid,43.2,Rural,
+47207,2026-12-22,Villagarcía de Campos,Hospital de Benavente Complejo Asistencial de Zamora,40.3,A-6,6.2,Tordesillas,29.9,Arroyo de la Encomienda,45.0,Valladolid,48.5,Rural,
+47208,2026-12-22,Villagómez la Nueva,Hospital Recoletas de Palencia,50.2,A-231,26.7,Valencia de Don Juan,37.9,Palencia,52.7,Palencia,52.7,Rural,
+47209,2026-12-22,Villalán de Campos,Hospital de Benavente Complejo Asistencial de Zamora,43.1,A-6,25.2,Benavente,44.0,Arroyo de la Encomienda,61.5,Valladolid,64.1,Rural,
+47210,2026-12-22,Villalar de los Comuneros,Hospital Medina del Campo,31.2,A-6,4.9,Tordesillas,14.5,Arroyo de la Encomienda,29.7,Valladolid,40.0,Rural,
+47211,2026-12-22,Villalba de la Loma,Hospital de Benavente Complejo Asistencial de Zamora,52.7,A-60,27.7,Valencia de Don Juan,32.7,León,56.0,León,56.0,Rural,
+47212,2026-12-22,Villalba de los Alcores,Hospital Clínico Universitario de Valladolid,30.7,A-60,11.2,Cigales,21.9,Arroyo de la Encomienda,32.1,Valladolid,34.1,Rural,
+47213,2026-12-22,Villalbarba,Hospital Medina del Campo,37.2,A-6,3.2,Tordesillas,20.5,Arroyo de la Encomienda,35.6,Valladolid,46.0,Rural,
+47214,2026-12-22,Villalón de Campos,Hospital Recoletas de Palencia,40.8,A-231,29.3,Palencia,43.3,Palencia,43.3,Palencia,43.3,Rural,
+47215,2026-12-22,Villamuriel de Campos,Hospital de Benavente Complejo Asistencial de Zamora,45.9,A-6,23.2,Zaratán,46.1,Arroyo de la Encomienda,52.8,Valladolid,55.4,Rural,
+47216,2026-12-22,Villán de Tordesillas,Hospital Universitario Rio Hortega,23.5,A-62,8.0,Simancas,12.1,Arroyo de la Encomienda,16.5,Valladolid,26.8,Rural,
+47217,2026-12-22,Villanubla,Hospital Recoletas Campo Grande,17.6,A-60,3.4,Zaratán,10.3,Arroyo de la Encomienda,18.0,Valladolid,20.6,Rural,Valladolid
+47218,2026-12-22,Villanueva de Duero,Hospital Universitario Rio Hortega,20.3,A-62,13.3,Simancas,14.5,Arroyo de la Encomienda,20.0,Valladolid,29.6,Rural,Valladolid
+47219,2026-12-22,Villanueva de la Condesa,Hospital Recoletas de Palencia,48.4,A-231,29.5,Valencia de Don Juan,41.1,Arroyo de la Encomienda,50.8,Palencia,50.8,Rural,
+47220,2026-12-22,Villanueva de los Caballeros,Hospital de Benavente Complejo Asistencial de Zamora,35.2,A-6,3.9,Tordesillas,29.8,Arroyo de la Encomienda,45.0,Valladolid,54.2,Rural,
+47221,2026-12-22,Villanueva de los Infantes,Hospital Universitario Rio Hortega,22.2,VA-30,13.7,Cistérniga,22.5,Laguna de Duero,29.6,Valladolid,30.0,Rural,
+47222,2026-12-22,Villanueva de San Mancio,Hospital Recoletas Campo Grande,40.8,A-60,21.7,Zaratán,34.5,Arroyo de la Encomienda,41.3,Valladolid,43.9,Rural,
+47223,2026-12-22,Villardefrades,Hospital de Benavente Complejo Asistencial de Zamora,34.7,A-6,0.1,Tordesillas,24.0,Arroyo de la Encomienda,39.1,Valladolid,49.5,Rural,
+47224,2026-12-22,Villarmentero de Esgueva,Hospital Universitario Rio Hortega,17.0,VA-30,8.8,Cistérniga,17.4,Laguna de Duero,24.5,Valladolid,24.9,Rural,Valladolid
+47225,2026-12-22,Villasexmir,Hospital Medina del Campo,36.9,A-6,6.4,Tordesillas,20.1,Arroyo de la Encomienda,33.2,Valladolid,37.7,Rural,
+47226,2026-12-22,Villavaquerín,Hospital Universitario Rio Hortega,23.7,A-11,10.8,Tudela de Duero,16.8,Laguna de Duero,32.6,Valladolid,34.4,Rural,
+47227,2026-12-22,Villavellid,Hospital de Benavente Complejo Asistencial de Zamora,39.2,A-6,4.2,Toro,23.6,Arroyo de la Encomienda,43.6,Zamora,50.4,Rural,
+47228,2026-12-22,Villaverde de Medina,Hospital Medina del Campo,11.3,A-6,10.6,Medina del Campo,10.0,Medina del Campo,10.0,Valladolid,54.0,Rural,
+47229,2026-12-22,Villavicencio de los Caballeros,Hospital de Benavente Complejo Asistencial de Zamora,43.6,A-6,25.7,Benavente,44.5,Palencia,59.9,Palencia,59.9,Rural,
+47230,2026-12-22,Wamba,Hospital Recoletas Campo Grande,21.0,A-60,10.3,Zaratán,12.6,Arroyo de la Encomienda,19.6,Valladolid,24.1,Rural,Valladolid
+47231,2026-12-22,Zaratán,Hospital Recoletas Campo Grande,10.0,A-60,0.9,Zaratán,0.0,Arroyo de la Encomienda,10.5,Valladolid,13.0,Intermedio,Valladolid
+47232,2026-12-22,"Zarza, La",Hospital Medina del Campo,17.7,A-6,9.1,Medina del Campo,16.5,Medina del Campo,16.5,Valladolid,56.9,Rural,
+48001,2026-12-22,Abadiño,Hospital Galdakao-Usansolo,23.0,AP-8,8.4,Abadiño,0.0,Durango,10.4,Bilbao,34.2,Intermedio,Bilbao
+48002,2026-12-22,Abanto y Ciérvana - Abanto Zierbena,Hospital San Eloy,13.5,A-8,1.2,Abanto y Ciérvana-Abanto Zierbena,0.0,Santurtzi,7.9,Barakaldo,13.9,Intermedio,Bilbao
+48003,2026-12-22,Amorebieta - Etxano,Hospital Galdakao-Usansolo,11.2,AP-8,2.7,Amorebieta-Etxano,0.0,Galdakao,13.8,Bilbao,22.4,Intermedio,Bilbao
+48004,2026-12-22,Amoroto,Hospital de Mendaro (Osi Bajo Deba),26.1,AP-8,29.5,Lekeitio,8.5,Eibar,36.9,Donostia/San Sebastián,60.2,Rural,
+48005,2026-12-22,Arakaldo,Hospital Universitario Basurto,16.0,AP-68,0.0,Arrigorriaga,10.4,Basauri,18.0,Bilbao,18.5,Intermedio,Bilbao
+48006,2026-12-22,Arantzazu,Hospital Galdakao-Usansolo,18.6,AP-8,17.4,Amorebieta-Etxano,15.2,Galdakao,24.7,Bilbao,33.7,Rural,Bilbao
+48007,2026-12-22,Munitibar - Arbatzegi Gerrikaitz,Hospital de Mendaro (Osi Bajo Deba),33.5,AP-8,25.3,Gernika-Lumo,20.2,Durango,26.7,Bilbao,45.1,Rural,
+48008,2026-12-22,Artzentales,Hospital Universitario Basurto,36.1,BI-636,20.7,Balmaseda,16.5,Castro-Urdiales,34.7,Barakaldo,41.1,Rural,Bilbao
+48009,2026-12-22,Arrankudiaga - Zollo,Hospital Universitario Basurto,16.9,AP-68,2.5,Arrigorriaga,9.2,Basauri,17.0,Bilbao,19.3,Rural,Bilbao
+48010,2026-12-22,Arrieta,Hospital Quironsalud Bizkaia,24.9,BI-626,28.1,Mungia,12.3,Bilbao,28.7,Bilbao,28.7,Rural,Bilbao
+48011,2026-12-22,Arrigorriaga,Hospital Galdakao-Usansolo,12.0,AP-68,0.2,Arrigorriaga,0.0,Basauri,8.2,Bilbao,14.8,Intermedio,Bilbao
+48012,2026-12-22,Bakio,Hospital Quironsalud Bizkaia,25.2,BI-626,32.3,Mungia,13.8,Bilbao,29.0,Bilbao,29.0,Rural,Bilbao
+48013,2026-12-22,Barakaldo,Hospital San Eloy,1.7,BI-644,4.5,Barakaldo,0.0,Barakaldo,0.0,Barakaldo,0.0,Urbano,Bilbao
+48014,2026-12-22,Barrika,Hospital Urduliz Ospitalea,7.4,A-8,24.4,Sopela,6.8,Getxo,16.2,Getxo,16.2,Intermedio,Bilbao
+48015,2026-12-22,Basauri,Hospital Galdakao-Usansolo,9.5,A-8,3.2,Basauri,0.0,Basauri,0.0,Bilbao,13.1,Urbano,Bilbao
+48016,2026-12-22,Berango,Hospital Quironsalud Bizkaia,10.6,A-8,18.0,Berango,0.0,Getxo,9.0,Getxo,9.0,Urbano,Bilbao
+48017,2026-12-22,Bermeo,Hospital Quironsalud Bizkaia,37.6,AP-8,42.8,Bermeo,0.0,Bilbao,41.3,Bilbao,41.3,Intermedio,Bilbao
+48018,2026-12-22,Berriatua,Hospital de Mendaro (Osi Bajo Deba),17.4,AP-8,21.2,Ondarroa,7.8,Eibar,30.4,Donostia/San Sebastián,51.6,Rural,
+48019,2026-12-22,Berriz,Hospital Galdakao-Usansolo,21.7,AP-8,0.0,Elorrio,9.1,Durango,14.4,Bilbao,32.8,Intermedio,Bilbao
+48020,2026-12-22,Bilbao,Hospital Intermutual de Euskadi,6.0,A-8,5.8,Bilbao,0.0,Bilbao,0.0,Bilbao,0.0,Urbano,Bilbao
+48021,2026-12-22,Busturia,Hospital Quironsalud Bizkaia,40.0,AP-8,33.5,Bermeo,9.1,Galdakao,43.6,Bilbao,43.8,Rural,Bilbao
+48022,2026-12-22,Karrantza Harana / Valle de Carranza,Hospital Comarcal de Laredo,33.3,A-8,25.7,Colindres,26.9,Castro-Urdiales,44.3,Santander,58.6,Rural,Bilbao
+48023,2026-12-22,Artea,Hospital Galdakao-Usansolo,23.2,AP-8,22.6,Amorebieta-Etxano,19.8,Galdakao,29.4,Bilbao,38.4,Rural,Bilbao
+48024,2026-12-22,Zeanuri,Hospital Galdakao-Usansolo,29.7,N-240,26.1,Amorebieta-Etxano,26.3,Galdakao,35.8,Bilbao,44.8,Rural,Bilbao
+48025,2026-12-22,Zeberio,Hospital Galdakao-Usansolo,26.0,AP-68,15.8,Arrigorriaga,16.0,Basauri,23.8,Bilbao,28.4,Rural,Bilbao
+48026,2026-12-22,Dima,Hospital Galdakao-Usansolo,22.2,AP-8,21.2,Amorebieta-Etxano,18.8,Galdakao,28.4,Bilbao,37.3,Rural,Bilbao
+48027,2026-12-22,Durango,Hospital Galdakao-Usansolo,19.4,AP-8,6.1,Durango,0.0,Durango,0.0,Bilbao,30.5,Intermedio,Bilbao
+48028,2026-12-22,Ea,Hospital de Mendaro (Osi Bajo Deba),41.7,AP-8,39.3,Lekeitio,14.0,Galdakao,49.5,Bilbao,58.1,Rural,
+48029,2026-12-22,Etxebarri,Hospital Santa Marina,6.5,A-8,4.0,Etxebarri,0.0,Basauri,6.6,Bilbao,11.1,Urbano,Bilbao
+48030,2026-12-22,Etxebarria,Hospital de Mendaro (Osi Bajo Deba),16.5,AP-1,15.8,Markina-Xemein,4.1,Eibar,20.0,Bilbao,50.6,Rural,
+48031,2026-12-22,Elantxobe,Hospital Galdakao-Usansolo,45.3,AP-8,36.9,Gernika-Lumo,20.8,Galdakao,47.9,Bilbao,56.5,Rural,
+48032,2026-12-22,Elorrio,Hospital Galdakao-Usansolo,30.6,AP-8,14.7,Elorrio,0.0,Durango,19.6,Bilbao,41.7,Intermedio,
+48033,2026-12-22,Ereño,Hospital Galdakao-Usansolo,39.4,AP-8,31.2,Gernika-Lumo,14.9,Galdakao,41.9,Bilbao,50.5,Rural,
+48034,2026-12-22,Ermua,Hospital de Mendaro (Osi Bajo Deba),20.1,AP-8,7.0,Ermua,0.0,Eibar,11.2,Bilbao,37.3,Intermedio,
+48035,2026-12-22,Fruiz,Hospital Quironsalud Bizkaia,23.3,AP-8,23.7,Mungia,11.0,Galdakao,26.7,Bilbao,27.1,Rural,Bilbao
+48036,2026-12-22,Galdakao,Hospital Galdakao-Usansolo,6.1,A-8,0.0,Galdakao,0.0,Galdakao,0.0,Bilbao,14.5,Intermedio,Bilbao
+48037,2026-12-22,Galdames,Hospital Universitario Basurto,25.1,BI-636,11.6,Güeñes,10.4,Barakaldo,30.1,Bilbao,30.1,Rural,Bilbao
+48038,2026-12-22,Gamiz - Fika,Hospital Quironsalud Bizkaia,18.0,BI-626,20.9,Mungia,6.7,Bilbao,21.8,Bilbao,21.8,Rural,Bilbao
+48039,2026-12-22,Garai,Hospital Galdakao-Usansolo,20.6,AP-8,4.6,Durango,10.0,Durango,10.0,Bilbao,31.8,Rural,Bilbao
+48040,2026-12-22,Gatika,Hospital Quironsalud Bizkaia,12.4,BI-626,16.4,Mungia,3.6,Erandio,17.7,Bilbao,18.7,Rural,Bilbao
+48041,2026-12-22,Gautegiz Arteaga,Hospital Galdakao-Usansolo,33.7,AP-8,25.7,Gernika-Lumo,9.3,Galdakao,36.3,Bilbao,44.9,Rural,
+48042,2026-12-22,Gordexola,Hospital Universitario Basurto,15.4,BI-636,3.5,Güeñes,10.3,Barakaldo,20.4,Barakaldo,20.4,Rural,Bilbao
+48043,2026-12-22,Gorliz,Hospital de Gorliz,1.8,A-8,25.7,Gorliz,0.0,Getxo,22.4,Getxo,22.4,Intermedio,Bilbao
+48044,2026-12-22,Getxo,Hospital Urduliz Ospitalea,18.7,A-8,24.3,Getxo,0.0,Getxo,0.0,Getxo,0.0,Urbano,Bilbao
+48045,2026-12-22,Güeñes,Hospital Universitario Basurto,17.0,BI-636,1.5,Güeñes,0.0,Barakaldo,21.9,Barakaldo,21.9,Rural,Bilbao
+48046,2026-12-22,Gernika - Lumo,Hospital Galdakao-Usansolo,29.8,AP-8,23.3,Gernika-Lumo,0.0,Galdakao,32.4,Bilbao,41.0,Intermedio,Bilbao
+48047,2026-12-22,Gizaburuaga,Hospital de Mendaro (Osi Bajo Deba),30.4,AP-8,32.6,Lekeitio,9.1,Eibar,39.1,Bilbao,57.5,Rural,
+48048,2026-12-22,Ibarrangelu,Hospital Galdakao-Usansolo,42.3,AP-8,34.5,Gernika-Lumo,17.9,Galdakao,44.9,Bilbao,53.5,Rural,
+48049,2026-12-22,Ispaster,Hospital de Mendaro (Osi Bajo Deba),35.2,AP-8,40.4,Lekeitio,6.7,Eibar,44.1,Bilbao,61.9,Rural,
+48050,2026-12-22,Izurtza,Hospital Galdakao-Usansolo,19.2,AP-8,5.6,Durango,5.1,Durango,5.1,Bilbao,30.3,Rural,Bilbao
+48051,2026-12-22,Lanestosa,Hospital Comarcal de Laredo,46.3,AP-8,36.9,Colindres,39.9,Castro-Urdiales,57.3,Bilbao,71.6,Rural,
+48052,2026-12-22,Larrabetzu,Hospital Santa Marina,17.0,AP-8,7.0,Galdakao,11.8,Galdakao,11.8,Bilbao,20.4,Rural,Bilbao
+48053,2026-12-22,Laukiz,Hospital Quironsalud Bizkaia,8.2,A-8,16.1,Mungia,7.7,Leioa,14.0,Barakaldo,20.9,Rural,Bilbao
+48054,2026-12-22,Leioa,Hospital Quironsalud Bizkaia,6.6,A-8,14.5,Leioa,0.0,Leioa,0.0,Barakaldo,17.0,Urbano,Bilbao
+48055,2026-12-22,Lemoa,Hospital Galdakao-Usansolo,10.0,AP-8,9.3,Amorebieta-Etxano,7.4,Galdakao,16.1,Bilbao,25.1,Rural,Bilbao
+48056,2026-12-22,Lemoiz,Hospital de Gorliz,6.3,BI-626,29.4,Gorliz,4.6,Leioa,26.8,Bilbao,30.6,Rural,Bilbao
+48057,2026-12-22,Lekeitio,Hospital de Mendaro (Osi Bajo Deba),30.3,AP-8,35.5,Lekeitio,0.0,Eibar,41.9,Donostia/San Sebastián,64.4,Intermedio,
+48058,2026-12-22,Mallabia,Hospital de Mendaro (Osi Bajo Deba),20.3,AP-8,6.2,Ermua,4.9,Eibar,13.5,Bilbao,37.5,Intermedio,
+48059,2026-12-22,Mañaria,Hospital Galdakao-Usansolo,23.6,AP-8,9.6,Durango,9.5,Durango,9.5,Bilbao,34.7,Rural,Bilbao
+48060,2026-12-22,Markina - Xemein,Hospital de Mendaro (Osi Bajo Deba),17.2,AP-8,19.0,Markina-Xemein,0.0,Eibar,23.5,Donostia/San Sebastián,51.3,Rural,
+48061,2026-12-22,Maruri - Jatabe,Hospital Urduliz Ospitalea,13.3,BI-626,20.8,Mungia,5.6,Erandio,20.3,Bilbao,20.9,Rural,Bilbao
+48062,2026-12-22,Mendata,Hospital Galdakao-Usansolo,27.1,AP-8,21.4,Gernika-Lumo,10.5,Galdakao,29.7,Bilbao,38.3,Rural,
+48063,2026-12-22,Mendexa,Hospital de Mendaro (Osi Bajo Deba),27.2,AP-8,31.1,Lekeitio,4.1,Eibar,38.8,Donostia/San Sebastián,60.7,Rural,
+48064,2026-12-22,Meñaka,Hospital Quironsalud Bizkaia,19.8,BI-626,27.1,Mungia,7.2,Bilbao,23.6,Bilbao,23.6,Rural,Bilbao
+48065,2026-12-22,Ugao - Miraballes,Hospital Universitario Basurto,15.9,AP-68,6.0,Arrigorriaga,6.0,Basauri,13.7,Bilbao,18.3,Rural,Bilbao
+48066,2026-12-22,Morga,Hospital Galdakao-Usansolo,29.3,AP-8,18.2,Gernika-Lumo,15.0,Galdakao,31.9,Bilbao,35.5,Rural,
+48067,2026-12-22,Muxika,Hospital Galdakao-Usansolo,23.9,AP-8,16.1,Gernika-Lumo,10.9,Galdakao,26.5,Bilbao,35.1,Rural,Bilbao
+48068,2026-12-22,Mundaka,Hospital Quironsalud Bizkaia,41.3,AP-8,38.9,Bermeo,5.5,Bilbao,45.1,Bilbao,45.1,Rural,Bilbao
+48069,2026-12-22,Mungia,Hospital Quironsalud Bizkaia,14.7,BI-626,19.1,Mungia,0.0,Bilbao,18.5,Bilbao,18.5,Intermedio,Bilbao
+48070,2026-12-22,Aulesti,Hospital de Mendaro (Osi Bajo Deba),26.3,AP-8,29.1,Markina-Xemein,12.2,Durango,34.7,Bilbao,53.1,Rural,
+48071,2026-12-22,Muskiz,Hospital San Eloy,18.1,A-8,2.8,Muskiz,0.0,Santurtzi,15.2,Barakaldo,18.6,Intermedio,Bilbao
+48072,2026-12-22,Otxandio,Hospital Quironsalud Vitoria,38.3,N-240,9.0,Durango,29.9,Durango,29.9,Vitoria-Gasteiz,38.2,Rural,
+48073,2026-12-22,Ondarroa,Hospital de Mendaro (Osi Bajo Deba),19.8,AP-8,19.6,Ondarroa,0.0,Eibar,33.9,Donostia/San Sebastián,46.9,Intermedio,
+48074,2026-12-22,Urduña / Orduña,Hospital Universitario Basurto,47.3,AP-68,23.2,Amurrio,14.7,Basauri,49.3,Bilbao,49.7,Rural,Bilbao
+48075,2026-12-22,Orozko,Hospital Universitario Basurto,22.1,AP-68,7.5,Laudio/Llodio,15.8,Basauri,24.1,Bilbao,24.6,Rural,Bilbao
+48076,2026-12-22,Sukarrieta,Hospital Quironsalud Bizkaia,40.7,AP-8,35.4,Bermeo,7.3,Bilbao,44.5,Bilbao,44.5,Rural,
+48077,2026-12-22,Plentzia,Hospital de Gorliz,3.6,A-8,23.5,Gorliz,4.0,Getxo,20.3,Getxo,20.3,Intermedio,Bilbao
+48078,2026-12-22,Portugalete,Avances Médicos S.A.,2.1,A-8,1.9,Portugalete,0.0,Portugalete,0.0,Barakaldo,11.8,Urbano,Bilbao
+48079,2026-12-22,Errigoiti,Hospital Galdakao-Usansolo,31.6,AP-8,24.3,Gernika-Lumo,8.3,Galdakao,34.2,Bilbao,36.4,Rural,
+48080,2026-12-22,Valle de Trápaga - Trapagaran,Hospital San Eloy,8.0,A-8,1.2,Valle de Trápaga-Trapagaran,0.0,Portugalete,5.7,Barakaldo,9.5,Urbano,Bilbao
+48081,2026-12-22,Lezama,Hospital Santa Marina,15.8,AP-8,9.7,Derio,9.0,Galdakao,12.2,Bilbao,19.1,Intermedio,Bilbao
+48082,2026-12-22,Santurtzi,Avances Médicos S.A.,2.6,A-8,5.0,Santurtzi,0.0,Santurtzi,0.0,Barakaldo,13.2,Urbano,Bilbao
+48083,2026-12-22,Ortuella,Hospital San Eloy,10.9,A-8,2.4,Ortuella,0.0,Santurtzi,7.0,Barakaldo,12.4,Urbano,Bilbao
+48084,2026-12-22,Sestao,Avances Médicos S.A.,3.5,BI-644,4.4,Sestao,0.0,Sestao,0.0,Barakaldo,10.0,Urbano,Bilbao
+48085,2026-12-22,Sopela,Hospital Urduliz Ospitalea,8.3,A-8,22.7,Sopela,0.0,Getxo,12.3,Getxo,12.3,Intermedio,Bilbao
+48086,2026-12-22,Sopuerta,Hospital San Eloy,29.2,A-8,15.2,Zalla,14.4,Castro-Urdiales,22.7,Barakaldo,29.7,Rural,Bilbao
+48087,2026-12-22,Trucios - Turtzioz,Hospital Comarcal de Laredo,32.1,A-8,17.6,Balmaseda,24.1,Castro-Urdiales,28.6,Barakaldo,45.9,Rural,
+48088,2026-12-22,Ubide,Hospital Quironsalud Vitoria,35.8,N-240,8.3,Aretxabaleta,31.4,Vitoria-Gasteiz,35.7,Vitoria-Gasteiz,35.7,Rural,
+48089,2026-12-22,Urduliz,Hospital Urduliz Ospitalea,0.9,A-8,21.6,Urduliz,0.0,Leioa,16.6,Getxo,17.6,Intermedio,Bilbao
+48090,2026-12-22,Balmaseda,Hospital Universitario Basurto,29.1,BI-636,14.8,Balmaseda,0.0,Barakaldo,34.1,Barakaldo,34.1,Intermedio,Bilbao
+48091,2026-12-22,Atxondo,Hospital Galdakao-Usansolo,26.9,AP-8,12.1,Abadiño,4.0,Durango,14.3,Bilbao,38.1,Rural,
+48092,2026-12-22,Bedia,Hospital Galdakao-Usansolo,4.5,AP-8,5.2,Galdakao,10.7,Galdakao,10.7,Bilbao,19.7,Intermedio,Bilbao
+48093,2026-12-22,Areatza,Hospital Galdakao-Usansolo,26.2,AP-8,24.6,Amorebieta-Etxano,22.8,Galdakao,32.4,Bilbao,41.3,Rural,Bilbao
+48094,2026-12-22,Igorre,Hospital Galdakao-Usansolo,16.5,AP-8,15.1,Amorebieta-Etxano,13.1,Galdakao,22.7,Bilbao,31.6,Rural,Bilbao
+48095,2026-12-22,Zaldibar,Hospital Galdakao-Usansolo,22.0,AP-8,7.6,Ermua,10.4,Galdakao,15.2,Bilbao,36.1,Intermedio,
+48096,2026-12-22,Zalla,Hospital Universitario Basurto,19.2,BI-636,3.6,Zalla,0.0,Barakaldo,24.2,Barakaldo,24.2,Intermedio,Bilbao
+48097,2026-12-22,Zaratamo,Hospital Galdakao-Usansolo,12.2,AP-68,4.0,Arrigorriaga,6.0,Basauri,12.1,Bilbao,18.1,Intermedio,Bilbao
+48901,2026-12-22,Derio,Hospital Santa Marina,10.9,BI-626,8.2,Derio,0.0,Bilbao,14.2,Bilbao,14.2,Intermedio,Bilbao
+48902,2026-12-22,Erandio,Hospital Quironsalud Bizkaia,6.8,A-8,9.2,Erandio,0.0,Erandio,0.0,Barakaldo,12.1,Urbano,Bilbao
+48903,2026-12-22,Loiu,Hospital Quironsalud Bizkaia,3.1,BI-626,8.0,Derio,7.1,Erandio,7.5,Barakaldo,12.6,Rural,Bilbao
+48904,2026-12-22,Sondika,Hospital Quironsalud Bizkaia,7.4,BI-626,5.9,Derio,5.3,Erandio,9.8,Barakaldo,12.9,Intermedio,Bilbao
+48905,2026-12-22,Zamudio,Hospital Santa Marina,11.6,BI-626,9.5,Derio,4.8,Bilbao,14.9,Bilbao,14.9,Intermedio,Bilbao
+48906,2026-12-22,Forua,Hospital Galdakao-Usansolo,31.9,AP-8,23.4,Gernika-Lumo,4.1,Galdakao,34.4,Bilbao,41.9,Intermedio,
+48907,2026-12-22,Kortezubi,Hospital Galdakao-Usansolo,31.4,AP-8,23.1,Gernika-Lumo,6.9,Galdakao,33.9,Bilbao,42.5,Rural,
+48908,2026-12-22,Murueta,Hospital Galdakao-Usansolo,35.3,AP-8,27.1,Gernika-Lumo,7.5,Galdakao,37.9,Bilbao,45.4,Rural,
+48909,2026-12-22,Nabarniz,Hospital de Mendaro (Osi Bajo Deba),31.5,AP-8,29.6,Gernika-Lumo,14.3,Durango,40.0,Bilbao,49.2,Rural,
+48910,2026-12-22,Iurreta,Hospital Galdakao-Usansolo,16.0,AP-8,1.8,Gernika-Lumo,5.0,Durango,5.0,Bilbao,27.1,Intermedio,Bilbao
+48911,2026-12-22,Ajangiz,Hospital Galdakao-Usansolo,26.8,AP-8,20.9,Gernika-Lumo,5.7,Galdakao,29.3,Bilbao,37.9,Rural,
+48912,2026-12-22,Alonsotegi,Hospital Universitario Basurto,8.9,BI-636,0.0,Barakaldo,13.9,Barakaldo,13.9,Barakaldo,13.9,Rural,Bilbao
+48913,2026-12-22,Zierbena,Hospital San Eloy,15.5,A-8,1.4,Muskiz,7.3,Santurtzi,12.6,Barakaldo,16.0,Rural,Bilbao
+48914,2026-12-22,Arratzu,Hospital Galdakao-Usansolo,31.9,AP-8,23.9,Gernika-Lumo,8.1,Galdakao,34.4,Bilbao,43.0,Rural,
+48915,2026-12-22,Ziortza - Bolibar,Hospital de Mendaro (Osi Bajo Deba),26.2,AP-8,21.7,Markina-Xemein,10.1,Eibar,27.0,Bilbao,47.0,Rural,
+48916,2026-12-22,Usansolo,,,,,,,,,,,Intermedio,Bilbao
+49002,2026-12-22,Abezames,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.5,A-11,7.8,Toro,14.0,Zamora,37.9,Zamora,37.9,Rural,
+49003,2026-12-22,Alcañices,Hospital Recoletas de Zamora,51.7,A-52,37.9,Zamora,48.8,Zamora,48.8,Zamora,48.8,Rural,
+49004,2026-12-22,Alcubilla de Nogales,Hospital de Benavente Complejo Asistencial de Zamora,30.6,A-6,15.2,La Bañeza,25.5,San Andrés del Rabanedo,72.3,León,73.3,Rural,
+49005,2026-12-22,Alfaraz de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),38.3,A-66,25.8,Zamora,38.2,Zamora,38.2,Zamora,38.2,Rural,
+49006,2026-12-22,Algodre,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),12.0,A-11,0.9,Zamora,20.3,Zamora,20.3,Zamora,20.3,Rural,
+49007,2026-12-22,Almaraz de Duero,Hospital Recoletas de Zamora,26.2,A-11,17.4,Zamora,21.2,Zamora,21.2,Zamora,21.2,Rural,
+49008,2026-12-22,Almeida de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),39.7,A-66,30.6,Zamora,39.6,Zamora,39.6,Zamora,39.6,Rural,
+49009,2026-12-22,Andavías,Hospital Recoletas de Zamora,18.5,A-11,17.5,Zamora,20.3,Zamora,20.3,Zamora,20.3,Rural,
+49010,2026-12-22,Arcenillas,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),11.0,A-66,4.1,Zamora,15.6,Zamora,15.6,Zamora,15.6,Rural,Zamora
+49011,2026-12-22,Arcos de la Polvorosa,Hospital de Benavente Complejo Asistencial de Zamora,11.4,A-6,10.8,Benavente,10.3,Zamora,58.9,Zamora,58.9,Rural,
+49012,2026-12-22,Argañín,Hospital Recoletas de Zamora,46.3,A-11,36.5,Zamora,43.3,Zamora,43.3,Zamora,43.3,Rural,
+49013,2026-12-22,Argujillo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),27.3,A-66,10.6,Toro,30.4,Zamora,31.9,Zamora,31.9,Rural,
+49014,2026-12-22,Arquillinos,Hospital Recoletas de Zamora,26.6,A-66,11.8,Zamora,33.3,Zamora,33.3,Zamora,33.3,Rural,
+49015,2026-12-22,Arrabalde,Hospital de Benavente Complejo Asistencial de Zamora,26.6,A-6,12.0,Benavente,27.7,San Andrés del Rabanedo,70.1,León,73.1,Rural,
+49016,2026-12-22,Aspariegos,Hospital Recoletas de Zamora,22.5,A-66,15.0,Toro,28.4,Zamora,29.2,Zamora,29.2,Rural,
+49017,2026-12-22,Asturianos,Hospital de Benavente Complejo Asistencial de Zamora,53.6,A-52,4.8,Benavente,54.7,Zamora,85.5,Zamora,85.5,Rural,
+49018,2026-12-22,Ayoó de Vidriales,Hospital de Benavente Complejo Asistencial de Zamora,44.8,A-52,17.1,La Bañeza,36.4,San Andrés del Rabanedo,83.2,León,84.3,Rural,
+49019,2026-12-22,Barcial del Barco,Hospital de Benavente Complejo Asistencial de Zamora,16.0,A-66,3.4,Benavente,16.9,Zamora,41.4,Zamora,41.4,Rural,
+49020,2026-12-22,Belver de los Montes,Hospital Recoletas de Zamora,37.1,A-6,12.6,Toro,28.7,Zamora,43.9,Zamora,43.9,Rural,
+49021,2026-12-22,Benavente,Hospital de Benavente Complejo Asistencial de Zamora,1.1,A-6,4.2,Benavente,0.0,Zamora,54.2,Zamora,54.2,Intermedio,
+49022,2026-12-22,Benegiles,Hospital Recoletas de Zamora,16.1,A-66,9.5,Zamora,22.9,Zamora,22.9,Zamora,22.9,Rural,
+49023,2026-12-22,Bermillo de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),39.1,A-66,33.0,Zamora,37.0,Zamora,37.0,Zamora,37.0,Rural,
+49024,2026-12-22,"Bóveda de Toro, La",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),35.7,A-62,15.8,Toro,22.0,Zamora,40.3,Zamora,40.3,Rural,
+49025,2026-12-22,Bretó,Hospital de Benavente Complejo Asistencial de Zamora,27.1,A-66,2.6,Benavente,28.0,Zamora,38.6,Zamora,38.6,Rural,
+49026,2026-12-22,Bretocino,Hospital de Benavente Complejo Asistencial de Zamora,25.4,A-66,4.0,Benavente,24.6,Zamora,39.0,Zamora,39.0,Rural,
+49027,2026-12-22,Brime de Sog,Hospital de Benavente Complejo Asistencial de Zamora,34.7,A-52,8.4,La Bañeza,32.8,Zamora,72.8,Zamora,72.8,Rural,
+49028,2026-12-22,Brime de Urz,Hospital de Benavente Complejo Asistencial de Zamora,25.3,A-52,14.1,Benavente,24.5,Zamora,63.7,Zamora,63.7,Rural,
+49029,2026-12-22,Burganes de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,22.6,A-66,9.6,Benavente,21.8,Zamora,44.5,Zamora,44.5,Rural,
+49030,2026-12-22,Bustillo del Oro,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),31.5,A-11,14.7,Toro,20.9,Zamora,39.8,Zamora,39.8,Rural,
+49031,2026-12-22,Cabañas de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),24.6,A-66,7.1,Zamora,29.6,Zamora,29.6,Zamora,29.6,Rural,
+49032,2026-12-22,Calzadilla de Tera,Hospital de Benavente Complejo Asistencial de Zamora,33.0,A-52,7.8,Benavente,34.1,Zamora,62.9,Zamora,62.9,Rural,
+49033,2026-12-22,Camarzana de Tera,Hospital de Benavente Complejo Asistencial de Zamora,26.3,A-52,1.1,Benavente,27.4,Zamora,61.6,Zamora,61.6,Rural,
+49034,2026-12-22,Cañizal,Hospital General de La Santísima Trinidad,33.2,A-62,1.0,Villares de la Reina,27.8,Salamanca,31.9,Salamanca,31.9,Rural,
+49035,2026-12-22,Cañizo,Hospital de Benavente Complejo Asistencial de Zamora,32.6,A-6,10.3,Toro,32.1,Zamora,41.4,Zamora,41.4,Rural,
+49036,2026-12-22,Carbajales de Alba,Hospital Recoletas de Zamora,32.2,A-66,25.8,Zamora,34.0,Zamora,34.0,Zamora,34.0,Rural,
+49037,2026-12-22,Carbellino,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),46.1,A-66,37.2,Zamora,46.0,Zamora,46.0,Zamora,46.0,Rural,
+49038,2026-12-22,Casaseca de Campeán,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),20.6,A-66,3.0,Zamora,25.3,Zamora,25.3,Zamora,25.3,Rural,
+49039,2026-12-22,Casaseca de las Chanas,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),12.6,A-66,4.6,Zamora,17.2,Zamora,17.2,Zamora,17.2,Rural,
+49040,2026-12-22,Castrillo de la Guareña,Hospital General de La Santísima Trinidad,37.6,A-62,0.7,Zamora,30.0,Salamanca,36.3,Salamanca,36.3,Rural,
+49041,2026-12-22,Castrogonzalo,Hospital de Benavente Complejo Asistencial de Zamora,12.6,A-6,2.7,Benavente,13.5,Zamora,49.5,Zamora,49.5,Rural,
+49042,2026-12-22,Castronuevo,Hospital Recoletas de Zamora,28.6,A-6,16.6,Toro,26.1,Zamora,35.4,Zamora,35.4,Rural,
+49043,2026-12-22,Castroverde de Campos,Hospital de Benavente Complejo Asistencial de Zamora,34.1,A-6,15.1,Benavente,35.0,Arroyo de la Encomienda,59.9,Valladolid,62.5,Rural,
+49044,2026-12-22,Cazurra,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),12.6,A-66,1.1,Zamora,18.0,Zamora,18.0,Zamora,18.0,Rural,
+49046,2026-12-22,Cerecinos de Campos,Hospital de Benavente Complejo Asistencial de Zamora,18.8,A-6,0.5,Benavente,19.7,Zamora,56.5,Zamora,56.5,Rural,
+49047,2026-12-22,Cerecinos del Carrizal,Hospital Recoletas de Zamora,24.0,A-66,13.6,Zamora,30.8,Zamora,30.8,Zamora,30.8,Rural,
+49048,2026-12-22,Cernadilla,Hospital de Benavente Complejo Asistencial de Zamora,49.9,A-52,6.3,Benavente,51.0,Zamora,81.8,Zamora,81.8,Rural,
+49050,2026-12-22,Cobreros,Hospital Publico de Verin,55.8,A-52,7.9,Verín,54.4,Ourense,99.4,Ourense,99.4,Rural,
+49052,2026-12-22,Coomonte,Hospital de Benavente Complejo Asistencial de Zamora,22.3,A-6,6.9,Benavente,23.3,San Andrés del Rabanedo,63.9,León,66.8,Rural,
+49053,2026-12-22,Coreses,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),12.1,A-11,0.8,Zamora,20.4,Zamora,20.4,Zamora,20.4,Rural,Zamora
+49054,2026-12-22,Corrales del Vino,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),18.3,A-66,1.6000000000000003,Zamora,23.1,Zamora,23.1,Zamora,23.1,Rural,
+49055,2026-12-22,Cotanes del Monte,Hospital de Benavente Complejo Asistencial de Zamora,32.5,A-6,4.1,Benavente,33.4,Arroyo de la Encomienda,50.8,Valladolid,57.5,Rural,
+49056,2026-12-22,Cubillos,Hospital Recoletas de Zamora,8.6,A-11,5.5,Zamora,15.1,Zamora,15.1,Zamora,15.1,Rural,
+49057,2026-12-22,Cubo de Benavente,Hospital de Benavente Complejo Asistencial de Zamora,51.6,A-52,15.6,La Bañeza,33.4,San Andrés del Rabanedo,80.2,León,81.3,Rural,
+49058,2026-12-22,"Cubo de Tierra del Vino, El",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),24.7,A-66,1.4,Villares de la Reina,24.6,Zamora,29.5,Zamora,29.5,Rural,
+49059,2026-12-22,Cuelgamures,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.1,A-66,5.6,Villares de la Reina,29.9,Zamora,33.9,Zamora,33.9,Rural,
+49061,2026-12-22,Entrala,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),11.3,A-66,7.9,Zamora,16.3,Zamora,16.3,Zamora,16.3,Rural,Zamora
+49062,2026-12-22,Espadañedo,Hospital de Benavente Complejo Asistencial de Zamora,58.4,A-52,14.1,La Bañeza,51.6,Zamora,98.4,León,99.5,Rural,
+49063,2026-12-22,Faramontanos de Tábara,Hospital de Benavente Complejo Asistencial de Zamora,38.6,A-66,12.0,Benavente,38.8,Zamora,43.5,Zamora,43.5,Rural,
+49064,2026-12-22,Fariza,Hospital Recoletas de Zamora,51.6,A-11,41.3,Zamora,48.7,Zamora,48.7,Zamora,48.7,Rural,
+49065,2026-12-22,Fermoselle,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),64.3,A-66,57.1,Zamora,62.2,Zamora,62.2,Zamora,62.2,Rural,
+49066,2026-12-22,Ferreras de Abajo,Hospital de Benavente Complejo Asistencial de Zamora,39.1,A-52,14.5,Benavente,40.2,Zamora,52.6,Zamora,52.6,Rural,
+49067,2026-12-22,Ferreras de Arriba,Hospital de Benavente Complejo Asistencial de Zamora,48.7,A-52,12.5,Benavente,49.8,Zamora,62.5,Zamora,62.5,Rural,
+49068,2026-12-22,Ferreruela,Hospital Recoletas de Zamora,49.6,A-66,26.1,Zamora,51.4,Zamora,51.4,Zamora,51.4,Rural,
+49069,2026-12-22,Figueruela de Arriba,Hospital de Benavente Complejo Asistencial de Zamora,65.0,A-52,26.5,Benavente,66.1,Zamora,71.0,Zamora,71.0,Rural,
+49071,2026-12-22,Fonfría,Hospital Recoletas de Zamora,36.6,A-11,26.9,Zamora,33.7,Zamora,33.7,Zamora,33.7,Rural,
+49075,2026-12-22,Fresno de la Polvorosa,Hospital de Benavente Complejo Asistencial de Zamora,17.3,A-6,6.5,Benavente,18.4,Zamora,62.8,Zamora,65.4,Rural,
+49076,2026-12-22,Fresno de la Ribera,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),16.0,A-11,4.3,Toro,16.0,Zamora,24.3,Zamora,24.3,Rural,
+49077,2026-12-22,Fresno de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),30.7,A-66,21.6,Zamora,30.6,Zamora,30.6,Zamora,30.6,Rural,
+49078,2026-12-22,Friera de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,25.6,A-66,14.9,Benavente,24.8,Zamora,51.3,Zamora,51.3,Rural,
+49079,2026-12-22,Fuente Encalada,Hospital de Benavente Complejo Asistencial de Zamora,36.0,A-52,10.6,La Bañeza,24.8,San Andrés del Rabanedo,71.6,León,72.7,Rural,
+49080,2026-12-22,Fuentelapeña,Hospital General de La Santísima Trinidad,40.0,A-62,6.3,Toro,31.5,Salamanca,38.7,Salamanca,38.7,Rural,
+49081,2026-12-22,Fuentesaúco,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),38.3,A-62,10.7,Villares de la Reina,28.1,Salamanca,36.9,Salamanca,36.9,Rural,
+49082,2026-12-22,Fuentes de Ropel,Hospital de Benavente Complejo Asistencial de Zamora,15.4,A-6,5.5,Benavente,16.4,Zamora,52.4,Zamora,52.4,Rural,
+49083,2026-12-22,Fuentesecas,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),30.3,A-11,11.4,Toro,15.8,Zamora,38.6,Zamora,38.6,Rural,
+49084,2026-12-22,Fuentespreadas,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),26.3,A-66,8.9,Toro,29.4,Zamora,31.0,Zamora,31.0,Rural,
+49085,2026-12-22,Galende,Hospital Publico de Verin,60.9,A-52,7.6,Verín,59.5,Ponferrada,99.2,Ponferrada,99.2,Rural,
+49086,2026-12-22,Gallegos del Pan,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),16.8,A-11,5.1,Zamora,25.1,Zamora,25.1,Zamora,25.1,Rural,
+49087,2026-12-22,Gallegos del Río,Hospital Recoletas de Zamora,51.9,A-66,34.9,Zamora,48.9,Zamora,48.9,Zamora,48.9,Rural,
+49088,2026-12-22,Gamones,Hospital Recoletas de Zamora,41.8,A-11,33.3,Zamora,38.9,Zamora,38.9,Zamora,38.9,Rural,
+49090,2026-12-22,Gema,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),16.3,A-66,7.2,Zamora,20.9,Zamora,20.9,Zamora,20.9,Rural,
+49091,2026-12-22,Granja de Moreruela,Hospital de Benavente Complejo Asistencial de Zamora,29.0,A-66,2.9,Benavente,29.9,Zamora,31.2,Zamora,31.2,Rural,
+49092,2026-12-22,Granucillo,Hospital de Benavente Complejo Asistencial de Zamora,30.8,A-52,12.3,Benavente,30.0,Zamora,69.2,Zamora,69.2,Rural,
+49093,2026-12-22,Guarrate,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),40.8,A-62,17.3,Toro,28.8,Salamanca,44.3,Salamanca,44.3,Rural,
+49094,2026-12-22,Hermisende,Hospital Publico de Verin,46.5,A-52,7.8,Verín,45.1,Ourense,90.1,Ourense,90.1,Rural,
+49095,2026-12-22,"Hiniesta, La",Hospital Recoletas de Zamora,10.9,A-11,7.8,Zamora,12.7,Zamora,12.7,Zamora,12.7,Rural,
+49096,2026-12-22,Jambrina,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),19.0,A-66,4.2,Zamora,23.8,Zamora,23.8,Zamora,23.8,Rural,
+49097,2026-12-22,Justel,Hospital de Benavente Complejo Asistencial de Zamora,64.9,A-52,22.2,La Bañeza,42.4,San Andrés del Rabanedo,89.2,León,90.3,Rural,
+49098,2026-12-22,Losacino,Hospital Recoletas de Zamora,42.4,A-66,34.4,Zamora,44.2,Zamora,44.2,Zamora,44.2,Rural,
+49099,2026-12-22,Losacio,Hospital Recoletas de Zamora,43.6,A-66,26.1,Zamora,45.4,Zamora,45.4,Zamora,45.4,Rural,
+49100,2026-12-22,Lubián,Hospital Publico de Verin,37.6,A-52,1.0,Verín,36.3,Ourense,81.3,Ourense,81.3,Rural,
+49101,2026-12-22,Luelmo,Hospital Recoletas de Zamora,42.0,A-11,33.1,Zamora,39.1,Zamora,39.1,Zamora,39.1,Rural,
+49102,2026-12-22,"Maderal, El",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.5,A-66,6.3,Villares de la Reina,30.2,Zamora,34.2,Zamora,34.2,Rural,
+49103,2026-12-22,Madridanos,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),17.3,A-66,10.2,Zamora,21.9,Zamora,21.9,Zamora,21.9,Rural,
+49104,2026-12-22,Mahide,Hospital de Benavente Complejo Asistencial de Zamora,58.9,A-52,21.4,Benavente,60.0,Zamora,65.8,Zamora,65.8,Rural,
+49105,2026-12-22,Maire de Castroponce,Hospital de Benavente Complejo Asistencial de Zamora,19.5,A-6,5.7,Benavente,20.6,San Andrés del Rabanedo,62.6,León,65.5,Rural,
+49107,2026-12-22,Malva,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),28.4,A-11,12.6,Toro,17.7,Zamora,36.7,Zamora,36.7,Rural,
+49108,2026-12-22,Manganeses de la Lampreana,Hospital Recoletas de Zamora,28.0,A-66,3.3,Zamora,30.0,Zamora,30.0,Zamora,30.0,Rural,
+49109,2026-12-22,Manganeses de la Polvorosa,Hospital de Benavente Complejo Asistencial de Zamora,10.5,A-52,2.8,Benavente,11.6,San Andrés del Rabanedo,56.1,León,59.0,Rural,
+49110,2026-12-22,Manzanal de Arriba,Hospital de Benavente Complejo Asistencial de Zamora,59.5,A-52,14.3,Benavente,60.6,Zamora,85.8,Zamora,85.8,Rural,
+49111,2026-12-22,Manzanal del Barco,Hospital Recoletas de Zamora,27.4,A-11,23.7,Zamora,29.2,Zamora,29.2,Zamora,29.2,Rural,
+49112,2026-12-22,Manzanal de los Infantes,Hospital de Benavente Complejo Asistencial de Zamora,48.7,A-52,5.4,Benavente,49.8,Zamora,80.0,Zamora,80.0,Rural,
+49113,2026-12-22,Matilla de Arzón,Hospital de Benavente Complejo Asistencial de Zamora,16.0,A-6,8.0,Benavente,17.0,San Andrés del Rabanedo,53.7,León,56.7,Rural,
+49114,2026-12-22,Matilla la Seca,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),19.4,A-11,2.0,Toro,16.6,Zamora,27.7,Zamora,27.7,Rural,
+49115,2026-12-22,Mayalde,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),31.5,A-66,7.7,Villares de la Reina,31.4,Zamora,36.3,Zamora,36.3,Rural,
+49116,2026-12-22,Melgar de Tera,Hospital de Benavente Complejo Asistencial de Zamora,32.4,A-52,6.6,Benavente,33.5,Zamora,60.7,Zamora,60.7,Rural,
+49117,2026-12-22,Micereces de Tera,Hospital de Benavente Complejo Asistencial de Zamora,23.0,A-52,13.0,Benavente,22.2,Zamora,56.0,Zamora,56.0,Rural,
+49118,2026-12-22,Milles de la Polvorosa,Hospital de Benavente Complejo Asistencial de Zamora,16.0,A-6,14.7,Benavente,14.9,Zamora,54.3,Zamora,54.3,Rural,
+49119,2026-12-22,Molacillos,Hospital Recoletas de Zamora,14.0,A-11,5.3,Zamora,20.8,Zamora,20.8,Zamora,20.8,Rural,
+49120,2026-12-22,Molezuelas de la Carballeda,Hospital de Benavente Complejo Asistencial de Zamora,49.4,A-52,11.5,La Bañeza,38.5,San Andrés del Rabanedo,85.3,León,86.3,Rural,
+49121,2026-12-22,Mombuey,Hospital de Benavente Complejo Asistencial de Zamora,42.5,A-52,1.3,Benavente,43.7,Zamora,73.6,Zamora,73.6,Rural,
+49122,2026-12-22,Monfarracinos,Hospital Recoletas de Zamora,9.4,A-66,2.2,Zamora,16.1,Zamora,16.1,Zamora,16.1,Rural,Zamora
+49123,2026-12-22,Montamarta,Hospital Recoletas de Zamora,18.9,A-66,2.5,Zamora,21.1,Zamora,21.1,Zamora,21.1,Rural,
+49124,2026-12-22,Moral de Sayago,Hospital Recoletas de Zamora,39.4,A-11,29.6,Zamora,36.5,Zamora,36.5,Zamora,36.5,Rural,
+49125,2026-12-22,Moraleja del Vino,Hospital Recoletas de Zamora,12.1,A-66,5.8,Zamora,16.7,Zamora,16.7,Zamora,16.7,Rural,Zamora
+49126,2026-12-22,Moraleja de Sayago,Hospital Recoletas de Zamora,44.1,A-62,31.8,Villamayor,37.1,Zamora,44.0,Zamora,44.0,Rural,
+49127,2026-12-22,Morales del Vino,Hospital Recoletas de Zamora,10.1,A-66,3.3,Zamora,15.5,Zamora,15.5,Zamora,15.5,Rural,Zamora
+49128,2026-12-22,Morales de Rey,Hospital de Benavente Complejo Asistencial de Zamora,14.6,A-52,3.9,Benavente,15.7,Zamora,60.0,León,63.0,Rural,
+49129,2026-12-22,Morales de Toro,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.2,A-11,1.2,Toro,10.5,Zamora,37.5,Zamora,37.5,Rural,
+49130,2026-12-22,Morales de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,25.5,A-66,17.5,Benavente,24.6,Zamora,52.9,Zamora,52.9,Rural,
+49131,2026-12-22,Moralina,Hospital Recoletas de Zamora,38.2,A-11,28.9,Zamora,35.3,Zamora,35.3,Zamora,35.3,Rural,
+49132,2026-12-22,Moreruela de los Infanzones,Hospital Recoletas de Zamora,16.1,A-66,11.2,Zamora,22.7,Zamora,22.7,Zamora,22.7,Rural,
+49133,2026-12-22,Moreruela de Tábara,Hospital Recoletas de Zamora,33.4,A-66,12.7,Zamora,35.1,Zamora,35.1,Zamora,35.1,Rural,
+49134,2026-12-22,Muelas de los Caballeros,Hospital Recoletas de Zamora,58.3,A-52,15.1,La Bañeza,46.6,San Andrés del Rabanedo,93.4,Zamora,94.4,Rural,
+49135,2026-12-22,Muelas del Pan,Hospital Recoletas de Zamora,23.2,A-11,13.7,Zamora,20.3,Zamora,20.3,Zamora,20.3,Rural,Zamora
+49136,2026-12-22,Muga de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),49.0,A-66,40.1,Zamora,46.9,Zamora,46.9,Zamora,46.9,Rural,
+49137,2026-12-22,Navianos de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,20.4,A-66,12.5,Benavente,19.6,Zamora,47.9,Zamora,47.9,Rural,
+49138,2026-12-22,Olmillos de Castro,Hospital Recoletas de Zamora,39.6,A-66,17.6,Zamora,41.4,Zamora,41.4,Zamora,41.4,Rural,
+49139,2026-12-22,Otero de Bodas,Hospital de Benavente Complejo Asistencial de Zamora,42.6,A-52,9.9,Benavente,43.7,Zamora,58.6,Zamora,58.6,Rural,
+49141,2026-12-22,Pajares de la Lampreana,Hospital Recoletas de Zamora,28.8,A-66,7.7,Zamora,34.1,Zamora,34.1,Zamora,34.1,Rural,
+49142,2026-12-22,Palacios del Pan,Hospital Recoletas de Zamora,19.1,A-11,17.6,Zamora,20.9,Zamora,20.9,Zamora,20.9,Rural,
+49143,2026-12-22,Palacios de Sanabria,Hospital de Benavente Complejo Asistencial de Zamora,58.4,A-52,5.2,Benavente,59.5,Zamora,91.0,Zamora,91.0,Rural,
+49145,2026-12-22,Pedralba de la Pradería,Hospital Publico de Verin,52.2,A-52,6.4,Verín,50.8,Ourense,95.8,Ourense,95.8,Rural,
+49146,2026-12-22,"Pego, El",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),33.7,A-62,22.6,Toro,25.9,Zamora,38.3,Zamora,38.3,Rural,
+49147,2026-12-22,Peleagonzalo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),25.9,A-11,10.4,Toro,13.1,Zamora,33.7,Zamora,33.7,Rural,
+49148,2026-12-22,Peleas de Abajo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),16.3,A-66,2.1,Zamora,21.1,Zamora,21.1,Zamora,21.1,Rural,
+49149,2026-12-22,Peñausende,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),27.1,A-66,13.9,Zamora,32.1,Zamora,32.1,Zamora,32.1,Rural,
+49150,2026-12-22,Peque,Hospital de Benavente Complejo Asistencial de Zamora,47.4,A-52,8.1,Benavente,48.5,Zamora,77.9,Zamora,77.9,Rural,
+49151,2026-12-22,"Perdigón, El",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),14.2,A-66,4.8,Zamora,19.2,Zamora,19.2,Zamora,19.2,Rural,Zamora
+49152,2026-12-22,Pereruela,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),21.7,A-66,16.8,Zamora,19.6,Zamora,19.6,Zamora,19.6,Rural,
+49153,2026-12-22,Perilla de Castro,Hospital Recoletas de Zamora,29.7,A-66,9.1,Zamora,31.5,Zamora,31.5,Zamora,31.5,Rural,
+49154,2026-12-22,Pías,Hospital Publico de Verin,39.3,A-52,6.3,Verín,38.0,Ourense,83.0,Ourense,83.0,Rural,
+49155,2026-12-22,Piedrahita de Castro,Hospital Recoletas de Zamora,23.9,A-66,7.5,Zamora,30.4,Zamora,30.4,Zamora,30.4,Rural,
+49156,2026-12-22,Pinilla de Toro,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),33.3,A-11,8.5,Toro,14.8,Zamora,41.7,Zamora,41.7,Rural,
+49157,2026-12-22,Pino del Oro,Hospital Recoletas de Zamora,36.1,A-11,27.0,Zamora,33.2,Zamora,33.2,Zamora,33.2,Rural,
+49158,2026-12-22,"Piñero, El",Hospital Provincial de Zamora (Complejo Asistencial de Zamora),23.9,A-66,12.7,Toro,27.0,Zamora,28.6,Zamora,28.6,Rural,
+49159,2026-12-22,Pobladura del Valle,Hospital de Benavente Complejo Asistencial de Zamora,13.3,A-6,2.2,Benavente,14.4,San Andrés del Rabanedo,59.6,Zamora,60.1,Rural,
+49160,2026-12-22,Pobladura de Valderaduey,Hospital Recoletas de Zamora,28.3,A-6,19.3,Toro,28.4,Zamora,35.1,Zamora,35.1,Rural,
+49162,2026-12-22,Porto,Hospital Publico de Verin,57.1,A-52,22.4,Verín,55.7,Ourense,100.7,Ourense,100.7,Rural,
+49163,2026-12-22,Pozoantiguo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),25.0,A-11,5.0,Toro,10.5,Zamora,33.4,Zamora,33.4,Rural,
+49164,2026-12-22,Pozuelo de Tábara,Hospital Recoletas de Zamora,31.9,A-66,12.4,Zamora,33.6,Zamora,33.6,Zamora,33.6,Rural,
+49165,2026-12-22,Prado,Hospital de Benavente Complejo Asistencial de Zamora,27.7,A-6,7.6,Benavente,28.6,Arroyo de la Encomienda,59.3,Zamora,60.0,Rural,
+49166,2026-12-22,Puebla de Sanabria,Hospital Publico de Verin,54.6,A-52,2.6,Verín,53.2,Ourense,98.2,Ourense,98.2,Rural,
+49167,2026-12-22,Pueblica de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,26.9,A-66,19.2,Benavente,26.0,Zamora,50.7,Zamora,50.7,Rural,
+49168,2026-12-22,Quintanilla del Monte,Hospital de Benavente Complejo Asistencial de Zamora,29.8,A-6,6.3,Benavente,30.7,Arroyo de la Encomienda,59.3,Zamora,60.0,Rural,
+49169,2026-12-22,Quintanilla del Olmo,Hospital de Benavente Complejo Asistencial de Zamora,28.0,A-6,6.1,Benavente,29.0,Arroyo de la Encomienda,58.4,Zamora,59.1,Rural,
+49170,2026-12-22,Quintanilla de Urz,Hospital de Benavente Complejo Asistencial de Zamora,23.5,A-52,17.4,Benavente,22.7,Zamora,61.9,Zamora,61.9,Rural,
+49171,2026-12-22,Quiruelas de Vidriales,Hospital de Benavente Complejo Asistencial de Zamora,20.0,A-52,15.6,Benavente,19.1,Zamora,58.4,Zamora,58.4,Rural,
+49172,2026-12-22,Rabanales,Hospital Recoletas de Zamora,54.4,A-52,34.4,Zamora,51.5,Zamora,51.5,Zamora,51.5,Rural,
+49173,2026-12-22,Rábano de Aliste,Hospital Recoletas de Zamora,63.5,A-52,40.3,Zamora,60.6,Zamora,60.6,Zamora,60.6,Rural,
+49174,2026-12-22,Requejo,Hospital Publico de Verin,46.6,A-52,0.0,Verín,45.2,Ourense,90.2,Ourense,90.2,Rural,
+49175,2026-12-22,Revellinos,Hospital de Benavente Complejo Asistencial de Zamora,20.2,A-6,5.1,Benavente,21.2,Zamora,51.8,Zamora,51.8,Rural,
+49176,2026-12-22,Riofrío de Aliste,Hospital de Benavente Complejo Asistencial de Zamora,59.3,A-52,24.3,Benavente,58.5,Zamora,62.3,Zamora,62.3,Rural,
+49177,2026-12-22,Rionegro del Puente,Hospital de Benavente Complejo Asistencial de Zamora,40.2,A-52,3.0,Benavente,41.3,Zamora,70.0,Zamora,70.0,Rural,
+49178,2026-12-22,Roales,Hospital Recoletas de Zamora,8.4,A-11,2.5,Zamora,11.6,Zamora,11.6,Zamora,11.6,Rural,Zamora
+49179,2026-12-22,Robleda - Cervantes,Hospital Publico de Verin,58.8,A-52,5.2,Verín,57.4,Ponferrada,98.5,Ponferrada,98.5,Rural,
+49180,2026-12-22,Roelos de Sayago,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),49.9,A-66,40.2,Zamora,49.8,Zamora,49.8,Zamora,49.8,Rural,
+49181,2026-12-22,Rosinos de la Requejada,Hospital de Benavente Complejo Asistencial de Zamora,61.1,A-52,7.2,Benavente,62.2,Ponferrada,93.4,Ponferrada,93.4,Rural,
+49183,2026-12-22,Salce,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),55.0,A-66,44.6,Zamora,54.4,Zamora,54.4,Zamora,54.4,Rural,
+49184,2026-12-22,Samir de los Caños,Hospital Recoletas de Zamora,43.9,A-11,34.7,Zamora,41.0,Zamora,41.0,Zamora,41.0,Rural,
+49185,2026-12-22,San Agustín del Pozo,Hospital de Benavente Complejo Asistencial de Zamora,22.0,A-6,6.7,Benavente,22.9,Zamora,48.5,Zamora,48.5,Rural,
+49186,2026-12-22,San Cebrián de Castro,Hospital Recoletas de Zamora,24.4,A-66,4.2,Zamora,26.5,Zamora,26.5,Zamora,26.5,Rural,
+49187,2026-12-22,San Cristóbal de Entreviñas,Hospital de Benavente Complejo Asistencial de Zamora,9.3,A-6,5.6,Benavente,10.4,San Andrés del Rabanedo,56.4,Zamora,56.8,Rural,
+49188,2026-12-22,San Esteban del Molar,Hospital de Benavente Complejo Asistencial de Zamora,14.5,A-6,0.9,Benavente,15.4,Zamora,50.9,Zamora,50.9,Rural,
+49189,2026-12-22,San Justo,Hospital Publico de Verin,64.9,A-52,11.1,Verín,63.6,Ponferrada,102.0,Ponferrada,102.0,Rural,
+49190,2026-12-22,San Martín de Valderaduey,Hospital de Benavente Complejo Asistencial de Zamora,27.9,A-6,5.2,Benavente,28.8,Zamora,46.6,Zamora,46.6,Rural,
+49191,2026-12-22,San Miguel de la Ribera,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),26.4,A-66,13.5,Toro,29.4,Zamora,31.0,Zamora,31.0,Rural,
+49192,2026-12-22,San Miguel del Valle,Hospital de Benavente Complejo Asistencial de Zamora,21.4,A-6,10.8,Benavente,22.3,Zamora,58.3,Zamora,58.3,Rural,
+49193,2026-12-22,San Pedro de Ceque,Hospital de Benavente Complejo Asistencial de Zamora,34.6,A-52,8.6,Benavente,35.7,Zamora,69.9,Zamora,69.9,Rural,
+49194,2026-12-22,San Pedro de la Nave - Almendra,Hospital Recoletas de Zamora,22.6,A-11,11.6,Zamora,19.7,Zamora,19.7,Zamora,19.7,Rural,
+49197,2026-12-22,Santa Clara de Avedillo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),21.7,A-66,4.3,Zamora,26.5,Zamora,26.5,Zamora,26.5,Rural,
+49199,2026-12-22,Santa Colomba de las Monjas,Hospital de Benavente Complejo Asistencial de Zamora,11.4,A-6,11.5,Benavente,10.3,Zamora,60.4,Zamora,60.4,Rural,
+49200,2026-12-22,Santa Cristina de la Polvorosa,Hospital de Benavente Complejo Asistencial de Zamora,8.8,A-6,6.6,Benavente,8.0,Zamora,54.6,Zamora,54.6,Rural,
+49201,2026-12-22,Santa Croya de Tera,Hospital de Benavente Complejo Asistencial de Zamora,30.2,A-52,5.8,Benavente,29.4,Zamora,62.6,Zamora,62.6,Rural,
+49202,2026-12-22,Santa Eufemia del Barco,Hospital Recoletas de Zamora,37.7,A-66,16.1,Zamora,39.5,Zamora,39.5,Zamora,39.5,Rural,
+49203,2026-12-22,Santa María de la Vega,Hospital de Benavente Complejo Asistencial de Zamora,20.0,A-52,9.8,Benavente,21.1,San Andrés del Rabanedo,65.5,León,68.4,Rural,
+49204,2026-12-22,Santa María de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,30.9,A-52,15.4,Benavente,30.1,Zamora,55.7,Zamora,55.7,Rural,
+49205,2026-12-22,Santibáñez de Tera,Hospital de Benavente Complejo Asistencial de Zamora,27.6,A-52,10.2,Benavente,26.7,Zamora,61.9,Zamora,61.9,Rural,
+49206,2026-12-22,Santibáñez de Vidriales,Hospital de Benavente Complejo Asistencial de Zamora,32.2,A-52,6.7,La Bañeza,28.6,Zamora,70.3,Zamora,70.3,Rural,
+49207,2026-12-22,Santovenia,Hospital de Benavente Complejo Asistencial de Zamora,23.1,A-52,0.9,Benavente,24.0,Zamora,36.1,Zamora,36.1,Rural,
+49208,2026-12-22,San Vicente de la Cabeza,Hospital de Benavente Complejo Asistencial de Zamora,66.7,A-52,28.4,Zamora,63.3,Zamora,63.3,Zamora,63.3,Rural,
+49209,2026-12-22,San Vitero,Hospital Recoletas de Zamora,60.2,A-52,30.2,Zamora,57.0,Zamora,57.0,Zamora,57.0,Rural,
+49210,2026-12-22,Sanzoles,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),19.9,A-66,13.0,Zamora,24.5,Zamora,24.5,Zamora,24.5,Rural,
+49214,2026-12-22,Tábara,Hospital de Benavente Complejo Asistencial de Zamora,38.0,A-66,16.9,Benavente,37.2,Zamora,40.1,Zamora,40.1,Rural,
+49216,2026-12-22,Tapioles,Hospital de Benavente Complejo Asistencial de Zamora,26.2,A-6,4.5,Benavente,27.1,Zamora,52.3,Zamora,52.3,Rural,
+49219,2026-12-22,Toro,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.4,A-11,4.9,Toro,0.0,Zamora,37.7,Zamora,37.7,Intermedio,
+49220,2026-12-22,"Torre del Valle, La",Hospital de Benavente Complejo Asistencial de Zamora,12.2,A-6,3.4,Benavente,13.2,Zamora,58.9,Zamora,58.9,Rural,
+49221,2026-12-22,Torregamones,Hospital Recoletas de Zamora,42.7,A-11,33.4,Zamora,39.8,Zamora,39.8,Zamora,39.8,Rural,
+49222,2026-12-22,Torres del Carrizal,Hospital Recoletas de Zamora,15.7,A-66,8.2,Zamora,22.5,Zamora,22.5,Zamora,22.5,Rural,
+49223,2026-12-22,Trabazos,Hospital Recoletas de Zamora,63.9,A-52,45.2,Zamora,61.0,Zamora,61.0,Zamora,61.0,Rural,
+49224,2026-12-22,Trefacio,Hospital Publico de Verin,62.2,A-52,9.1,Verín,60.8,Ponferrada,99.2,Ponferrada,99.2,Rural,
+49225,2026-12-22,Uña de Quintana,Hospital de Benavente Complejo Asistencial de Zamora,44.7,A-52,14.8,La Bañeza,41.7,Zamora,80.1,León,89.6,Rural,
+49226,2026-12-22,Vadillo de la Guareña,Hospital Medina del Campo,38.2,A-62,8.4,Tordesillas,31.5,Medina del Campo,37.0,Salamanca,42.3,Rural,
+49227,2026-12-22,Valcabado,Hospital Recoletas de Zamora,6.8,A-11,1.8,Zamora,11.2,Zamora,11.2,Zamora,11.2,Rural,
+49228,2026-12-22,Valdefinjas,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),31.8,A-11,11.2,Toro,12.6,Zamora,39.0,Zamora,39.0,Rural,
+49229,2026-12-22,Valdescorriel,Hospital de Benavente Complejo Asistencial de Zamora,19.1,A-6,9.2,Benavente,20.1,Zamora,56.1,Zamora,56.1,Rural,
+49230,2026-12-22,Vallesa de la Guareña,Hospital General de La Santísima Trinidad,37.6,A-62,5.4,Peñaranda de Bracamonte,29.9,Salamanca,36.2,Salamanca,36.2,Rural,
+49231,2026-12-22,Vega de Tera,Hospital de Benavente Complejo Asistencial de Zamora,33.7,A-52,8.6,Benavente,34.8,Zamora,67.3,Zamora,67.3,Rural,
+49232,2026-12-22,Vega de Villalobos,Hospital de Benavente Complejo Asistencial de Zamora,23.1,A-6,8.0,Benavente,24.0,Zamora,60.0,Zamora,60.0,Rural,
+49233,2026-12-22,Vegalatrave,Hospital Recoletas de Zamora,44.8,A-66,31.6,Zamora,44.4,Zamora,44.4,Zamora,44.4,Rural,
+49234,2026-12-22,Venialbo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),25.2,A-66,19.1,Toro,20.3,Zamora,29.8,Zamora,29.8,Rural,
+49235,2026-12-22,Vezdemarbán,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),36.8,A-11,11.5,Toro,17.7,Zamora,45.1,Zamora,45.1,Rural,
+49236,2026-12-22,Vidayanes,Hospital de Benavente Complejo Asistencial de Zamora,19.1,A-6,3.8,Benavente,20.1,Zamora,51.8,Zamora,51.8,Rural,
+49237,2026-12-22,Videmala,Hospital Recoletas de Zamora,33.4,A-11,23.1,Zamora,30.4,Zamora,30.4,Zamora,30.4,Rural,
+49238,2026-12-22,Villabrázaro,Hospital de Benavente Complejo Asistencial de Zamora,10.9,A-52,1.0,Benavente,12.0,San Andrés del Rabanedo,55.1,León,58.0,Rural,
+49239,2026-12-22,Villabuena del Puente,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),38.9,A-11,17.8,Toro,19.2,Zamora,43.5,Zamora,43.5,Rural,
+49240,2026-12-22,Villadepera,Hospital Recoletas de Zamora,40.7,A-11,31.6,Zamora,37.8,Zamora,37.8,Zamora,37.8,Rural,
+49241,2026-12-22,Villaescusa,Hospital General de La Santísima Trinidad,39.0,A-62,7.2,Villares de la Reina,28.8,Salamanca,37.6,Salamanca,37.6,Rural,
+49242,2026-12-22,Villafáfila,Hospital de Benavente Complejo Asistencial de Zamora,26.2,A-6,10.0,Benavente,27.1,Zamora,43.1,Zamora,43.1,Rural,
+49243,2026-12-22,Villaferrueña,Hospital de Benavente Complejo Asistencial de Zamora,23.4,A-6,9.5,Benavente,24.5,San Andrés del Rabanedo,67.1,León,70.0,Rural,
+49244,2026-12-22,Villageriz,Hospital de Benavente Complejo Asistencial de Zamora,35.8,A-52,13.6,La Bañeza,29.4,San Andrés del Rabanedo,76.2,León,77.3,Rural,
+49245,2026-12-22,Villalazán,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),19.0,A-66,10.4,Toro,19.7,Zamora,23.6,Zamora,23.6,Rural,
+49246,2026-12-22,Villalba de la Lampreana,Hospital Recoletas de Zamora,31.8,A-66,14.4,Zamora,38.6,Zamora,38.6,Zamora,38.6,Rural,
+49247,2026-12-22,Villalcampo,Hospital Recoletas de Zamora,28.3,A-11,18.9,Zamora,25.3,Zamora,25.3,Zamora,25.3,Rural,
+49248,2026-12-22,Villalobos,Hospital de Benavente Complejo Asistencial de Zamora,20.5,A-6,5.3,Benavente,21.4,Zamora,57.4,Zamora,57.4,Rural,
+49249,2026-12-22,Villalonso,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),32.8,A-11,8.8,Toro,14.3,Zamora,41.1,Zamora,41.1,Rural,
+49250,2026-12-22,Villalpando,Hospital de Benavente Complejo Asistencial de Zamora,23.9,A-6,1.5,Benavente,24.8,Arroyo de la Encomienda,53.6,Zamora,54.2,Rural,
+49251,2026-12-22,Villalube,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),20.5,A-11,8.2,Toro,25.0,Zamora,28.8,Zamora,28.8,Rural,
+49252,2026-12-22,Villamayor de Campos,Hospital de Benavente Complejo Asistencial de Zamora,28.9,A-6,6.7,Benavente,29.8,Arroyo de la Encomienda,59.3,Zamora,59.9,Rural,
+49255,2026-12-22,Villamor de los Escuderos,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),33.0,A-66,9.3,Villares de la Reina,33.7,Zamora,37.8,Zamora,37.8,Rural,
+49256,2026-12-22,Villanázar,Hospital de Benavente Complejo Asistencial de Zamora,17.0,A-6,13.2,Benavente,16.2,Zamora,49.6,Zamora,49.6,Rural,
+49257,2026-12-22,Villanueva de Azoague,Hospital de Benavente Complejo Asistencial de Zamora,10.0,A-6,6.0,Benavente,9.2,Zamora,56.4,Zamora,56.4,Rural,
+49258,2026-12-22,Villanueva de Campeán,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),22.3,A-66,4.4,Zamora,27.1,Zamora,27.1,Zamora,27.1,Rural,
+49259,2026-12-22,Villanueva de las Peras,Hospital de Benavente Complejo Asistencial de Zamora,36.4,A-52,11.0,Benavente,35.6,Zamora,56.2,Zamora,56.2,Rural,
+49260,2026-12-22,Villanueva del Campo,Hospital de Benavente Complejo Asistencial de Zamora,26.5,A-6,15.0,Benavente,27.4,Arroyo de la Encomienda,67.0,Zamora,71.4,Rural,
+49261,2026-12-22,Villaralbo,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),12.3,A-66,5.0,Zamora,15.1,Zamora,15.1,Zamora,15.1,Rural,Zamora
+49262,2026-12-22,Villardeciervos,Hospital de Benavente Complejo Asistencial de Zamora,46.4,A-52,9.0,Benavente,47.5,Zamora,69.7,Zamora,69.7,Rural,
+49263,2026-12-22,Villar de Fallaves,Hospital de Benavente Complejo Asistencial de Zamora,32.4,A-6,10.5,Benavente,33.3,Arroyo de la Encomienda,62.8,Valladolid,65.9,Rural,
+49264,2026-12-22,Villar del Buey,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),47.3,A-66,40.6,Zamora,45.2,Zamora,45.2,Zamora,45.2,Rural,
+49265,2026-12-22,Villardiegua de la Ribera,Hospital Recoletas de Zamora,47.0,A-11,36.8,Zamora,44.1,Zamora,44.1,Zamora,44.1,Rural,
+49266,2026-12-22,Villárdiga,Hospital de Benavente Complejo Asistencial de Zamora,26.5,A-6,4.3,Benavente,27.4,Zamora,47.4,Zamora,47.4,Rural,
+49267,2026-12-22,Villardondiego,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),29.0,A-11,3.5,Toro,9.7,Zamora,37.3,Zamora,37.3,Rural,
+49268,2026-12-22,Villarrín de Campos,Hospital de Benavente Complejo Asistencial de Zamora,33.1,A-66,8.8,Benavente,34.0,Zamora,38.8,Zamora,38.8,Rural,
+49269,2026-12-22,Villaseco del Pan,Hospital Recoletas de Zamora,28.3,A-11,17.6,Zamora,24.0,Zamora,24.0,Zamora,24.0,Rural,
+49270,2026-12-22,Villavendimio,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),28.7,A-11,4.0,Toro,10.2,Zamora,37.0,Zamora,37.0,Rural,
+49271,2026-12-22,Villaveza del Agua,Hospital de Benavente Complejo Asistencial de Zamora,18.6,A-66,1.4,Benavente,19.5,Zamora,39.8,Zamora,39.8,Rural,
+49272,2026-12-22,Villaveza de Valverde,Hospital de Benavente Complejo Asistencial de Zamora,22.5,A-66,14.8,Benavente,21.7,Zamora,50.0,Zamora,50.0,Rural,
+49273,2026-12-22,Viñas,Hospital Recoletas de Zamora,66.1,A-52,41.5,Zamora,63.1,Zamora,63.1,Zamora,63.1,Rural,
+49275,2026-12-22,Zamora,Hospital Provincial de Zamora (Complejo Asistencial de Zamora),9.9,A-11,4.6,Zamora,0.0,Zamora,0.0,Zamora,0.0,Urbano,Zamora
+50001,2026-12-22,Abanto,Hospital Ernest Lluch Martin,33.7,A-2,27.2,Calatayud,36.7,Zamora,92.2,Zamora,92.2,Rural,
+50002,2026-12-22,Acered,Hospital Ernest Lluch Martin,24.1,A-2,20.2,Calatayud,32.2,Zamora,84.4,Zamora,84.4,Rural,
+50003,2026-12-22,Agón,Hospital Reina Sofía,23.6,AP-68,5.5,Borja,10.9,Tudela,28.7,Zamora,44.4,Rural,
+50004,2026-12-22,Aguarón,Hospital General de La Defensa En Zaragoza,36.7,A-23,7.0,La Almunia de Doña Godina,18.3,Zaragoza,43.2,Zaragoza,43.2,Rural,
+50005,2026-12-22,Aguilón,Hospital General de La Defensa En Zaragoza,40.4,A-23,20.9,María de Huerva,30.7,Zaragoza,46.8,Zaragoza,46.8,Rural,
+50006,2026-12-22,Ainzón,Hospital Reina Sofía,34.4,AP-68,12.2,Borja,4.5,Tudela,39.4,Zaragoza,51.2,Rural,
+50007,2026-12-22,Aladrén,Hospital General de La Defensa En Zaragoza,42.6,A-23,7.5,La Almunia de Doña Godina,31.0,Zaragoza,49.1,Zaragoza,49.1,Rural,
+50008,2026-12-22,Alagón,"Clínica Montpellier, Grupo Ha,  S.A.U",23.1,A-68,1.6000000000000003,Alagón,0.0,Zaragoza,24.8,Zaragoza,24.8,Intermedio,Zaragoza
+50009,2026-12-22,Alarba,Hospital Ernest Lluch Martin,19.1,A-2,16.4,Calatayud,27.2,Zaragoza,79.4,Zaragoza,79.4,Rural,
+50010,2026-12-22,Alberite de San Juan,Hospital Reina Sofía,34.6,AP-68,13.8,Borja,10.5,Zaragoza,39.6,Zaragoza,50.8,Rural,
+50011,2026-12-22,Albeta,Hospital Reina Sofía,33.0,AP-68,11.0,Borja,6.7,Zaragoza,38.1,Zaragoza,48.9,Rural,
+50012,2026-12-22,Alborge,Hospital de Alcañiz,55.2,AP-2,29.6,Caspe,35.4,Zaragoza,65.0,Zaragoza,65.0,Rural,
+50013,2026-12-22,Alcalá de Ebro,"Clínica Montpellier, Grupo Ha,  S.A.U",31.0,A-68,6.7,Alagón,12.9,Zaragoza,32.7,Zaragoza,32.7,Rural,
+50014,2026-12-22,Alcalá de Moncayo,Hospital Reina Sofía,36.3,A-15,24.3,Tarazona,16.9,Tudela,46.5,Zaragoza,66.6,Rural,
+50015,2026-12-22,Alconchel de Ariza,Hospital Ernest Lluch Martin,42.3,A-2,10.2,Calatayud,46.5,Soria,78.0,Guadalajara,90.0,Rural,
+50016,2026-12-22,Aldehuela de Liestos,Hospital Ernest Lluch Martin,45.1,A-2,36.5,Calatayud,48.1,Teruel,92.0,Zaragoza,100.3,Rural,
+50017,2026-12-22,Alfajarín,Hospital Royo Villanova,20.3,A-2,0.0,La Puebla de Alfindén,5.5,Zaragoza,20.9,Zaragoza,20.9,Rural,Zaragoza
+50018,2026-12-22,Alfamén,Hospital General de La Defensa En Zaragoza,32.2,A-23,5.7,La Almunia de Doña Godina,15.3,Zaragoza,38.7,Zaragoza,38.7,Rural,
+50019,2026-12-22,Alforque,Hospital General de La Defensa En Zaragoza,57.8,AP-2,27.5,Caspe,40.8,Zaragoza,62.7,Zaragoza,62.7,Rural,
+50020,2026-12-22,Alhama de Aragón,Hospital Ernest Lluch Martin,18.9,A-2,2.6,Calatayud,23.1,Zaragoza,77.5,Zaragoza,77.5,Rural,
+50021,2026-12-22,Almochuel,Hospital de Alcañiz,46.9,AP-2,35.0,Andorra,43.0,Zaragoza,64.4,Zaragoza,64.4,Rural,
+50022,2026-12-22,"Almolda, La",Centro Sanitario Bajo Cinca-Baix Cinca,43.2,AP-2,4.7,Caspe,39.2,Zaragoza,55.2,Zaragoza,55.2,Rural,
+50023,2026-12-22,Almonacid de la Cuba,Hospital General de La Defensa En Zaragoza,54.0,ARA-A1,32.2,María de Huerva,45.3,Zaragoza,58.9,Zaragoza,58.9,Rural,
+50024,2026-12-22,Almonacid de la Sierra,Hospital Ernest Lluch Martin,34.7,A-2,10.9,La Almunia de Doña Godina,11.7,Zaragoza,47.8,Zaragoza,47.8,Rural,
+50025,2026-12-22,"Almunia de Doña Godina, La",Hospital Ernest Lluch Martin,23.0,A-2,1.3,La Almunia de Doña Godina,0.0,Zaragoza,43.9,Zaragoza,43.9,Intermedio,
+50026,2026-12-22,Alpartir,Hospital Ernest Lluch Martin,30.6,A-2,7.6,La Almunia de Doña Godina,7.6,Zaragoza,51.5,Zaragoza,51.5,Rural,
+50027,2026-12-22,Ambel,Hospital Reina Sofía,37.2,AP-68,20.5,Borja,10.9,Tudela,46.4,Zaragoza,58.8,Rural,
+50028,2026-12-22,Anento,Hospital Ernest Lluch Martin,43.3,A-23,4.9,La Almunia de Doña Godina,45.7,Zaragoza,62.0,Zaragoza,62.0,Rural,
+50029,2026-12-22,Aniñón,Hospital Ernest Lluch Martin,18.1,A-2,13.2,Calatayud,16.7,Soria,70.8,Zaragoza,73.9,Rural,
+50030,2026-12-22,Añón de Moncayo,Hospital Reina Sofía,38.3,A-15,24.1,Tarazona,18.9,Tudela,48.4,Zaragoza,70.0,Rural,
+50031,2026-12-22,Aranda de Moncayo,Hospital Ernest Lluch Martin,44.9,A-2,32.3,Calatayud,44.5,Soria,59.7,Zaragoza,83.1,Rural,
+50032,2026-12-22,Arándiga,Hospital Ernest Lluch Martin,26.1,A-2,9.0,La Almunia de Doña Godina,18.7,Zaragoza,56.7,Zaragoza,56.7,Rural,
+50033,2026-12-22,Ardisa,Hospital Viamed Santiago,36.0,A-23,26.2,Huesca,36.7,Huesca,36.7,Huesca,36.7,Rural,
+50034,2026-12-22,Ariza,Hospital Ernest Lluch Martin,26.0,A-2,1.1,Calatayud,30.1,Soria,70.4,Zaragoza,84.5,Rural,
+50035,2026-12-22,Artieda,Hospital de Jaca Salud,43.3,A-21,8.2,Jaca,39.5,Burlada/Burlata,58.6,Pamplona/Iruña,59.2,Rural,
+50036,2026-12-22,Asín,Centro Sanitario Cinco Villas,22.2,A-68,52.4,Ejea de los Caballeros,20.4,Tudela,58.5,Huesca,74.1,Rural,
+50037,2026-12-22,Atea,Hospital Ernest Lluch Martin,30.2,A-2,25.0,Calatayud,38.3,Zaragoza,82.1,Zaragoza,82.1,Rural,
+50038,2026-12-22,Ateca,Hospital Ernest Lluch Martin,13.5,A-2,2.5,Calatayud,16.2,Zaragoza,72.0,Zaragoza,72.0,Rural,
+50039,2026-12-22,Azuara,Hospital General de La Defensa En Zaragoza,53.0,A-23,31.6,María de Huerva,42.6,Zaragoza,59.4,Zaragoza,59.4,Rural,
+50040,2026-12-22,Badules,Hospital Ernest Lluch Martin,42.9,A-23,2.9,La Almunia de Doña Godina,38.9,Zaragoza,55.1,Zaragoza,55.1,Rural,
+50041,2026-12-22,Bagüés,Hospital de Jaca Salud,40.9,A-21,29.4,Jaca,37.0,Huesca,70.2,Huesca,70.2,Rural,
+50042,2026-12-22,Balconchán,Hospital Ernest Lluch Martin,40.1,A-23,18.2,Calatayud,48.3,Zaragoza,72.5,Zaragoza,72.5,Rural,
+50043,2026-12-22,Bárboles,"Clínica Montpellier, Grupo Ha,  S.A.U",28.4,A-68,9.2,Alagón,12.5,Zaragoza,30.1,Zaragoza,30.1,Rural,
+50044,2026-12-22,Bardallur,"Clínica Montpellier, Grupo Ha,  S.A.U",30.7,A-68,10.7,Alagón,14.9,Zaragoza,32.5,Zaragoza,32.5,Rural,
+50045,2026-12-22,Belchite,Hospital General de La Defensa En Zaragoza,46.9,ARA-A1,24.3,La Puebla de Alfindén,40.2,Zaragoza,51.8,Zaragoza,51.8,Rural,
+50046,2026-12-22,Belmonte de Gracián,Hospital Ernest Lluch Martin,12.4,A-2,7.8,Calatayud,15.1,Zaragoza,67.9,Zaragoza,67.9,Rural,
+50047,2026-12-22,Berdejo,Hospital Ernest Lluch Martin,40.6,A-2,31.6,Calatayud,39.2,Soria,48.1,Zaragoza,96.5,Rural,
+50048,2026-12-22,Berrueco,Hospital Ernest Lluch Martin,57.0,A-23,18.0,Calatayud,65.2,Teruel,68.0,Zaragoza,88.7,Rural,
+50050,2026-12-22,Bijuesca,Hospital Ernest Lluch Martin,42.0,A-2,28.1,Calatayud,40.7,Soria,51.2,Zaragoza,97.9,Rural,
+50051,2026-12-22,Biota,Centro Sanitario Cinco Villas,20.7,A-68,42.7,Ejea de los Caballeros,18.9,Tudela,48.3,Zaragoza,75.8,Rural,
+50052,2026-12-22,Bisimbre,Hospital Reina Sofía,24.4,AP-68,4.7,Borja,12.3,Tudela,29.4,Zaragoza,42.9,Rural,
+50053,2026-12-22,Boquiñeni,"Clínica Montpellier, Grupo Ha,  S.A.U",36.2,A-68,7.9,Tauste,14.5,Zaragoza,38.0,Zaragoza,38.0,Rural,
+50054,2026-12-22,Bordalba,Hospital Ernest Lluch Martin,37.9,A-2,10.4,Calatayud,42.0,Soria,61.1,Zaragoza,96.4,Rural,
+50055,2026-12-22,Borja,Hospital Reina Sofía,31.9,AP-68,12.4,Borja,0.0,Tudela,36.9,Zaragoza,50.5,Rural,
+50056,2026-12-22,Botorrita,Hospital General de La Defensa En Zaragoza,17.8,A-23,2.4,María de Huerva,6.4,Zaragoza,24.2,Zaragoza,24.2,Rural,Zaragoza
+50057,2026-12-22,Brea de Aragón,Hospital Ernest Lluch Martin,29.4,A-2,16.8,La Almunia de Doña Godina,29.7,Zaragoza,67.6,Zaragoza,67.6,Rural,
+50058,2026-12-22,Bubierca,Hospital Ernest Lluch Martin,14.9,A-2,1.2,Calatayud,19.0,Zaragoza,73.4,Zaragoza,73.4,Rural,
+50059,2026-12-22,Bujaraloz,Centro Sanitario Bajo Cinca-Baix Cinca,40.0,AP-2,3.6,Caspe,30.8,Zaragoza,54.4,Zaragoza,54.4,Rural,
+50060,2026-12-22,Bulbuente,Hospital Reina Sofía,33.6,AP-68,17.8,Borja,7.4,Tudela,42.8,Zaragoza,55.2,Rural,
+50061,2026-12-22,Bureta,Hospital Reina Sofía,32.0,AP-68,10.8,Borja,7.8,Tudela,37.0,Zaragoza,48.2,Rural,
+50062,2026-12-22,"Burgo de Ebro, El",Hospital General de La Defensa En Zaragoza,18.6,A-68,2.6,La Puebla de Alfindén,19.7,Zaragoza,23.5,Zaragoza,23.5,Rural,Zaragoza
+50063,2026-12-22,"Buste, El",Hospital Reina Sofía,29.4,A-15,23.1,Borja,15.4,Tudela,39.0,Zaragoza,64.3,Rural,
+50064,2026-12-22,Cabañas de Ebro,"Clínica Montpellier, Grupo Ha,  S.A.U",26.4,AP-68,4.9,Alagón,8.3,Zaragoza,28.2,Zaragoza,28.2,Rural,
+50065,2026-12-22,Cabolafuente,Hospital Ernest Lluch Martin,39.2,A-2,13.4,Calatayud,43.4,Soria,83.6,Zaragoza,97.8,Rural,
+50066,2026-12-22,Cadrete,Hospital General de La Defensa En Zaragoza,11.2,A-23,2.5,María de Huerva,6.5,Zaragoza,17.6,Zaragoza,17.6,Intermedio,Zaragoza
+50067,2026-12-22,Calatayud,Hospital Ernest Lluch Martin,9.2,A-2,5.0,Calatayud,0.0,Zaragoza,66.8,Zaragoza,66.8,Intermedio,
+50068,2026-12-22,Calatorao,Hospital Ernest Lluch Martin,27.9,A-2,2.8,La Almunia de Doña Godina,8.1,Zaragoza,41.3,Zaragoza,41.3,Rural,
+50069,2026-12-22,Calcena,Hospital Ernest Lluch Martin,50.4,A-2,34.5,Borja,47.7,Soria,76.2,Zaragoza,84.7,Rural,
+50070,2026-12-22,Calmarza,Hospital Ernest Lluch Martin,41.2,A-2,17.3,Calatayud,44.8,Soria,95.1,Zaragoza,99.8,Rural,
+50071,2026-12-22,Campillo de Aragón,Hospital Ernest Lluch Martin,34.8,A-2,24.2,Calatayud,37.7,Zaragoza,93.3,Zaragoza,93.3,Rural,
+50072,2026-12-22,Carenas,Hospital Ernest Lluch Martin,20.3,A-2,10.6,Calatayud,23.6,Zaragoza,78.9,Zaragoza,78.9,Rural,
+50073,2026-12-22,Cariñena,Hospital General de La Defensa En Zaragoza,33.2,A-23,3.8,La Almunia de Doña Godina,17.7,Zaragoza,39.6,Zaragoza,39.6,Rural,
+50074,2026-12-22,Caspe,Hospital de Alcañiz,28.5,AP-2,32.4,Caspe,0.0,Lleida,78.0,Lleida,78.0,Intermedio,
+50075,2026-12-22,Castejón de Alarba,Hospital Ernest Lluch Martin,24.5,A-2,20.6,Calatayud,32.6,Zaragoza,84.8,Zaragoza,84.8,Rural,
+50076,2026-12-22,Castejón de las Armas,Hospital Ernest Lluch Martin,15.4,A-2,5.8,Calatayud,18.8,Zaragoza,74.0,Zaragoza,74.0,Rural,
+50077,2026-12-22,Castejón de Valdejasa,Centro Sanitario Cinco Villas,25.3,A-23,23.9,Ejea de los Caballeros,24.7,Zaragoza,38.9,Zaragoza,38.9,Rural,
+50078,2026-12-22,Castiliscar,Centro Sanitario Cinco Villas,31.0,A-21,30.8,Ejea de los Caballeros,30.4,Tudela,56.7,Pamplona/Iruña,67.3,Rural,
+50079,2026-12-22,Cervera de la Cañada,Hospital Ernest Lluch Martin,16.7,A-2,11.7,Calatayud,15.3,Soria,67.1,Zaragoza,72.5,Rural,
+50080,2026-12-22,Cerveruela,Hospital Ernest Lluch Martin,46.1,A-23,10.6,La Almunia de Doña Godina,35.3,Zaragoza,53.4,Zaragoza,53.4,Rural,
+50081,2026-12-22,Cetina,Hospital Ernest Lluch Martin,22.2,A-2,0.9,Calatayud,26.4,Soria,76.1,Zaragoza,80.8,Rural,
+50082,2026-12-22,Cimballa,Hospital Ernest Lluch Martin,37.0,A-2,29.6,Calatayud,39.9,Zaragoza,95.5,Zaragoza,95.5,Rural,
+50083,2026-12-22,Cinco Olivas,Hospital Ernest Lluch Martin,56.6,AP-2,33.5,Caspe,36.8,Zaragoza,64.2,Zaragoza,64.2,Rural,
+50084,2026-12-22,Clarés de Ribota,Hospital Ernest Lluch Martin,29.5,A-2,23.9,Calatayud,28.1,Soria,55.5,Zaragoza,85.3,Rural,
+50085,2026-12-22,Codo,Hospital General de La Defensa En Zaragoza,49.5,ARA-A1,26.9,La Puebla de Alfindén,42.7,Zaragoza,54.4,Zaragoza,54.4,Rural,
+50086,2026-12-22,Codos,Hospital Ernest Lluch Martin,29.8,A-23,14.9,La Almunia de Doña Godina,30.1,Zaragoza,55.0,Zaragoza,55.0,Rural,
+50087,2026-12-22,Contamina,Hospital Ernest Lluch Martin,18.5,A-2,0.8,Calatayud,22.6,Soria,76.6,Zaragoza,77.0,Rural,
+50088,2026-12-22,Cosuenda,Hospital Ernest Lluch Martin,37.1,A-23,11.6,La Almunia de Doña Godina,14.2,Zaragoza,47.9,Zaragoza,47.9,Rural,
+50089,2026-12-22,Cuarte de Huerva,Hospital General de La Defensa En Zaragoza,9.4,A-23,7.6,Cuarte de Huerva,0.0,Zaragoza,15.8,Zaragoza,15.8,Intermedio,Zaragoza
+50090,2026-12-22,Cubel,Hospital Ernest Lluch Martin,38.1,A-2,32.0,Calatayud,44.4,Zaragoza,89.0,Zaragoza,97.3,Rural,
+50091,2026-12-22,"Cuerlas, Las",Hospital Ernest Lluch Martin,53.9,A-23,23.9,Calatayud,61.1,Zaragoza,71.3,Zaragoza,90.9,Rural,
+50092,2026-12-22,Chiprana,Hospital de Alcañiz,30.3,AP-2,36.3,Caspe,10.5,Lleida,83.3,Lleida,83.3,Rural,
+50093,2026-12-22,Chodes,Hospital Ernest Lluch Martin,20.9,A-2,3.9,La Almunia de Doña Godina,13.5,Zaragoza,51.4,Zaragoza,51.4,Rural,
+50094,2026-12-22,Daroca,Hospital Ernest Lluch Martin,34.9,A-23,13.4,Calatayud,43.1,Zaragoza,67.3,Zaragoza,67.3,Rural,
+50095,2026-12-22,Ejea de los Caballeros,Centro Sanitario Cinco Villas,2.7,A-68,34.2,Ejea de los Caballeros,0.0,Tudela,43.4,Zaragoza,61.3,Intermedio,
+50096,2026-12-22,Embid de Ariza,Hospital Ernest Lluch Martin,29.6,A-2,7.8,Calatayud,33.8,Soria,63.0,Zaragoza,88.2,Rural,
+50098,2026-12-22,Encinacorba,Hospital General de La Defensa En Zaragoza,40.7,A-23,6.8,La Almunia de Doña Godina,27.6,Zaragoza,47.1,Zaragoza,47.1,Rural,
+50099,2026-12-22,Épila,"Clínica Montpellier, Grupo Ha,  S.A.U",36.1,A-2,9.0,La Almunia de Doña Godina,19.1,Zaragoza,40.4,Zaragoza,40.4,Rural,
+50100,2026-12-22,Erla,Centro Sanitario Cinco Villas,17.7,A-23,26.5,Ejea de los Caballeros,18.4,Huesca,49.5,Huesca,49.5,Rural,
+50101,2026-12-22,Escatrón,Hospital de Alcañiz,45.4,AP-2,33.1,Caspe,25.6,Zaragoza,72.4,Zaragoza,72.4,Rural,
+50102,2026-12-22,Fabara,Hospital de Alcañiz,48.5,AP-2,43.2,Caspe,26.7,Tortosa,70.1,Lleida,73.5,Rural,
+50104,2026-12-22,Farlete,Hospital Royo Villanova,36.6,A-2,24.5,La Puebla de Alfindén,33.0,Zaragoza,37.2,Zaragoza,37.2,Rural,Zaragoza
+50105,2026-12-22,Fayón,Centro Sanitario Bajo Cinca-Baix Cinca,40.4,AP-2,31.9,Caspe,41.6,Lleida,63.4,Lleida,63.4,Rural,
+50106,2026-12-22,"Fayos, Los",Hospital Reina Sofía,26.0,A-15,8.8,Tarazona,6.6,Tudela,36.2,Zaragoza,74.9,Rural,
+50107,2026-12-22,Figueruelas,"Clínica Montpellier, Grupo Ha,  S.A.U",25.3,A-68,3.5,Alagón,9.0,Zaragoza,27.1,Zaragoza,27.1,Rural,Zaragoza
+50108,2026-12-22,Fombuena,Hospital Ernest Lluch Martin,49.0,A-23,9.1,La Almunia de Doña Godina,44.4,Zaragoza,60.7,Zaragoza,60.7,Rural,
+50109,2026-12-22,"Frago, El",Centro Sanitario Cinco Villas,35.5,A-23,41.8,Ejea de los Caballeros,36.2,Huesca,64.1,Huesca,64.1,Rural,
+50110,2026-12-22,"Frasno, El",Hospital Ernest Lluch Martin,13.7,A-2,0.6,La Almunia de Doña Godina,13.0,Zaragoza,50.9,Zaragoza,50.9,Rural,
+50111,2026-12-22,Fréscano,Hospital Reina Sofía,21.2,A-68,5.1,Borja,10.5,Tudela,26.2,Zaragoza,46.1,Rural,
+50113,2026-12-22,Fuendejalón,Hospital Reina Sofía,34.8,AP-68,13.1,Borja,13.7,Tudela,39.8,Zaragoza,46.1,Rural,
+50114,2026-12-22,Fuendetodos,Hospital General de La Defensa En Zaragoza,40.8,A-23,20.4,María de Huerva,29.5,Zaragoza,47.2,Zaragoza,47.2,Rural,
+50115,2026-12-22,Fuentes de Ebro,Hospital General de La Defensa En Zaragoza,27.0,ARA-A1,6.4,La Puebla de Alfindén,21.9,Zaragoza,31.8,Zaragoza,31.8,Rural,Zaragoza
+50116,2026-12-22,Fuentes de Jiloca,Hospital Ernest Lluch Martin,16.7,A-2,15.6,Calatayud,24.8,Zaragoza,77.0,Zaragoza,77.0,Rural,
+50117,2026-12-22,Gallocanta,Hospital Ernest Lluch Martin,52.7,A-23,21.2,Calatayud,60.8,Zaragoza,71.2,Zaragoza,85.1,Rural,
+50118,2026-12-22,Gallur,Hospital Reina Sofía,32.2,A-68,5.2,Tauste,9.7,Tudela,37.2,Zaragoza,40.1,Rural,
+50119,2026-12-22,Gelsa,Hospital General de La Defensa En Zaragoza,44.9,AP-2,19.1,La Puebla de Alfindén,39.9,Zaragoza,49.8,Zaragoza,49.8,Rural,
+50120,2026-12-22,Godojos,Hospital Ernest Lluch Martin,25.7,A-2,8.5,Calatayud,29.8,Zaragoza,84.2,Zaragoza,84.2,Rural,
+50121,2026-12-22,Gotor,Hospital Ernest Lluch Martin,31.5,A-2,18.4,La Almunia de Doña Godina,31.8,Zaragoza,69.7,Zaragoza,69.7,Rural,
+50122,2026-12-22,Grisel,Hospital Reina Sofía,25.0,A-15,14.4,Tarazona,5.6,Tudela,35.2,Zaragoza,69.7,Rural,
+50123,2026-12-22,Grisén,"Clínica Montpellier, Grupo Ha,  S.A.U",24.8,A-68,7.4,Alagón,9.2,Zaragoza,26.6,Zaragoza,26.6,Rural,
+50124,2026-12-22,Herrera de los Navarros,Hospital General de La Defensa En Zaragoza,51.4,A-23,21.6,María de Huerva,41.7,Zaragoza,57.9,Zaragoza,57.9,Rural,
+50125,2026-12-22,Ibdes,Hospital Ernest Lluch Martin,28.9,A-2,15.2,Calatayud,31.9,Zaragoza,87.5,Zaragoza,87.5,Rural,
+50126,2026-12-22,Illueca,Hospital Ernest Lluch Martin,30.6,A-2,17.8,La Almunia de Doña Godina,30.9,Zaragoza,68.8,Zaragoza,68.8,Rural,
+50128,2026-12-22,Isuerre,Clínica Universidad de Navarra,62.5,A-21,27.4,Noáin (Valle de Elorz)/Noain (Elortzibar),49.6,Burlada/Burlata,64.6,Pamplona/Iruña,65.2,Rural,
+50129,2026-12-22,Jaraba,Hospital Ernest Lluch Martin,34.4,A-2,14.7,Calatayud,37.3,Soria,91.9,Zaragoza,92.9,Rural,
+50130,2026-12-22,Jarque de Moncayo,Hospital Ernest Lluch Martin,33.6,A-2,20.5,La Almunia de Doña Godina,33.8,Soria,68.8,Zaragoza,71.8,Rural,
+50131,2026-12-22,Jaulín,Hospital General de La Defensa En Zaragoza,25.0,A-23,8.5,María de Huerva,13.7,Zaragoza,31.4,Zaragoza,31.4,Rural,
+50132,2026-12-22,"Joyosa, La","Clínica Montpellier, Grupo Ha,  S.A.U",19.3,A-68,3.5,Alagón,7.4,Zaragoza,21.1,Zaragoza,21.1,Rural,Zaragoza
+50133,2026-12-22,Lagata,Hospital General de La Defensa En Zaragoza,55.3,ARA-A1,33.4,Andorra,47.5,Zaragoza,60.2,Zaragoza,60.2,Rural,
+50134,2026-12-22,Langa del Castillo,Hospital Ernest Lluch Martin,32.2,A-23,11.8,Calatayud,34.9,Zaragoza,63.9,Zaragoza,63.9,Rural,
+50135,2026-12-22,Layana,Centro Sanitario Cinco Villas,23.5,AP-15,42.2,Ejea de los Caballeros,23.0,Tudela,49.3,Zaragoza,77.8,Rural,
+50136,2026-12-22,Lécera,Hospital General de La Defensa En Zaragoza,55.4,ARA-A1,33.8,Andorra,37.0,Zaragoza,60.3,Zaragoza,60.3,Rural,
+50137,2026-12-22,Leciñena,Hospital Royo Villanova,32.9,A-23,18.5,Zuera,20.6,Zaragoza,33.5,Zaragoza,33.5,Rural,Zaragoza
+50138,2026-12-22,Lechón,Hospital Ernest Lluch Martin,41.0,A-23,0.4,La Almunia de Doña Godina,39.6,Zaragoza,55.9,Zaragoza,55.9,Rural,
+50139,2026-12-22,Letux,Hospital General de La Defensa En Zaragoza,53.7,ARA-A1,32.3,Andorra,47.7,Zaragoza,58.6,Zaragoza,58.6,Rural,
+50140,2026-12-22,Litago,Hospital Reina Sofía,36.4,A-15,19.3,Tarazona,17.0,Tudela,46.5,Zaragoza,69.0,Rural,
+50141,2026-12-22,Lituénigo,Hospital Reina Sofía,34.3,A-15,17.5,Tarazona,14.9,Tudela,44.5,Zaragoza,72.3,Rural,
+50142,2026-12-22,Lobera de Onsella,Clínica Universidad de Navarra,66.7,A-21,30.3,Noáin (Valle de Elorz)/Noain (Elortzibar),53.9,Burlada/Burlata,68.9,Pamplona/Iruña,69.5,Rural,
+50143,2026-12-22,Longares,Hospital General de La Defensa En Zaragoza,27.3,A-23,1.7,María de Huerva,18.1,Zaragoza,33.7,Zaragoza,33.7,Rural,
+50144,2026-12-22,Longás,Centro Sanitario Cinco Villas,74.3,A-21,36.4,Noáin (Valle de Elorz)/Noain (Elortzibar),61.2,Burlada/Burlata,76.2,Pamplona/Iruña,76.8,Rural,
+50146,2026-12-22,Lucena de Jalón,Hospital Ernest Lluch Martin,30.5,A-2,5.5,La Almunia de Doña Godina,12.4,Zaragoza,40.8,Zaragoza,40.8,Rural,
+50147,2026-12-22,Luceni,"Clínica Montpellier, Grupo Ha,  S.A.U",32.9,A-68,5.0,Alagón,17.2,Zaragoza,34.7,Zaragoza,34.7,Rural,
+50148,2026-12-22,Luesia,Centro Sanitario Cinco Villas,30.7,A-21,46.2,Ejea de los Caballeros,28.9,Huesca,65.0,Huesca,65.0,Rural,
+50149,2026-12-22,Luesma,Hospital Ernest Lluch Martin,54.5,A-23,14.2,María de Huerva,49.1,Zaragoza,65.3,Zaragoza,65.3,Rural,
+50150,2026-12-22,Lumpiaque,"Clínica Montpellier, Grupo Ha,  S.A.U",39.5,A-2,12.5,La Almunia de Doña Godina,21.9,Zaragoza,41.3,Zaragoza,41.3,Rural,
+50152,2026-12-22,Maella,Hospital de Alcañiz,40.2,AP-2,49.6,Caspe,20.8,Tortosa,61.2,Lleida,79.5,Rural,
+50153,2026-12-22,Magallón,Hospital Reina Sofía,26.8,AP-68,6.1,Borja,8.5,Tudela,31.9,Zaragoza,44.1,Rural,
+50154,2026-12-22,Mainar,Hospital Ernest Lluch Martin,37.3,A-23,3.1,La Almunia de Doña Godina,35.6,Zaragoza,53.7,Zaragoza,53.7,Rural,
+50155,2026-12-22,Malanquilla,Hospital Ernest Lluch Martin,34.7,A-2,38.4,Calatayud,33.3,Soria,53.4,Zaragoza,90.6,Rural,
+50156,2026-12-22,Maleján,Hospital Reina Sofía,34.4,AP-68,14.0,Borja,3.9,Tudela,39.4,Zaragoza,51.8,Rural,
+50157,2026-12-22,Malón,Hospital Reina Sofía,13.2,A-68,10.9,Tarazona,10.4,Tudela,22.8,Zaragoza,67.0,Rural,
+50159,2026-12-22,Maluenda,Hospital Ernest Lluch Martin,7.5,A-2,6.0,Calatayud,15.6,Zaragoza,67.8,Zaragoza,67.8,Rural,
+50160,2026-12-22,Mallén,Hospital Reina Sofía,19.4,A-68,3.2,Borja,16.4,Tudela,24.4,Zaragoza,43.2,Rural,
+50161,2026-12-22,Manchones,Hospital Ernest Lluch Martin,29.4,A-23,19.5,Calatayud,37.6,Zaragoza,73.8,Zaragoza,73.8,Rural,
+50162,2026-12-22,Mara,Hospital Ernest Lluch Martin,15.8,A-2,10.9,Calatayud,18.4,Zaragoza,68.9,Zaragoza,68.9,Rural,
+50163,2026-12-22,María de Huerva,Hospital General de La Defensa En Zaragoza,14.2,A-23,3.5,María de Huerva,0.0,Zaragoza,20.6,Zaragoza,20.6,Intermedio,Zaragoza
+50164,2026-12-22,Mediana de Aragón,Hospital General de La Defensa En Zaragoza,30.4,ARA-A1,8.6,La Puebla de Alfindén,23.7,Zaragoza,35.3,Zaragoza,35.3,Rural,
+50165,2026-12-22,Mequinenza,Centro Sanitario Bajo Cinca-Baix Cinca,19.6,AP-2,12.9,Fraga,21.3,Lleida,42.6,Lleida,42.6,Rural,
+50166,2026-12-22,Mesones de Isuela,Hospital Ernest Lluch Martin,31.8,A-2,12.5,La Almunia de Doña Godina,24.4,Zaragoza,62.3,Zaragoza,62.3,Rural,
+50167,2026-12-22,Mezalocha,Hospital General de La Defensa En Zaragoza,26.4,A-23,6.6,María de Huerva,16.7,Zaragoza,32.8,Zaragoza,32.8,Rural,
+50168,2026-12-22,Mianos,Hospital de Jaca Salud,45.8,A-21,10.2,Jaca,42.0,Burlada/Burlata,61.1,Pamplona/Iruña,61.7,Rural,
+50169,2026-12-22,Miedes de Aragón,Hospital Ernest Lluch Martin,20.0,A-2,14.5,Calatayud,22.7,Zaragoza,66.0,Zaragoza,66.0,Rural,
+50170,2026-12-22,Monegrillo,Hospital Royo Villanova,44.3,AP-2,20.8,La Puebla de Alfindén,37.9,Zaragoza,44.9,Zaragoza,44.9,Rural,
+50171,2026-12-22,Moneva,Hospital de Alcañiz,69.2,A-23,41.8,Andorra,51.1,Zaragoza,75.6,Zaragoza,75.6,Rural,
+50172,2026-12-22,Monreal de Ariza,Hospital Ernest Lluch Martin,31.9,A-2,2.7,Calatayud,36.1,Soria,67.6,Guadalajara,86.3,Rural,
+50173,2026-12-22,Monterde,Hospital Ernest Lluch Martin,25.8,A-2,21.0,Calatayud,28.7,Zaragoza,84.3,Zaragoza,84.3,Rural,
+50174,2026-12-22,Montón,Hospital Ernest Lluch Martin,17.9,A-2,16.6,Calatayud,26.1,Zaragoza,73.2,Zaragoza,73.2,Rural,
+50175,2026-12-22,Morata de Jalón,Hospital Ernest Lluch Martin,18.8,A-2,2.0,La Almunia de Doña Godina,11.4,Zaragoza,49.3,Zaragoza,49.3,Rural,
+50176,2026-12-22,Morata de Jiloca,Hospital Ernest Lluch Martin,12.9,A-2,11.1,Calatayud,21.1,Zaragoza,73.2,Zaragoza,73.2,Rural,
+50177,2026-12-22,Morés,Hospital Ernest Lluch Martin,22.1,A-2,8.8,La Almunia de Doña Godina,22.4,Zaragoza,60.4,Zaragoza,60.4,Rural,
+50178,2026-12-22,Moros,Hospital Ernest Lluch Martin,24.0,A-2,11.1,Calatayud,26.1,Soria,72.9,Zaragoza,82.5,Rural,
+50179,2026-12-22,Moyuela,Hospital General de La Defensa En Zaragoza,70.7,A-23,34.1,Andorra,53.4,Zaragoza,77.1,Zaragoza,77.1,Rural,
+50180,2026-12-22,Mozota,Hospital General de La Defensa En Zaragoza,20.1,A-23,3.4,María de Huerva,8.7,Zaragoza,26.5,Zaragoza,26.5,Rural,Zaragoza
+50181,2026-12-22,Muel,Hospital General de La Defensa En Zaragoza,20.5,A-23,0.8,María de Huerva,10.8,Zaragoza,26.9,Zaragoza,26.9,Rural,Zaragoza
+50182,2026-12-22,"Muela, La",Hospital General de La Defensa En Zaragoza,23.2,A-2,2.2,La Muela,0.0,Zaragoza,26.4,Zaragoza,26.4,Rural,Zaragoza
+50183,2026-12-22,Munébrega,Hospital Ernest Lluch Martin,12.0,A-2,8.9,Calatayud,15.0,Zaragoza,70.6,Zaragoza,70.6,Rural,
+50184,2026-12-22,Murero,Hospital Ernest Lluch Martin,27.4,A-23,20.7,Calatayud,35.5,Zaragoza,73.2,Zaragoza,73.2,Rural,
+50185,2026-12-22,Murillo de Gállego,Hospital Viamed Santiago,34.1,A-23,30.6,Huesca,34.9,Huesca,34.9,Huesca,34.9,Rural,
+50186,2026-12-22,Navardún,Clínica Universidad de Navarra,54.2,A-21,20.7,Noáin (Valle de Elorz)/Noain (Elortzibar),41.4,Burlada/Burlata,56.4,Pamplona/Iruña,57.0,Rural,
+50187,2026-12-22,Nigüella,Hospital Ernest Lluch Martin,29.6,A-2,11.4,La Almunia de Doña Godina,22.2,Zaragoza,60.2,Zaragoza,60.2,Rural,
+50188,2026-12-22,Nombrevilla,Hospital Ernest Lluch Martin,33.6,A-23,5.7,Calatayud,41.8,Zaragoza,59.8,Zaragoza,59.8,Rural,
+50189,2026-12-22,Nonaspe,Centro Sanitario Bajo Cinca-Baix Cinca,49.5,AP-2,41.1,Caspe,35.4,Tortosa,66.3,Lleida,72.6,Rural,
+50190,2026-12-22,Novallas,Hospital Reina Sofía,14.3,AP-68,12.9,Tarazona,6.8,Tudela,24.5,Zaragoza,69.5,Rural,
+50191,2026-12-22,Novillas,Hospital Reina Sofía,22.1,A-68,5.8,Tauste,17.2,Tudela,27.1,Zaragoza,46.9,Rural,
+50192,2026-12-22,Nuévalos,Hospital Ernest Lluch Martin,21.1,A-2,15.5,Calatayud,24.1,Zaragoza,79.7,Zaragoza,79.7,Rural,
+50193,2026-12-22,Nuez de Ebro,Hospital Royo Villanova,21.6,AP-2,2.5,La Puebla de Alfindén,9.6,Zaragoza,22.2,Zaragoza,22.2,Rural,Zaragoza
+50194,2026-12-22,Olvés,Hospital Ernest Lluch Martin,14.5,A-2,11.6,Calatayud,22.7,Zaragoza,74.9,Zaragoza,74.9,Rural,
+50195,2026-12-22,Orcajo,Hospital Ernest Lluch Martin,44.0,A-23,20.9,Calatayud,52.1,Zaragoza,76.4,Zaragoza,76.4,Rural,
+50196,2026-12-22,Orera,Hospital Ernest Lluch Martin,19.7,A-2,13.9,Calatayud,22.4,Zaragoza,72.8,Zaragoza,72.8,Rural,
+50197,2026-12-22,Orés,Centro Sanitario Cinco Villas,28.5,A-68,57.6,Ejea de los Caballeros,26.8,Tudela,64.8,Huesca,80.4,Rural,
+50198,2026-12-22,Oseja,Hospital Ernest Lluch Martin,41.7,A-2,27.8,La Almunia de Doña Godina,42.0,Soria,69.7,Zaragoza,79.9,Rural,
+50199,2026-12-22,Osera de Ebro,Hospital General de La Defensa En Zaragoza,33.9,ARA-A1,8.2,La Puebla de Alfindén,17.9,Zaragoza,30.6,Zaragoza,30.6,Rural,Zaragoza
+50200,2026-12-22,Paniza,Hospital General de La Defensa En Zaragoza,35.2,A-23,1.5,La Almunia de Doña Godina,23.5,Zaragoza,41.6,Zaragoza,41.6,Rural,
+50201,2026-12-22,Paracuellos de Jiloca,Hospital Ernest Lluch Martin,4.1,A-2,2.6,Calatayud,12.2,Zaragoza,64.4,Zaragoza,64.4,Rural,
+50202,2026-12-22,Paracuellos de la Ribera,Hospital Ernest Lluch Martin,23.1,A-2,9.6,La Almunia de Doña Godina,23.4,Zaragoza,61.3,Zaragoza,61.3,Rural,
+50203,2026-12-22,Pastriz,Hospital General de La Defensa En Zaragoza,21.4,Z-40,7.0,La Puebla de Alfindén,6.7,Zaragoza,21.8,Zaragoza,21.8,Rural,Zaragoza
+50204,2026-12-22,Pedrola,"Clínica Montpellier, Grupo Ha,  S.A.U",29.4,A-68,4.0,Alagón,13.6,Zaragoza,31.1,Zaragoza,31.1,Rural,Zaragoza
+50205,2026-12-22,"Pedrosas, Las",Hospital Universitario San Jorge,35.3,A-23,16.7,Zuera,18.5,Huesca,38.5,Huesca,38.5,Rural,
+50206,2026-12-22,Perdiguera,Hospital Royo Villanova,28.3,A-2,16.6,Zuera,24.7,Zaragoza,28.9,Zaragoza,28.9,Rural,Zaragoza
+50207,2026-12-22,Piedratajada,Centro Sanitario Cinco Villas,35.2,A-23,23.0,Zuera,31.1,Huesca,44.3,Huesca,44.3,Rural,
+50208,2026-12-22,Pina de Ebro,Hospital General de La Defensa En Zaragoza,37.4,AP-2,9.4,La Puebla de Alfindén,30.2,Zaragoza,42.3,Zaragoza,42.3,Rural,Zaragoza
+50209,2026-12-22,Pinseque,"Clínica Montpellier, Grupo Ha,  S.A.U",21.5,A-68,8.9,Alagón,8.3,Zaragoza,23.3,Zaragoza,23.3,Rural,Zaragoza
+50210,2026-12-22,"Pintanos, Los",Hospital de Jaca Salud,50.3,A-21,30.4,Jaca,46.4,Burlada/Burlata,72.5,Pamplona/Iruña,73.1,Rural,
+50211,2026-12-22,Plasencia de Jalón,"Clínica Montpellier, Grupo Ha,  S.A.U",32.4,A-68,12.6,Alagón,16.5,Zaragoza,34.1,Zaragoza,34.1,Rural,
+50212,2026-12-22,Pleitas,"Clínica Montpellier, Grupo Ha,  S.A.U",28.0,A-68,8.2,Alagón,12.1,Zaragoza,29.7,Zaragoza,29.7,Rural,Zaragoza
+50213,2026-12-22,Plenas,Hospital General de La Defensa En Zaragoza,74.8,A-23,30.3,Andorra,58.8,Zaragoza,81.2,Zaragoza,81.2,Rural,
+50214,2026-12-22,Pomer,Hospital Ernest Lluch Martin,48.1,A-15,30.9,Calatayud,46.7,Soria,60.3,Zaragoza,95.8,Rural,
+50215,2026-12-22,Pozuel de Ariza,Hospital Ernest Lluch Martin,36.9,A-2,7.6,Almazán,34.0,Soria,59.7,Guadalajara,90.7,Rural,
+50216,2026-12-22,Pozuelo de Aragón,Hospital Reina Sofía,35.1,AP-68,13.7,Borja,14.0,Tudela,40.1,Zaragoza,41.8,Rural,
+50217,2026-12-22,Pradilla de Ebro,Centro Sanitario Cinco Villas,33.7,A-68,10.0,Tauste,10.5,Tudela,39.2,Zaragoza,41.8,Rural,
+50218,2026-12-22,Puebla de Albortón,Hospital General de La Defensa En Zaragoza,48.8,A-68,30.0,María de Huerva,47.8,Zaragoza,53.9,Zaragoza,53.9,Rural,Zaragoza
+50219,2026-12-22,"Puebla de Alfindén, La",Hospital General de La Defensa En Zaragoza,20.8,A-2,5.2,La Puebla de Alfindén,0.0,Zaragoza,21.1,Zaragoza,21.1,Intermedio,Zaragoza
+50220,2026-12-22,Puendeluna,Hospital Viamed Santiago,37.5,A-23,27.5,Zuera,38.2,Huesca,38.2,Huesca,38.2,Rural,
+50221,2026-12-22,Purujosa,Hospital Ernest Lluch Martin,54.9,A-15,36.1,Borja,53.3,Soria,70.1,Zaragoza,90.4,Rural,
+50222,2026-12-22,Quinto,Hospital General de La Defensa En Zaragoza,39.6,AP-2,16.5,La Puebla de Alfindén,34.6,Zaragoza,44.5,Zaragoza,44.5,Rural,
+50223,2026-12-22,Remolinos,"Clínica Montpellier, Grupo Ha,  S.A.U",29.0,AP-68,7.8,Alagón,10.9,Zaragoza,30.7,Zaragoza,30.7,Rural,
+50224,2026-12-22,Retascón,Hospital Ernest Lluch Martin,30.4,A-23,10.0,Calatayud,38.6,Zaragoza,61.3,Zaragoza,61.3,Rural,
+50225,2026-12-22,Ricla,Hospital Ernest Lluch Martin,26.0,A-2,4.1,La Almunia de Doña Godina,6.2,Zaragoza,45.7,Zaragoza,45.7,Rural,
+50227,2026-12-22,Romanos,Hospital Ernest Lluch Martin,41.5,A-23,1.7,La Almunia de Doña Godina,38.9,Zaragoza,55.1,Zaragoza,55.1,Rural,
+50228,2026-12-22,Rueda de Jalón,"Clínica Montpellier, Grupo Ha,  S.A.U",40.8,A-2,12.5,Alagón,23.5,Zaragoza,41.1,Zaragoza,41.1,Rural,
+50229,2026-12-22,Ruesca,Hospital Ernest Lluch Martin,19.2,A-2,13.7,Calatayud,21.9,Zaragoza,72.4,Zaragoza,72.4,Rural,
+50230,2026-12-22,Sádaba,Centro Sanitario Cinco Villas,20.8,AP-15,39.2,Ejea de los Caballeros,20.2,Tudela,46.6,Zaragoza,75.1,Rural,
+50231,2026-12-22,Salillas de Jalón,Hospital Ernest Lluch Martin,33.5,A-2,7.5,La Almunia de Doña Godina,15.5,Zaragoza,42.7,Zaragoza,42.7,Rural,
+50232,2026-12-22,Salvatierra de Esca,Hospital de Jaca Salud,48.7,A-21,13.5,Noáin (Valle de Elorz)/Noain (Elortzibar),44.5,Burlada/Burlata,59.5,Pamplona/Iruña,60.1,Rural,
+50233,2026-12-22,Samper del Salz,Hospital General de La Defensa En Zaragoza,57.8,ARA-A1,35.9,Andorra,50.1,Zaragoza,62.7,Zaragoza,62.7,Rural,
+50234,2026-12-22,San Martín de la Virgen de Moncayo,Hospital Reina Sofía,30.6,A-15,14.9,Tarazona,11.2,Tudela,40.7,Zaragoza,75.4,Rural,
+50235,2026-12-22,San Mateo de Gállego,Hospital Royo Villanova,24.3,A-23,6.9,Zuera,9.1,Zaragoza,27.4,Zaragoza,27.4,Rural,Zaragoza
+50236,2026-12-22,Santa Cruz de Grío,Hospital Ernest Lluch Martin,23.4,A-2,9.9,La Almunia de Doña Godina,20.1,Zaragoza,59.8,Zaragoza,59.8,Rural,
+50237,2026-12-22,Santa Cruz de Moncayo,Hospital Reina Sofía,24.4,A-15,12.3,Tarazona,5.0,Tudela,34.5,Zaragoza,73.2,Rural,
+50238,2026-12-22,Santa Eulalia de Gállego,Hospital Viamed Santiago,32.4,A-23,29.4,Huesca,33.1,Huesca,33.1,Huesca,33.1,Rural,
+50239,2026-12-22,Santed,Hospital Ernest Lluch Martin,47.9,A-23,26.2,Calatayud,56.1,Teruel,77.3,Zaragoza,80.3,Rural,
+50240,2026-12-22,Sástago,Hospital de Alcañiz,51.8,AP-2,28.7,Caspe,32.0,Zaragoza,62.5,Zaragoza,62.5,Rural,
+50241,2026-12-22,Sabiñán,Hospital Ernest Lluch Martin,20.2,A-2,7.0,La Almunia de Doña Godina,20.5,Zaragoza,58.4,Zaragoza,58.4,Rural,
+50242,2026-12-22,Sediles,Hospital Ernest Lluch Martin,13.2,A-2,7.8,Calatayud,15.9,Zaragoza,68.7,Zaragoza,68.7,Rural,
+50243,2026-12-22,Sestrica,Hospital Ernest Lluch Martin,25.1,A-2,11.9,La Almunia de Doña Godina,25.4,Zaragoza,63.3,Zaragoza,63.3,Rural,
+50244,2026-12-22,Sierra de Luna,Hospital Universitario San Jorge,38.6,A-23,19.2,Zuera,21.8,Huesca,41.8,Huesca,41.8,Rural,
+50245,2026-12-22,Sigüés,Hospital de Jaca Salud,44.2,A-21,9.2,Noáin (Valle de Elorz)/Noain (Elortzibar),40.0,Burlada/Burlata,55.0,Pamplona/Iruña,55.6,Rural,
+50246,2026-12-22,Sisamón,Hospital Ernest Lluch Martin,38.7,A-2,15.6,Calatayud,42.8,Soria,90.1,Zaragoza,97.2,Rural,
+50247,2026-12-22,Sobradiel,Hospital Nuestra Señora de Gracia,19.6,A-68,3.1,Alagón,9.3,Zaragoza,21.5,Zaragoza,21.5,Intermedio,Zaragoza
+50248,2026-12-22,Sos del Rey Católico,Centro Sanitario Cinco Villas,46.9,A-21,16.1,Noáin (Valle de Elorz)/Noain (Elortzibar),37.4,Burlada/Burlata,52.4,Pamplona/Iruña,53.0,Rural,
+50249,2026-12-22,Tabuenca,Hospital Ernest Lluch Martin,53.2,AP-68,23.2,Borja,18.6,Tudela,49.5,Zaragoza,55.6,Rural,
+50250,2026-12-22,Talamantes,Hospital Reina Sofía,51.2,AP-68,31.4,Borja,25.0,Tudela,60.5,Zaragoza,72.9,Rural,
+50251,2026-12-22,Tarazona,Hospital Reina Sofía,19.4,A-15,10.3,Tarazona,0.0,Tudela,29.6,Zaragoza,69.0,Intermedio,
+50252,2026-12-22,Tauste,Centro Sanitario Cinco Villas,26.8,A-68,12.3,Tauste,0.0,Tudela,35.4,Zaragoza,43.2,Intermedio,
+50253,2026-12-22,Terrer,Hospital Ernest Lluch Martin,8.8,A-2,1.2,Calatayud,9.0,Zaragoza,67.3,Zaragoza,67.3,Rural,
+50254,2026-12-22,Tierga,Hospital Ernest Lluch Martin,39.4,A-2,20.5,Borja,31.6,Tudela,62.5,Zaragoza,68.6,Rural,
+50255,2026-12-22,Tobed,Hospital Ernest Lluch Martin,29.0,A-2,15.0,La Almunia de Doña Godina,25.8,Zaragoza,60.0,Zaragoza,60.0,Rural,
+50256,2026-12-22,Torralba de los Frailes,Hospital Ernest Lluch Martin,46.8,A-2,36.4,Calatayud,53.4,Teruel,87.5,Zaragoza,95.9,Rural,
+50257,2026-12-22,Torralba de Ribota,Hospital Ernest Lluch Martin,13.2,A-2,8.7,Calatayud,11.8,Zaragoza,69.0,Zaragoza,69.0,Rural,
+50258,2026-12-22,Torralbilla,Hospital Ernest Lluch Martin,36.3,A-23,7.4,Calatayud,39.0,Zaragoza,57.9,Zaragoza,57.9,Rural,
+50259,2026-12-22,Torrehermosa,Hospital Ernest Lluch Martin,37.8,A-2,6.6,Calatayud,42.0,Soria,73.5,Guadalajara,85.5,Rural,
+50260,2026-12-22,Torrelapaja,Hospital Ernest Lluch Martin,37.2,A-2,32.9,Calatayud,35.8,Soria,44.7,Zaragoza,93.0,Rural,
+50261,2026-12-22,Torrellas,Hospital Reina Sofía,23.9,A-15,6.8,Tarazona,4.5,Tudela,34.0,Zaragoza,72.7,Rural,
+50262,2026-12-22,Torres de Berrellén,"Clínica Montpellier, Grupo Ha,  S.A.U",20.3,A-68,4.9,Alagón,9.2,Zaragoza,22.1,Zaragoza,22.1,Rural,Zaragoza
+50263,2026-12-22,Torrijo de la Cañada,Hospital Ernest Lluch Martin,32.3,A-2,18.6,Calatayud,30.9,Soria,60.9,Zaragoza,88.1,Rural,
+50264,2026-12-22,Tosos,Hospital General de La Defensa En Zaragoza,39.1,A-23,15.9,María de Huerva,29.4,Zaragoza,45.6,Zaragoza,45.6,Rural,
+50265,2026-12-22,Trasmoz,Hospital Reina Sofía,34.5,A-15,17.8,Tarazona,15.0,Tudela,44.6,Zaragoza,66.2,Rural,
+50266,2026-12-22,Trasobares,Hospital Ernest Lluch Martin,45.8,A-2,25.7,Borja,37.4,Tudela,68.3,Zaragoza,74.5,Rural,
+50267,2026-12-22,Uncastillo,Centro Sanitario Cinco Villas,34.5,A-21,34.4,Ejea de los Caballeros,33.9,Tudela,60.3,Huesca,75.0,Rural,
+50268,2026-12-22,Undués de Lerda,Clínica Universidad de Navarra,58.6,A-21,23.4,Noáin (Valle de Elorz)/Noain (Elortzibar),45.7,Tudela,60.8,Pamplona/Iruña,61.4,Rural,
+50269,2026-12-22,Urrea de Jalón,"Clínica Montpellier, Grupo Ha,  S.A.U",33.3,A-68,13.5,Alagón,17.5,Zaragoza,35.1,Zaragoza,35.1,Rural,
+50270,2026-12-22,Urriés,Clínica Universidad de Navarra,55.7,A-21,22.1,Noáin (Valle de Elorz)/Noain (Elortzibar),42.9,Burlada/Burlata,57.9,Pamplona/Iruña,58.5,Rural,
+50271,2026-12-22,Used,Hospital Ernest Lluch Martin,42.9,A-23,28.6,Calatayud,51.0,Zaragoza,85.8,Zaragoza,85.8,Rural,
+50272,2026-12-22,Utebo,"Clínica Montpellier, Grupo Ha,  S.A.U",18.9,A-68,8.8,Utebo,0.0,Zaragoza,21.6,Zaragoza,21.6,Intermedio,Zaragoza
+50273,2026-12-22,Valdehorna,Hospital Ernest Lluch Martin,42.3,A-23,20.2,Calatayud,50.4,Zaragoza,74.7,Zaragoza,74.7,Rural,
+50274,2026-12-22,Val de San Martín,Hospital Ernest Lluch Martin,42.3,A-23,20.6,Calatayud,50.4,Zaragoza,74.7,Zaragoza,74.7,Rural,
+50275,2026-12-22,Valmadrid,Hospital General de La Defensa En Zaragoza,36.8,A-68,21.0,La Puebla de Alfindén,39.6,Zaragoza,41.9,Zaragoza,41.9,Rural,Zaragoza
+50276,2026-12-22,Valpalmas,Centro Sanitario Cinco Villas,28.1,A-23,29.7,Ejea de los Caballeros,28.8,Huesca,45.3,Huesca,45.3,Rural,
+50277,2026-12-22,Valtorres,Hospital Ernest Lluch Martin,10.8,A-2,3.7,Calatayud,12.5,Zaragoza,69.3,Zaragoza,69.3,Rural,
+50278,2026-12-22,Velilla de Ebro,Hospital General de La Defensa En Zaragoza,51.3,AP-2,22.2,La Puebla de Alfindén,46.2,Zaragoza,56.2,Zaragoza,56.2,Rural,
+50279,2026-12-22,Velilla de Jiloca,Hospital Ernest Lluch Martin,9.5,A-2,7.8,Calatayud,17.6,Zaragoza,69.8,Zaragoza,69.8,Rural,
+50280,2026-12-22,Vera de Moncayo,Hospital Reina Sofía,30.4,A-15,19.8,Tarazona,11.0,Tudela,40.5,Zaragoza,62.1,Rural,
+50281,2026-12-22,Vierlas,Hospital Reina Sofía,16.8,A-68,13.9,Tarazona,6.7,Tudela,26.4,Zaragoza,70.5,Rural,
+50282,2026-12-22,"Vilueña, La",Hospital Ernest Lluch Martin,15.5,A-2,8.6,Calatayud,17.4,Zaragoza,74.0,Zaragoza,74.0,Rural,
+50283,2026-12-22,Villadoz,Hospital Ernest Lluch Martin,43.1,A-23,0.7,La Almunia de Doña Godina,34.6,Zaragoza,50.9,Zaragoza,50.9,Rural,
+50284,2026-12-22,Villafeliche,Hospital Ernest Lluch Martin,20.9,A-2,19.9,Calatayud,29.0,Zaragoza,75.1,Zaragoza,75.1,Rural,
+50285,2026-12-22,Villafranca de Ebro,Hospital General de La Defensa En Zaragoza,29.1,ARA-A1,2.7,La Puebla de Alfindén,13.4,Zaragoza,26.1,Zaragoza,26.1,Rural,Zaragoza
+50286,2026-12-22,Villalba de Perejil,Hospital Ernest Lluch Martin,10.7,A-2,6.1,Calatayud,13.3,Zaragoza,66.2,Zaragoza,66.2,Rural,
+50287,2026-12-22,Villalengua,Hospital Ernest Lluch Martin,27.4,A-2,14.1,Calatayud,26.0,Zaragoza,67.6,Zaragoza,83.2,Rural,
+50288,2026-12-22,Villanueva de Gállego,Hospital Royo Villanova,16.9,A-23,5.7,Zuera,12.4,Zaragoza,20.0,Zaragoza,20.0,Rural,Zaragoza
+50289,2026-12-22,Villanueva de Jiloca,Hospital Ernest Lluch Martin,37.3,A-23,11.9,Calatayud,45.4,Teruel,68.1,Zaragoza,69.7,Rural,
+50290,2026-12-22,Villanueva de Huerva,Hospital General de La Defensa En Zaragoza,33.9,A-23,14.0,María de Huerva,24.2,Zaragoza,40.3,Zaragoza,40.3,Rural,
+50291,2026-12-22,Villar de los Navarros,Hospital General de La Defensa En Zaragoza,62.0,A-23,26.9,María de Huerva,52.3,Zaragoza,68.4,Zaragoza,68.4,Rural,
+50292,2026-12-22,Villarreal de Huerva,Hospital Ernest Lluch Martin,39.4,A-23,3.2,La Almunia de Doña Godina,37.2,Zaragoza,53.9,Zaragoza,53.9,Rural,
+50293,2026-12-22,Villarroya de la Sierra,Hospital Ernest Lluch Martin,20.7,A-2,16.1,Calatayud,19.3,Soria,61.6,Zaragoza,76.5,Rural,
+50294,2026-12-22,Villarroya del Campo,Hospital Ernest Lluch Martin,37.7,A-23,3.7,La Almunia de Doña Godina,38.7,Zaragoza,55.0,Zaragoza,55.0,Rural,
+50295,2026-12-22,Vistabella,Hospital General de La Defensa En Zaragoza,46.9,A-23,11.0,La Almunia de Doña Godina,35.2,Zaragoza,53.3,Zaragoza,53.3,Rural,
+50296,2026-12-22,"Zaida, La",Hospital General de La Defensa En Zaragoza,50.9,AP-2,27.9,Caspe,38.8,Zaragoza,55.8,Zaragoza,55.8,Rural,
+50297,2026-12-22,Zaragoza,Hospital Nuestra Señora de Gracia,3.3,A-2,2.9,Zaragoza,0.0,Zaragoza,0.0,Zaragoza,0.0,Urbano,Zaragoza
+50298,2026-12-22,Zuera,Hospital Royo Villanova,20.6,A-23,1.1,Zuera,0.0,Zaragoza,23.7,Zaragoza,23.7,Intermedio,Zaragoza
+50901,2026-12-22,Biel,Centro Sanitario Cinco Villas,42.8,A-23,49.2,Ejea de los Caballeros,41.0,Huesca,53.3,Huesca,53.3,Rural,
+50902,2026-12-22,Marracos,Hospital Universitario San Jorge,38.3,A-23,20.5,Zuera,34.5,Huesca,41.5,Huesca,41.5,Rural,
+50903,2026-12-22,Villamayor de Gállego,Hospital Royo Villanova,15.3,A-2,3.7,La Puebla de Alfindén,11.6,Zaragoza,15.9,Zaragoza,15.9,Rural,Zaragoza
+51001,2026-12-22,Ceuta,Hospital Universitario de Ceuta,10.6,,0.0,Ceuta,,Ceuta,0.0,Ceuta,0.0,Urbano,Ceuta
+52001,2026-12-22,Melilla,Hospital Comarcal,6.3,,0.0,Melilla,,Melilla,0.0,Melilla,0.0,Urbano,Melilla
