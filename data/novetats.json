@@ -1,97 +1,17 @@
 [
  {
-  "d": "2026-12-22T17:09:34Z",
+  "d": "2026-12-22T17:40:04Z",
   "font": "nacionalitat",
   "n": 1,
   "tipus": "revisio",
   "p": "2026"
  },
  {
-  "d": "2026-12-22T17:04:05Z",
-  "font": "sidamun",
-  "n": 3,
-  "p": "2026-12-22",
-  "p_ant": "2026-12-21",
-  "tipus": "periode",
-  "files": 2510
- },
- {
-  "d": "2026-12-22T17:01:04Z",
+  "d": "2026-12-22T12:55:39Z",
   "font": "oficines_banc",
   "n": 3,
   "tipus": "nou",
   "p": "2026-09-30"
- },
- {
-  "d": "2026-12-22T16:52:33Z",
-  "font": "estudis_cens",
-  "n": 2,
-  "tipus": "nou",
-  "p": "2024"
- },
- {
-  "d": "2026-12-22T16:48:54Z",
-  "font": "centres_es",
-  "n": 2,
-  "tipus": "revisio",
-  "files": 1
- },
- {
-  "d": "2026-12-22T16:48:05Z",
-  "font": "afiliats_ss",
-  "n": 1,
-  "p": "2026-11",
-  "p_ant": "2026-10",
-  "tipus": "periode",
-  "files": 1
- },
- {
-  "d": "2026-12-22T16:47:29Z",
-  "font": "turisme",
-  "n": 1,
-  "tipus": "revisio"
- },
- {
-  "d": "2026-12-22T15:48:56Z",
-  "font": "liquidacions",
-  "n": 3,
-  "tipus": "nou",
-  "p": "2025"
- },
- {
-  "d": "2026-12-22T14:43:14Z",
-  "font": "exportacions",
-  "n": 2,
-  "tipus": "revisio",
-  "files": 10044
- },
- {
-  "d": "2026-12-22T14:36:52Z",
-  "font": "demografia",
-  "n": 4,
-  "p": "2026-12",
-  "p_ant": "2026-11",
-  "tipus": "periode",
-  "files": 444
- },
- {
-  "d": "2026-12-22T14:31:21Z",
-  "font": "provincia",
-  "n": 1,
-  "tipus": "revisio"
- },
- {
-  "d": "2026-12-22T14:11:07Z",
-  "font": "mitma",
-  "n": 115,
-  "tipus": "nou",
-  "files": 705
- },
- {
-  "d": "2026-12-22T13:23:03Z",
-  "font": "padro",
-  "n": 1,
-  "tipus": "nou"
  },
  {
   "d": "2026-12-22T08:12:47Z",
