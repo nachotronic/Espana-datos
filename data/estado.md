@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-22 08:18 UTC
+Última ejecución: 2026-12-22 12:55 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-16 04:02 | 2026-12-16 04:02 | mensual |
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-16 04:02 | 2026-12-16 04:02 | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | — | — | — | anual |
-| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | — | — | — | trimestral |
+| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-22 12:46 | 2026-12-22 12:46 | trimestral |
 | sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-22 03:51 | 2026-12-22 03:51 | anual |
 | caixabank — CaixaBank Research, Economia en temps real: despesa amb targeta, habitatge, salaris i turisme | ok | 2026-12-21 12:19 | 2026-12-21 12:19 | mensual |
 | colegiats — INE, professionals sanitaris col·legiats (metges, infermers, farmacèutics i dentistes) per província | — | — | — | anual |
@@ -88,16 +88,10 @@
 
 ## Detalle de la última ejecución
 
-### Datos cambiados fuera del Action
-
-rcp
-
-### nacionalitat: avís (340 s)
+### oficines_banc: ok (576 s)
 
 ```
-cens anual per secció (52 taules): 987492 files, anys 2026-2026, 36702 seccions, 8132 municipis
-idescat: ERROR HTTPError: 400 Client Error: 400 for url: https://api.idescat.cat/taules/v2/censph/6000?lang=ca
-tablas Girona: {'nacionalitats': [33578, 33588, 33658, 33688, 33694, 33700, 33706, 33712, 33718, 33724, 33730, 33736, 33742, 33748, 33754, 33760, 33766, 33772, 33778, 33784, 33790, 33796, 33802, 33808, 33814, 33820, 33826, 33832, 33838, 33844, 33850, 33856, 33862, 33868, 33874, 33880, 33886, 33892, 33898, 33904, 33910, 33916, 33922, 33928, 33934, 33940, 33946, 33952, 33958, 33964, 33970, 33976], 'edat_nacionalitat': [33577, 33587, 33657, 33687, 33693, 33699, 33705, 33711, 33717, 33723, 33729, 33735, 33741, 33747, 33753, 33759, 33765, 33771, 33777, 33783, 33789, 33795, 33801, 33807, 33813, 33819, 33825, 33831, 33837, 33843, 33849, 33855, 33861, 33867, 33873, 33879, 33885, 33891, 33897, 33903, 33909, 33915, 33921, 33927, 33933, 33939, 33945, 33951, 33957, 33963, 33969, 33975]}
+Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 47; última: 16777 oficinas en España, 3573 municipios del ámbito con oficina
 
 Novetat: nou
 ```

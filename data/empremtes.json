@@ -6925,6 +6925,20 @@
 "h": "7d70b7a7512b36f6a89fc5f11632a1c7",
 "p": "2026"
 },
+"oficines_banc/entitats.csv": {
+"files": 10372,
+"h": "121473ca9d9675d650af0fce618e7f28"
+},
+"oficines_banc/municipis.csv": {
+"files": 178735,
+"h": "10b652a7f85942add4218b6de905fe4a",
+"p": "2026-09-30"
+},
+"oficines_banc/provincies.csv": {
+"files": 2444,
+"h": "08c2cc8fc19e9fd6074bce9094cea2cc",
+"p": "2026-09-30"
+},
 "padro/dirce_4721.csv": {
 "files": 1252943,
 "h": "5937c6429316c2d28fd6950aae0c3a22"
