@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-21 22:22 UTC
+Última ejecución: 2026-12-22 03:24 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -81,20 +81,16 @@
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | ok | 2026-12-16 04:02 | 2026-12-16 04:02 | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | — | — | — | anual |
 | oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | — | — | — | trimestral |
-| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 17:51 | 2026-12-21 17:51 | anual |
+| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 22:53 | 2026-12-21 22:53 | anual |
 | caixabank — CaixaBank Research, Economia en temps real: despesa amb targeta, habitatge, salaris i turisme | ok | 2026-12-21 12:19 | 2026-12-21 12:19 | mensual |
 | colegiats — INE, professionals sanitaris col·legiats (metges, infermers, farmacèutics i dentistes) per província | — | — | — | anual |
 
 ## Detalle de la última ejecución
 
-### Datos cambiados fuera del Action
-
-colegiats
-
-### sidamun: ok (16211 s)
+### sidamun: ok (16208 s)
 
 ```
-SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 4239 municipios (2253 nuevos, faltan 3893)
+SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 6749 municipios (2510 nuevos, faltan 1383)
 
-Novetat: revisio
+Novetat: periode (2026-12-21 -> 2026-12-22)
 ```
