@@ -43,7 +43,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 01059,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Krispiña/Crispijana,Centro Privado de Educación Infantil Primaria y Secundaria,ARMENTIA IKASTOLA,01002703,Centro concertado,Calle/Kalea Portal de Castilla 101,01007,945145445
 01028,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Labastida/Bastida,Centro Privado de Educación Infantil y Primaria,BASTIDA IKASTOLA,01002648,Centro concertado,"AVENIDA DIPUTACION, 25",01330,945331156
 01028,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Labastida/Bastida,Colegio de Educación Infantil y Primaria,LABASTIDA,01000226,Centro público,La Florida  3,01330,945331371
-01028,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Labastida/Bastida,Escuela Infantil,BASTIDAKO HAURRESKOLA,01006939,Centro público,La Florida  3,01330,945331567
+01028,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Labastida/Bastida,Escuela Municipal de Educación Infantil,Bastidako Haurreskola,01006939,Centro público,Larrazuría 21                                                                   ,01330,945331567
 01028,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Labastida/Bastida,Escuela Privada de Música,MARRATE,01003151,Centro privado,"PLAZA DE LA PAZ, S/N",01330,609540425
 01031,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Laguardia,Colegio de Educación Infantil y Primaria,VICTOR TAPIA,01000238,Centro público,El Castillo 1,01300,945600178
 01031,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Araba/Álava,Laguardia,Escuela Infantil,LAGUARDIAKO HAURRESKOLA-LA AVENIDA,01006642,Centro público,Excma. Diputación 24,01300,945600635
@@ -1972,7 +1972,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Colegio de Educación Infantil y Primaria,Virgen del Loreto,04000833,Centro público,"José María Artero, 12                                                           ",04007,950156127
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Colegio de Educación Infantil y Primaria,Virgen del Mar,04000717,Centro público,"Granada, 177",04008,950156107
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Colegio de Educación Primaria,Padre Méndez,04005053,Centro público,"Padre Méndez, 29                                                                ",04006,950156197
-04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Conservatorio Profesional de Danza,Kina Jiménez,04006239,Centro público,"Avenida Maestro Gaspar Vivas, nº 74                                             ",04007,671531014
+04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Conservatorio Profesional de Danza,Kina Jiménez,04006239,Centro público,"Avenida Maestro Gaspar Vivas, 74                                                ",04007,671531014
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Conservatorio Profesional de Música,Real Conservatorio Profesional de Música Julián Arcas,04600022,Centro público,"Padre Méndez, s/n                                                               ",04006,950156248
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Escuela Autorizada de Música,Escuela de Música y Artes de Almería,04011065,Centro privado,"Obispo Orberá, 23                                                               ",04001,950250781
 04013,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Almería,Escuela de Arte y Superior de Diseño,Carlos Pérez Siquier,04001242,Centro público,"Pablo Cazard, 1                                                                 ",04001,950156158
@@ -2252,7 +2252,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Centro Específico de Educación Especial,Luz de Poniente,04011764,Centro público,"SoPortales, 27                                                                  ",04716,
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Centro Privado de Educación Infantil,La Nana,04010887,Centro privado,"Levante, 18                                                                     ",04716,637807614
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Centro Privado de Educación Infantil,Mundo de colores III,04011727,Centro privado,"Granito, 12, Bajo 8                                                             ",04716,643375385
-04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Colegio de Educación Infantil y Primaria,Mirasierra,04006185,Centro público,Sector SUS-4-ND                                                                 ,04716,950156845
+04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Colegio de Educación Infantil y Primaria,Mirasierra,04006185,Centro público,"Gimnasia, 51                                                                    ",04716,950156845
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Colegio de Educación Infantil y Primaria,NUEVO,04011752,Centro público,pdte. asignar                                                                   ,04000,
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Colegio de Educación Primaria,San Ignacio de Loyola,04002350,Centro público,"San Ignacio, 20                                                                 ",04716,950579580
 04902,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Almería,Las Norias,Escuela Infantil,Las Norias,04009009,Centro público,"Levante, 25                                                                     ",04716,950579206
@@ -9076,6 +9076,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Escuela Profesional de Hostelería de Jerez,11003291,Centro privado,"Albert Einstein, 5 E. Parque Empresarial                                        ",11407,956035050
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Escuelas Profesionales de la Sagrada Familia,11701279,Centro concertado,"Racimo, 3, Poligono San Benito                                                  ",11407,956304589
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Escuelas Profesionales de la Sagrada Familia,11003001,Centro concertado,"Doctor Arruga, s/n. Polígono San Benito                                         ",11407,956304589
+11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Esprohident Escuela,11700391,Centro privado,"Pizarro, 9-11                                                                   ",11402,956185943
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Grupo Gálvez Peluqueros,11700901,Centro privado,"Larga, 26                                                                       ",11402,956333573
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Jesús María-Asunción,11002717,Centro concertado,"Albadalejos, 10. Bda. La Asunción                                               ",11406,956337118
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Jesús María-El Cuco,11002870,Centro concertado,"Marqués de Bonanza, 19                                                          ",11407,956313548
@@ -9088,7 +9089,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Montaigne,11003023,Centro concertado,"Compañía de María, 1                                                            ",11402,956341264
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Montealto,11003451,Centro concertado,"Nuestra Señora del Sagrado Corazón, 26                                          ",11407,956311003
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Nuestra Señora del Pilar,11002857,Centro concertado,"Marianista, 1                                                                   ",11407,956308258
-11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Nuestra Señora del Rocío,11700391,Centro privado,"Pizarro, 9-11                                                                   ",11402,956185943
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Nuestra Señora del Rosario,11002730,Centro concertado,"Beaterio, 3                                                                     ",11403,956341337
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Oratorio Padre Torres Silva,11002936,Centro concertado,"Juana Jugán, 14                                                                 ",11401,956342320
 11020,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Cádiz,Jerez de la Frontera,Centro Docente Privado,Rumasa,11003266,Centro concertado,"San Juan de Dios, 2-8                                                           ",11403,956332563
@@ -10729,7 +10729,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Los Girasoles,14011331,Centro privado,"Isla del Hierro, 14, esquina C/ Isla Madeíra",14011,957610516
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Los Soletes,14009735,Centro privado,"Isla Formentera, 24",14011,646486579
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Luna Lunera,14011213,Centro privado,"Corto Maltés, 8, Local 2                                                        ",14004,652572823
-14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Mamá Osa,14007349,Centro privado,"Nuestra Señora de La Merced, 9 - Bloque 14                                      ",14014,616415173
+14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Mamá Osa,14007349,Centro privado,"Nuestra Señora de La Merced, 9                                                  ",14014,616415173
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Manolo Álvaro,14010051,Centro privado,"Escritor Rafael Pavón, s/n",14007,957258600
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Manolo Alvaro I,14011791,Centro privado,"Escritor Rafael Pavón, 2- Local",14007,957258600
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Manolo Álvaro II,14011778,Centro privado,"Escritor Rafael Pavón, 6",14007,957258600
@@ -10748,7 +10748,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Nubes de Algodón,14012412,Centro privado,"Jazmín, 2",14014,620742250
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Nuestra Señora de la Piedad,14012515,Centro privado,"de las Cañas, s/n.",14002,957498472
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Nuestra Señora del Rosario,14011985,Centro privado,"de la Electromecánica, 6",14005,957391529
-14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Ohana,14008688,Centro privado,"Isla Fuerteventura, 52, Local 4, Edif. Alegranza                                ",14011,672358986
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Parvulario Fátima,14011237,Centro privado,"Escritor Julio Cortázar, 2",14014,606806841
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,Pasitos,14011377,Centro privado,"Marte, 11",14014,666909600
 14021,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Córdoba,Centro Privado de Educación Infantil,PASITOS GRANADAL,14011471,Centro privado,"Rubí, 3                                                                         ",14014,615466491
@@ -10927,7 +10926,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Colegio de Educación Infantil y Primaria,San Carlos Borromeo,14003681,Centro público,"Extremadura, s/n                                                                ",14290,957579523
 14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Colegio Público Rural,Maestro José Alcolea,14600851,Centro público,"Badajoz, s/n                                                                    ",14290,957579559
 14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Escuela Infantil,Virgen de Gracia I,14012047,Centro público,"de Badajoz, s/n",14290,957584493
-14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Escuela Municipal de Música,,14700766,Centro público,"de San Sebastián, s/n                                                           ",14290,637272571
+14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Escuela Municipal de Música,Paco Segovia,14700766,Centro público,"de San Sebastián, s/n                                                           ",14290,637272571
 14029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Obejuna,Instituto de Educación Secundaria,Lope de Vega,14003708,Centro público,"de Extremadura, s/n                                                             ",14290,957579525
 14030,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Palmera,Centro de Educación de Adultos,Mariana Pineda,14500108,Centro público,"Hornachuelos, s/n                                                               ",14120,957719587
 14030,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Córdoba,Fuente Palmera,Centro Privado de Educación Infantil,Arco Iris 1,14011638,Centro privado,"Velázquez, 15",14120,957049986
@@ -13190,10 +13189,10 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Centro de Atención Familiar,18013563,Centro privado,"Henríquez de Jorquera, 21",18011,958159663
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Chiquitines,18009080,Centro privado,"Miguel Ruiz del Castillo, Bloque 3 Bajo A                                       ",18005,958535714
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Colorines,18009055,Centro privado,"Francisco de Ayala, 14",18014,958162124
+18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Con Alma,18015331,Centro privado,"Dr. Buenaventura Carreras, 9 Piso locales 1,2,3, y 4                            ",18004,661280599
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Divercole,18015778,Centro privado,"María Goyri, 1, Portal 3 ""Villamagna fase II"", local 12                         ",18015,
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Entre Algodones,18015857,Centro privado,"Escultor Navas Parejo, 3                                                        ",18006,
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Érase una vez...,18015468,Centro privado,"Horno de Haza, 29, Bajo                                                         ",18002,658010445
-18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Garden,18015331,Centro privado,"Dr. Buenaventura Carreras, 9, Bajo, locales 1,2,3, y 4",18004,661280599
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,Imagina,18006923,Centro privado,"Escultor Antonio Martínez Olalla, 5                                             ",18003,958200409
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,La Cartuja,18601552,Centro privado,"Henríquez de Jorquera, 16",18011,958159810
 18087,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Granada,Granada,Centro Privado de Educación Infantil,La Casa de Oikodoro,18015110,Centro privado,"Santa Amelia, 26, Local Bajo, 1A",18013,622823575
@@ -16946,79 +16945,76 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 26168,COMUNIDAD AUTÓNOMA DE LA RIOJA,La Rioja,Villamediana de Iregua,Colegio de Educación Infantil y Primaria,GONZALO DE BERCEO,26002473,Centro público,"ALBINA BALDA,S/N                                                                ",26142,
 26168,COMUNIDAD AUTÓNOMA DE LA RIOJA,La Rioja,Villamediana de Iregua,Escuela Municipal de Educación Infantil,GONZALO DE BERCEO,26008682,Centro público,"PORTILLO, 19                                                                    ",26142,
 26168,COMUNIDAD AUTÓNOMA DE LA RIOJA,La Rioja,Villamediana de Iregua,Sección de Instituto de Educación Secundaria,SECCION VILLAMEDIANA DE IREGUA-I.E.S. COMERCIO,26008876,Centro público,"C/ PALOMAR, S/N                                                                 ",26142,
-27033,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Abelaira,Colexio de Educación Infantil e Primaria,Antía Cal Vázquez,27015876,Centro público,RU/Margarida s/n,27836,982870596
-27033,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Abelaira,Colexio de Educación Infantil e Primaria,San Miguel,27009347,Centro público,RU/da Veiga 6,27611,982870631
-27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Afoz,Colexio de Educación Infantil e Primaria,de Bretoña,27009463,Centro público,99/A Igrexa,27746,982870030
-27005,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Anea,Colexio de Educación Infantil e Primaria,de San Cosme,27016224,Centro público,99/Covas 96,27790,982870081
-27050,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Barca do Castelo,Colexio de Educación Infantil e Primaria,de Quiroga,27013703,Centro público,RU/Río Lor,27320,982828237
+27033,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Abelaira,Colexio de Educación Infantil e Primaria,Antía Cal Vázquez,27015876,Centro público,RU/Margarida s/n,27836,
+27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Afoz,Colexio de Educación Infantil e Primaria,de Bretoña,27009463,Centro público,99/A Igrexa,27746,
+27005,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Anea,Colexio de Educación Infantil e Primaria,de San Cosme,27016224,Centro público,99/Covas 96,27790,
+27050,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Barca do Castelo,Colexio de Educación Infantil e Primaria,de Quiroga,27013703,Centro público,RU/Río Lor,27320,
 27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Cariza,Escola Pública de Música,Municipal de Monterroso,27020941,Centro público,RU/Poeta Lorenzo Varela s/n,27560,
-27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Cariza,Instituto de Educación Secundaria (IES),de Monterroso,27016248,Centro público,RU/Salvador Arotzarena                                                          ,27560,982870573
-27004,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Esperela,Colexio de Educación Infantil e Primaria,Concepción López Rey,27000319,Centro público,"RU/Doutor Nogueira, s/n (O Cadavo)",27130,982870067
-27015,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Feira do Monte,Centro Público Integrado,Virxe do Monte,27002997,Centro público,99/Feira do Monte,27377,982870262
-27018,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Fonsagrada,Colexio de Educación Infantil e Primaria,Santa María,27003850,Centro público,RU/Enrique Saavedra s/n,27100,982828173
+27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Cariza,Instituto de Educación Secundaria (IES),de Monterroso,27016248,Centro público,RU/Salvador Arotzarena                                                          ,27560,
+27004,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Esperela,Colexio de Educación Infantil e Primaria,Concepción López Rey,27000319,Centro público,"RU/Doutor Nogueira, s/n (O Cadavo)  ",27130,
+27015,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Feira do Monte,Centro Público Integrado,Virxe do Monte,27002997,Centro público,99/Feira do Monte  ,27377,
+27018,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Fonsagrada,Colexio de Educación Infantil e Primaria,Santa María,27003850,Centro público,RU/Enrique Saavedra s/n ,27100,
 27018,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Fonsagrada,Instituto de Educación Secundaria (IES),Fontem Albei,27014811,Centro público,RU/Marmoiral s/n                                                                ,27100,982828263
-27026,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pobra de San Xiao,Centro Público Integrado,Ramón Piñeiro,27005913,Centro público,"PRA/dos Reis, s/n (A Pobra de San Xiao)",27360,982870370
-27048,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pontenova,Colexio de Educación Infantil e Primaria,da Pontenova,27010325,Centro público,RU/Escolas s/n,27720,982828880
+27026,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pobra de San Xiao,Centro Público Integrado,Ramón Piñeiro,27005913,Centro público,"PRA/dos Reis, s/n (A Pobra de San Xiao)  ",27360,
+27048,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pontenova,Colexio de Educación Infantil e Primaria,da Pontenova,27010325,Centro público,RU/Escolas s/n ,27720,
 27048,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pontenova,Escola Pública de Música,de Pontenova,27020835,Centro público,RU/Estación,00000,
-27048,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pontenova(Sagrado Corazón),Instituto de Educación Secundaria (IES),Enrique Muruais,27016297,Centro público,ZO/escolar s/n                                                                  ,27720,982870033
-27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Trabe,Colexio de Educación Infantil e Primaria,Santa Rita,27016170,Centro público,LG/Trabe s/n,27867,982870937
-27001,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Abadín,Colexio de Educación Infantil e Primaria,Aquilino Iglesia Alvariño,27000010,Centro público,PRA/do Concello s/n,27730,982870044
-27052,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Aceña,Colexio de Educación Infantil e Primaria,de San Clodio,27011032,Centro público,"EDA/de San Pedro, s/n (San Clodio)",27310,982828219
-27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Airexe,Colexio de Educación Infantil e Primaria,Antonio Fernández López,27011743,Centro público,99/Oural,27392,982870832
+27048,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Pontenova(Sagrado Corazón),Instituto de Educación Secundaria (IES),Enrique Muruais,27016297,Centro público,ZO/escolar s/n                                                                  ,27720,
+27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,A Trabe,Colexio de Educación Infantil e Primaria,Santa Rita,27016170,Centro público,LG/Trabe s/n ,27867,
+27001,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Abadín,Colexio de Educación Infantil e Primaria,Aquilino Iglesia Alvariño,27000010,Centro público,PRA/do Concello s/n,27730,
+27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Airexe,Colexio de Educación Infantil e Primaria,Antonio Fernández López,27011743,Centro público,99/Oural,27392,
 27059,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Albarán,Centro Privado,Belarmino Fernández Iglesias,27011718,Centro concertado,LG/Pazo de Ribas 66,27466,982460469
-27003,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Antas de Ulla,Colexio de Educación Infantil e Primaria,de Antas de Ulla,27000198,Centro público,RU/Miguel Ángel Blanco s/n,27570,982829210
+27003,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Antas de Ulla,Colexio de Educación Infantil e Primaria,de Antas de Ulla,27000198,Centro público,RU/Miguel Ángel Blanco s/n ,27570,
 27003,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Antas de Ulla,Escuela Privada de Música,ESCUELA PRIVADA DE MÚSICA DE Antas de Ulla,27016561,Centro privado,"AV.DE LUGO, 34",27570,982379057
-27047,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Arribas,Colexio de Educación Infantil e Primaria,da Pobra de Brollón,27010155,Centro público,RU/Outeiro s/n,27330,982870637
-27027,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Arroxo,Colexio de Educación Infantil e Primaria,Juan Rey,27006000,Centro público,CMP/do Tremoal s/n,27760,982870383
-27041,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Bornogueiras,Colexio de Educación Infantil e Primaria,Monte Baliño,27009050,Centro público,EDA/de Escairon s/n,27430,982828215
+27047,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Arribas,Colexio de Educación Infantil e Primaria,da Pobra de Brollón,27010155,Centro público,RU/Outeiro s/n,27330,
+27027,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Arroxo,Colexio de Educación Infantil e Primaria,Juan Rey,27006000,Centro público,CMP/do Tremoal s/n,27760,
 27020,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Donas,Centro Privado,Waldorf Meni eiros,27020860,Centro privado,RU/Donas                                                                        ,27299,687500624
-27037,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Nogais,Colexio de Educación Infantil e Primaria,das Nogais,27008148,Centro público,RU/San Andres s/n,27677,982870062
-27054,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Rodrigas,Colexio de Educación Infantil e Primaria,de Riotorto,27011287,Centro público,99/As Rodrigas,27744,982870712
-27007,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Baamonde,Centro Privado Autorizado Elemental de Música,Profesional Terra Chá,27021013,Centro privado,RU/José María Fernández Piñeiro s/n                                             ,27371,
-27901,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Baralla,Centro Público Integrado,Luís Díaz Moreno,27007958,Centro público,EDA/de Aranza s/n,27680,982870071
-27039,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Barciela,Colexio de Educación Infantil e Primaria,Laverde Ruíz,27008513,Centro público,EDA/Nacional VI,27150,982828931
-27024,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Barreiro,Colexio de Educación Infantil e Primaria,Ricardo Gasset,27005469,Centro público,"99/Est. de Foilebar, s/n (A Cruz do Incio)",27346,982870605
-27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Colexio de Educación Infantil e Primaria,San Xoán,27000629,Centro público,RU/Castelo s/n                                                                  ,27640,982828162
-27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Escola de Capacitación Agraria,de Becerreá,27000617,Centro público,PJ/Penamaior s/n                                                                ,27695,982828367
-27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Instituto de Educación Secundaria (IES),de Becerreá,27016315,Centro público,RU/Castelo s/n                                                                  ,27640,982828292
-27007,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Begonte,Colexio de Educación Infantil e Primaria,Virxe do Corpiño,27000897,Centro público,RU/Igrexa                                                                       ,27373,982870089
+27037,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Nogais,Colexio de Educación Infantil e Primaria,das Nogais,27008148,Centro público,RU/San Andres s/n ,27677,
+27054,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,As Rodrigas,Colexio de Educación Infantil e Primaria,de Riotorto,27011287,Centro público,99/As Rodrigas  ,27744,
+27007,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Baamonde,Centro Privado Autorizado Elemental de Música,Profesional Terra Chá,27021013,Centro privado,RU/José María Fernández Piñeiro s/n ,27371,
+27901,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Baralla,Centro Público Integrado,Luís Díaz Moreno,27007958,Centro público,EDA/de Aranza s/n ,27680,
+27039,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Barciela,Colexio de Educación Infantil e Primaria,Laverde Ruíz,27008513,Centro público,EDA/Nacional VI,27150,
+27024,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Barreiro,Colexio de Educación Infantil e Primaria,Ricardo Gasset,27005469,Centro público,"99/Est. de Foilebar, s/n (A Cruz do Incio)",27346,
+27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Colexio de Educación Infantil e Primaria,San Xoán,27000629,Centro público,RU/Castelo s/n ,27640,
+27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Escola de Capacitación Agraria,de Becerreá,27000617,Centro público,PJ/Penamaior s/n                                                                ,27695,
+27006,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Becerreá,Instituto de Educación Secundaria (IES),de Becerreá,27016315,Centro público,RU/Castelo s/n                                                                  ,27640,
+27007,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Begonte,Colexio de Educación Infantil e Primaria,Virxe do Corpiño,27000897,Centro público,RU/Igrexa  ,27373,
 27007,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Begonte,Escola Pública de Música,Municipal de Begonte,27020951,Centro público,AV/de Galicia 104,27373,
 27039,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Bouzas,Centro Público de Educación de Persoas Adultas,de Bonxe,27020811,Centro público,LG/de Bonxe                                                                     ,27153,982393218
-27008,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Bóveda,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27001087,Centro público,CSS/Novas S/N                                                                   ,27340,982870095
+27008,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Bóveda,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27001087,Centro público,CSS/Novas S/N ,27340,
 27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Centro Privado,A Mariña,27020999,Centro privado,AV/Arcadio Pardiñas 44                                                          ,27880,
-27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Colexio de Educación Infantil e Primaria,Os Castros,27002584,Centro público,"RU/das Escolas, s/n (Os Castros)                                                ",27880,982870120
-27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Colexio de Educación Infantil e Primaria,Vista Alegre,27015751,Centro público,RU/Maestro Don Camilo s/n,27880,982870116
+27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Colexio de Educación Infantil e Primaria,Os Castros,27002584,Centro público,"RU/das Escolas, s/n (Os Castros)  ",27880,
+27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Colexio de Educación Infantil e Primaria,Vista Alegre,27015751,Centro público,RU/Maestro Don Camilo s/n ,27880,
 27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Instituto de Educación Secundaria (IES),Monte Castelo,27013958,Centro público,RU/do Ril s/n                                                                   ,27880,982828241
 27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela,Instituto de Educación Secundaria (IES),Perdouro,27013934,Centro público,RU/do Instituto s/n                                                             ,27880,982870102
 27902,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Burela                                            ,Escuela Pública de Música,MUNICIPAL,27016731,Centro público,"PZA.DA MARIÑA, S/N",27880,982580720
-27063,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cabezán,Colexio de Educación Infantil e Primaria,Santa María do Valadouro,27012826,Centro público,"RU/Deputacion, 7 - Ferreira",27770,982828872
-27023,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cancela de Sixaos,Colexio de Educación Infantil e Primaria,de Lousada,27005263,Centro público,99/Lousada,27185,982870366
-27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Carracedo                                         ,Colexio de Educación Infantil e Primaria,de Covas,27016406,Centro público,RU/Granxas s/n,27868,982870948
-27058,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Casadela,Centro Público Integrado,Dr. López Suárez,27012450,Centro público,"RU/Rosalia de Castro, s/n (Escairón)",27540,982828224
-27010,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castro de Rei,Colexio de Educación Infantil e Primaria,Ramón Falcón,27001609,Centro público,AV/Alcalde Emilio Sinde Nieto  s/n,27250,982870170
-27010,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castro de Ribeiras de Lea,Colexio de Educación Infantil e Primaria,Veleiro-Docampo,27001816,Centro público,AV/da Terra Cha (Castro Ribeiras de Lea),27260,982828125
-27011,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castroverde,Centro Público Integrado,de Castroverde,27002249,Centro público,RU/dos Nenos s/n,27120,982870175
-27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Celeiro,Colexio de Educación Infantil e Primaria,de Celeiro,27013387,Centro público,RU/San Pantaleón s/n,27863,982870953
+27063,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cabezán,Colexio de Educación Infantil e Primaria,Santa María do Valadouro,27012826,Centro público,"RU/Deputacion, 7 - Ferreira",27770,
+27023,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cancela de Sixaos,Colexio de Educación Infantil e Primaria,de Lousada,27005263,Centro público,99/Lousada,27185,
+27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Carracedo                                         ,Colexio de Educación Infantil e Primaria,de Covas,27016406,Centro público,RU/Granxas s/n,27868,
+27058,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Casadela,Centro Público Integrado,Dr. López Suárez,27012450,Centro público,"RU/Rosalia de Castro, s/n (Escairón)",27540,
+27010,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castro de Rei,Colexio de Educación Infantil e Primaria,Ramón Falcón,27001609,Centro público,AV/Alcalde Emilio Sinde Nieto  s/n ,27250,
+27010,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castro de Ribeiras de Lea,Colexio de Educación Infantil e Primaria,Veleiro-Docampo,27001816,Centro público,AV/da Terra Cha (Castro Ribeiras de Lea)  ,27260,
+27011,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Castroverde,Centro Público Integrado,de Castroverde,27002249,Centro público,RU/dos Nenos s/n ,27120,
+27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Celeiro,Colexio de Educación Infantil e Primaria,de Celeiro,27013387,Centro público,RU/San Pantaleón s/n,27863,
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Celeiro,Escola Oficial de Idiomas,de Viveiro Luz Pozo Garza,27020628,Centro público,"RU/ Lavandeira, s/n - 1º",27863,982551745
-27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cervo,Colexio de Educación Infantil e Primaria,de Cervo,27015301,Centro público,"LG/PEDROUZO, S/N (CERVO)",27891,982870207
-27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Colexio de Educación Infantil e Primaria,Eloísa Rivadulla,27013697,Centro público,AV/de Monforte s/n,27500,982828133
-27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Colexio de Educación Infantil e Primaria,Xoán de Requeixo,27003126,Centro público,RU/Uxío Novoneyra s/n                                                           ,27500,982828138
+27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cervo,Colexio de Educación Infantil e Primaria,de Cervo,27015301,Centro público,"LG/PEDROUZO, S/N (CERVO)  ",27891,
+27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Colexio de Educación Infantil e Primaria,Eloísa Rivadulla,27013697,Centro público,AV/de Monforte s/n ,27500,
+27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Colexio de Educación Infantil e Primaria,Xoán de Requeixo,27003126,Centro público,RU/Uxío Novoneyra s/n ,27500,
 27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Escola Privada de Música,Casa da Música de Chantada,27020975,Centro privado,PRA/de Galicia  1                                                               ,27500,
 27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Instituto de Educación Secundaria (IES),Lama das Quendas,27003151,Centro público,RU/Uxío Novoneyra                                                               ,27500,982870223
 27016,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Chantada,Instituto de Educación Secundaria (IES),Val do Asma,27003175,Centro público,AV/de Monforte s/n                                                              ,27500,982870236
-27015,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cima de Vila,Colexio de Educación Infantil e Primaria,de Muimenta,27016388,Centro público,RU/Valmaior s/n,27377,982870273
+27015,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Cima de Vila,Colexio de Educación Infantil e Primaria,de Muimenta,27016388,Centro público,RU/Valmaior s/n,27377,
 27058,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Currelos,Colexio de Educación Infantil e Primaria,de Currelos,27015785,Centro público,99/<Sin Especificar>,27547,982828284
-27040,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Curuxás,Colexio de Educación Infantil e Primaria,de Palas de Rei,27014070,Centro público,RU/Ourense s/n,27200,982870628
-27040,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Curuxás,Instituto de Educación Secundaria (IES),do Camiño,27016352,Centro público,PRA/Ulloa s/n                                                                   ,27200,982870619
+27040,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Curuxás,Colexio de Educación Infantil e Primaria,de Palas de Rei,27014070,Centro público,RU/Ourense s/n,27200,
+27040,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Curuxás,Instituto de Educación Secundaria (IES),do Camiño,27016352,Centro público,PRA/Ulloa s/n                                                                   ,27200,
 27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Foz,Escuela Pública de Música,ESCUELA MUNICIPAL DE MUSICA,27016571,Centro público,ALFONSO X EL SABIO S/N,27780,604032350
 27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Foz,Instituto de Educación Secundaria (IES),de Foz,27020562,Centro público,RU/Castelao s/n                                                                 ,27780,982870287
-27020,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Friol,Centro Público Integrado,Dr. López Suárez,27004635,Centro público,PRA/de España s/n,27220,982828180
-27009,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Galegos,Colexio de Educación Infantil e Primaria,Xosé Luís Taboada,27001440,Centro público,99/A Barrela,27520,982870140
-27034,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Grandela,Centro Público Integrado,de Navia de Suarna,27007788,Centro público,RU/Pallarón s/n,27650,982870601
+27020,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Friol,Centro Público Integrado,Dr. López Suárez,27004635,Centro público,PRA/de España s/n,27220,
+27009,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Galegos,Colexio de Educación Infantil e Primaria,Xosé Luís Taboada,27001440,Centro público,99/A Barrela,27520,
+27034,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Grandela,Centro Público Integrado,de Navia de Suarna,27007788,Centro público,RU/Pallarón s/n,27650,
 27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Guitiriz,Escuela Pública de Música,ESCUELA MUNICIPAL DE MUSICA,27001269,Centro público,COLEGIO PUBLICO DE GUITIRIZ,27300,982370109
-27023,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Guntín de Pallares,Centro Público Integrado,Tino Grandío,27014008,Centro público,EDA/Guntín s/n,27211,982870363
-27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lieiro,Colexio de Educación Infantil e Primaria,Península da Paz,27020859,Centro público,EDA/Río Covo s/n,27890,982829250
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Integrado de Formación Profesional,As Mercedes,27006528,Centro público,AV/de Madrid 75                                                                 ,27002,982828001
+27023,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Guntín de Pallares,Centro Público Integrado,Tino Grandío,27014008,Centro público,EDA/Guntín s/n ,27211,
+27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lieiro,Colexio de Educación Infantil e Primaria,Península da Paz,27020859,Centro público,EDA/Río Covo s/n ,27890,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Integrado de Formación Profesional,As Mercedes,27006528,Centro público,AV/de Madrid 75 ,27002,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Integrado de Formación Profesional,Politécnico de Lugo,27006516,Centro público,RU/Armando Duran 3                                                              ,27002,982828820
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Attelier,27020616,Centro privado,"RU/ Concepción Arenal, 18 - baixo",00000,982227854
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado,Cervantes,27006218,Centro concertado,CÑ/DE PIPIN 25,27004,982218711
@@ -17043,22 +17039,22 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado Autorizado Elemental de Música,Galén,27020744,Centro privado,RU/XIAN 8,27003,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Privado Autorizado Elemental de Música,Profesional Fingoi,27020598,Centro privado,"AV/ Aviación Española, 37 00                                                    ",27003,982221630
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Centro Público de Educación de Persoas Adultas,Albeiros,27601509,Centro público,99/Parque da Milagrosa s/n                                                      ,27003,982828106
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Especial,Santa María,27014057,Centro público,RU/Da Luz 1,27002,982829220
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,A Ponte,27006383,Centro público,PO/de Alvaro Cunqueiro                                                          ,27004,982828569
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Albeiros,27006164,Centro público,RU/Garaballa de Arriba 9,27003,982870463
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Anexa,27006371,Centro público,AV/Ramon Ferreiro 6,27002,982870440
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,As Gándaras,27006292,Centro público,RU/VIRXE DA SOIDADE s/n,27003,982870504
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Benigno Quiroga Ballesteros,27006395,Centro público,RU/Bolaño Rivadeneira s/n                                                       ,27001,982828190
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,das Mercedes,27006334,Centro público,RU/Cami?o de Montiron 28,27002,982829203
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,de Casas,27013673,Centro público,RU/Orquidea 63,27292,982870483
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Illa Verde,27016728,Centro público,RU/Roi Xordo 2,27002,982828143
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Luís Pimentel,27014665,Centro público,RU/Gallego Tato (xornalista) 5,27003,982828600
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Menéndez Pelayo,27016467,Centro público,RU/Serra de Outes s/n,27004,982870452
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Paradai,27014793,Centro público,RU/Alexandre Boveda s/n                                                         ,27003,982870429
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27006449,Centro público,RU/Cambria s/n,27002,982870390
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Sagrado Corazón,27006401,Centro público,RU/Poligono Sagrado Corazon s/n,27003,982870467
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Especial,Santa María,27014057,Centro público,RU/Da Luz 1 ,27002,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,A Ponte,27006383,Centro público,PO/de Alvaro Cunqueiro  ,27004,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Albeiros,27006164,Centro público,RU/Garaballa de Arriba 9 ,27003,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Anexa,27006371,Centro público,AV/Ramon Ferreiro 6 ,27002,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,As Gándaras,27006292,Centro público,RU/VIRXE DA SOIDADE s/n ,27003,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Benigno Quiroga Ballesteros,27006395,Centro público,RU/Bolaño Rivadeneira s/n ,27001,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,das Mercedes,27006334,Centro público,RU/Camiño de Montiron 28 ,27002,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,de Casás,27013673,Centro público,RU/Orquidea 63 ,27004,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Illa Verde,27016728,Centro público,RU/Roi Xordo 2 ,27002,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Luís Pimentel,27014665,Centro público,RU/Gallego Tato (xornalista) 5 ,27003,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Menéndez Pelayo,27016467,Centro público,RU/Serra de Outes s/n ,27004,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Paradai,27014793,Centro público,RU/Alexandre Boveda s/n ,27003,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27006449,Centro público,RU/Cambria s/n ,27002,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Colexio de Educación Infantil e Primaria,Sagrado Corazón,27006401,Centro público,RU/Venancio Senra s/n ,27003,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Conservatorio Elemental de Danza,Conservatorio Profesional de Danza,27020707,Centro público,RU/Músico Xosé Castiñeira 3 ,27002,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Conservatorio Elemental de Música,Profesional Xoán Montes,27016558,Centro público,RU/Castiñeira 5                                                                 ,27002,982250563
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Conservatorio Profesional de Danza,Conservatorio Profesional de Danza,27020707,Centro público,RU/Músico Xosé Castiñeira 3                                                     ,27002,982284704
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Escola de Educación Infantil,Fingoi nº 2,27014033,Centro público,TRA/Rua Erin 7,27002,982870460
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Escola Oficial de Idiomas,de Lugo,27015955,Centro público,RDA/Xosé Castiñeiras s/n 1,27002,982829230
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Escola Privada de Música,Cantarela,27020604,Centro privado,RU/Xian s/n,27003,982652061
@@ -17067,19 +17063,19 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Escuela Privada de Música y Danza,ESCUELA DE MÚSICA FÁBRICA DE SONS,27020884,Centro privado,"PAXARIÑOS, 43",27000,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Ánxel Fole,27015761,Centro público,RU/Angelo Colocci s/n                                                           ,27003,982870991
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Leiras Pulpeiro,27016704,Centro público,RU/Orquídea 45                                                                  ,27004,982870419
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Lucus Augusti,27006531,Centro público,AV/Rodriguez Mourelo s/n                                                        ,27002,982828020
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Lucus Augusti,27006531,Centro público,AV/Rodriguez Mourelo s/n ,27002,
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Muralla Romana,27015773,Centro público,"RU/Angelo Colocci, s/n                                                          ",27003,982828081
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Nosa Sra. dos Ollos Grandes,27006541,Centro público,AV/Ramón Ferreiro s/n                                                           ,27002,982870003
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Sanxillao,27016455,Centro público,AV/DAS FONTIÑAS 171                                                             ,27002,982828088
 27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Lugo,Instituto de Educación Secundaria (IES),Xoán Montes,27006553,Centro público,RU/Montevideo                                                                   ,27001,982870407
 27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Centro Privado,Martínez Otero,27004453,Centro concertado,RU/Alcalde Maa?on 12,27780,982140028
 27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Centro Privado,Nuestra Señora del Pilar,27004465,Centro concertado,RU/Virgen del Pilar 27,27780,982140196
-27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Colexio de Educación Infantil e Primaria,de Foz nº 1,27004428,Centro público,RU/Salvador de Madariaga s/n,27780,982870322
-27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Colexio de Educación Infantil e Primaria,O Cantel,27016391,Centro público,RU/Pintor Laxeiro s/n,27780,982870314
-27029,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Meira,Colexio de Educación Infantil e Primaria,Poeta Avelino Díaz,27006735,Centro público,RU/Federico González López s/nº,27240,982870535
+27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Colexio de Educación Infantil e Primaria,de Foz nº 1,27004428,Centro público,RU/Salvador de Madariaga s/n,27780,
+27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Marzán,Colexio de Educación Infantil e Primaria,O Cantel,27016391,Centro público,RU/Pintor Laxeiro s/n,27780,
+27029,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Meira,Colexio de Educación Infantil e Primaria,Poeta Avelino Díaz,27006735,Centro público,RU/Federico González López s/nº ,27240,
 27029,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Meira,Escuela Pública de Música,ESCUELA DE MUSICA MUNICIPAL DE MEIRA,27020771,Centro público,"C/ AGRA,S/N",27240,
-27029,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Meira,Instituto de Educación Secundaria (IES),Pedregal de Irimia,27016303,Centro público,RU/Federico González López s/n                                                  ,27240,982870520
-27030,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mondoñedo,Colexio de Educación Infantil e Primaria,Álvaro Cunqueiro Mora,27006954,Centro público,AV/Buenos Aires s/n                                                             ,27740,982870553
+27029,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Meira,Instituto de Educación Secundaria (IES),Pedregal de Irimia,27016303,Centro público,RU/Federico González López s/n                                                  ,27240,
+27030,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mondoñedo,Colexio de Educación Infantil e Primaria,Álvaro Cunqueiro Mora,27006954,Centro público,AV/Buenos Aires s/n ,27740,
 27030,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mondoñedo,Escuela Pública de Música,MUNICIPAL O PALLAREGO,27020550,Centro público,"PONTE POUSADA, S/N",27740,982521901
 27030,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mondoñedo,Instituto de Educación Secundaria (IES),San Rosendo,27006966,Centro público,AV/As San Lucas 33                                                              ,27740,982870539
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Centro de Educación Especial,CENTRO DE EDUCACIÓN ESPECIAL DE Monforte de Lemos,27015451,Centro público,"LA GANDARA,S/N",27400,
@@ -17088,84 +17084,87 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Centro Privado,Padres Escolapios,27007223,Centro concertado,CMP/de la Compa?ia 50,27400,982400450
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Centro Privado Autorizado Elemental de Música,Profesional  Adagio,27016261,Centro privado,"RU/Ourense, 15 - entrechan",27400,982400677
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Colexio de Educación Especial,Infanta Elena,27015360,Centro público,RU/Camiño Real s/n,27400,982403303
-27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Colexio de Educación Infantil e Primaria,A Gándara,27014860,Centro público,AV/Mª PAZ DE TOR s/n,27400,982870563
-27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Colexio de Educación Infantil e Primaria,de Monforte de Lemos,27016662,Centro público,RU/Emilia Casas Baamonde s/n,27400,982828310
+27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Colexio de Educación Infantil e Primaria,A Gándara,27014860,Centro público,AV/Mª PAZ DE TOR s/n ,27400,
+27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Colexio de Educación Infantil e Primaria,de Monforte de Lemos,27016662,Centro público,RU/Emilia Casas Baamonde s/n ,27400,
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Conservatorio Elemental de Música,Profesional de Monforte de Lemos,27020513,Centro público,100/<Sin Especificar>                                                           ,27400,982403893
-27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Escola de Capacitación Agraria,de Monforte de Lemos,27007260,Centro público,RU/Alfredo Brañas  s/n,27400,982889103
+27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Escola de Capacitación Agraria,de Monforte de Lemos,27007260,Centro público,RU/Alfredo Brañas  s/n ,27400,
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Escola Oficial de Idiomas,de Monforte de Lemos,27016421,Centro público,RU/Calvo Sotelo 65,27400,982828991
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Escuela Pública de Música,ESCUELA MUNICIPAL DE MUSICA,27016595,Centro público,"PZA.DE ESPAÑA, 3 CASA DE LA CULTURA",27400,982402498
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Instituto de Educación Secundaria (IES),A Pinguela,27015311,Centro público,EDA/de Sober s/n                                                                ,27400,982828051
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Instituto de Educación Secundaria (IES),Francisco Daviña Rey,27007247,Centro público,RU/Doutor Casares 63-67                                                         ,27400,982828200
 27031,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monforte de Lemos,Instituto de Educación Secundaria (IES),Río Cabe,27007259,Centro público,RU/San Pedro s/n                                                                ,27400,982828034
 27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monterroso,Centro Público de Educación de Persoas Adultas,de Monterroso,27020823,Centro público,EDA/de Vegadeo-Pontevedra                                                       ,27568,982377043
-27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monterroso,Colexio de Educación Infantil e Primaria,de Monterroso,27020801,Centro público,99/Barrio dos Piñeiros 9,27560,982828210
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Moreda,Colexio de Educación Infantil e Primaria,Monseivane,27015724,Centro público,LG/Lanzós (San Martiño),27816,982870895
-27046,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mosteiro,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27010064,Centro público,AV/Rio Azumara s/n,27270,982870641
-27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Nadela,Colexio de Educación Infantil e Primaria,de Nadela,27006048,Centro público,CMP/da Feira (Nadela)                                                           ,27160,982870456
-27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Acevedo,Colexio de Educación Infantil e Primaria,Lagostelle,27005020,Centro público,"RU/O Ferrol, s/n (Guitiriz)",27300,982870356
-27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Acevedo,Instituto de Educación Secundaria (IES),Poeta Díaz Castro,27016200,Centro público,"RU/Xermade, s/n (Guitiriz)                                                      ",27300,982870342
-27049,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barco,Colexio de Educación Infantil e Primaria,Virxe da Luz,27010520,Centro público,RU/do Mi?o s/n,27170,982870645
-27002,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barral,Instituto de Educación Secundaria (IES),Alfoz - Valadouro,27016649,Centro público,99/Estr. Mondoñedo-Ferreira do Valadouro                                        ,27774,982870051
-27005,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barreiro,Colexio de Educación Infantil e Primaria,San Miguel de Reinante Barreiros,27000541,Centro público,99/O Souto s/n,27793,982870085
-27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Carballal,Colexio de Educación Infantil e Primaria,Santo Estevo de Parga,27005056,Centro público,RU/CERRADURA s/n,27305,982870352
-27002,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Castro de Ouro,Colexio de Educación Infantil e Primaria,do Castro de Ouro,27013922,Centro público,99/A Seara s/n,27776,982870048
-27014,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Corgo,Colexio de Educación Infantil e Primaria,do Corgo,27014847,Centro público,EDA/Nacional VI s/n,27163,982829215
-27064,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Vicedo,Colexio de Educación Infantil e Primaria,do Vicedo,27012887,Centro público,RU/MAXISTERIO,27860,982870610
-27062,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pasantes,Colexio de Educación Infantil e Primaria,Eduardo Cela Vila,27015979,Centro público,RU/do Castro s/n,27630,982828289
-27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pastoriza,Colexio de Educación Infantil e Primaria,O Salvador,27009608,Centro público,99/<Sin Especificar>                                                            ,27287,982870025
-27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pastoriza,Instituto de Educación Secundaria (IES),Fonmiñá,27016716,Centro público,99/A Pastoriza                                                                  ,27287,982870015
-27045,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pedrafita do Cebreiro,Centro Público Integrado,Uxío Novoneira,27015967,Centro público,EDA/de Cervantes s/n,27670,982870633
+27032,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Monterroso,Colexio de Educación Infantil e Primaria,de Monterroso,27020801,Centro público,99/Barrio dos Piñeiros 9 ,27560,
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Moreda,Colexio de Educación Infantil e Primaria,Monseivane,27015724,Centro público,LG/Lanzós (San Martiño)  ,27816,
+27046,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Mosteiro,Colexio de Educación Infantil e Primaria,Rosalía de Castro,27010064,Centro público,AV/Rio Azumara s/n,27270,
+27028,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Nadela,Colexio de Educación Infantil e Primaria,de Nadela,27006048,Centro público,CMP/da Feira (Nadela)  ,27160,
+27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Acevedo,Colexio de Educación Infantil e Primaria,Lagostelle,27005020,Centro público,"RU/O Ferrol, s/n (Guitiriz)",27300,
+27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Acevedo,Instituto de Educación Secundaria (IES),Poeta Díaz Castro,27016200,Centro público,"RU/Xermade, s/n (Guitiriz)                                                      ",27300,
+27049,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barco,Colexio de Educación Infantil e Primaria,Virxe da Luz,27010520,Centro público,RU/do Mi?o s/n,27170,
+27002,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barral,Instituto de Educación Secundaria (IES),Alfoz - Valadouro,27016649,Centro público,99/Estr. Mondoñedo-Ferreira do Valadouro                                        ,27774,
+27005,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Barreiro,Colexio de Educación Infantil e Primaria,San Miguel de Reinante Barreiros,27000541,Centro público,99/O Souto s/n,27793,
+27022,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Carballal,Colexio de Educación Infantil e Primaria,Santo Estevo de Parga,27005056,Centro público,RU/CERRADURA s/n,27305,
+27041,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Castro de Ferreira,Colexio de Educación Infantil e Primaria,Monte Baliño,27009050,Centro público,RU/Cardeal Páramo Somoza 12 ,27430,
+27002,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Castro de Ouro,Colexio de Educación Infantil e Primaria,do Castro de Ouro,27013922,Centro público,99/A Seara s/n ,27776,
+27014,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Corgo,Colexio de Educación Infantil e Primaria,do Corgo,27014847,Centro público,EDA/Nacional VI s/n ,27163,
+27064,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,O Vicedo,Colexio de Educación Infantil e Primaria,do Vicedo,27012887,Centro público,RU/MAXISTERIO  ,27860,
+27042,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Paradela (San Miguel),Colexio de Educación Infantil e Primaria,San Miguel,27009347,Centro público,RU/da Veiga 6 ,27611,
+27062,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pasantes,Colexio de Educación Infantil e Primaria,Eduardo Cela Vila,27015979,Centro público,RU/do Castro s/n,27630,
+27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pastoriza,Colexio de Educación Infantil e Primaria,O Salvador,27009608,Centro público,99/<Sin Especificar>  ,27287,
+27044,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pastoriza,Instituto de Educación Secundaria (IES),Fonmiñá,27016716,Centro público,99/A Pastoriza                                                                  ,27287,
+27045,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Pedrafita do Cebreiro,Centro Público Integrado,Uxío Novoneira,27015967,Centro público,EDA/de Cervantes s/n,27670,
 27039,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Penelas,Escola Pública de Música,Municipal de Outeiro de Rei,27020963,Centro público,LG/Penelas 16,27154,
 27050,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Quiroga,Instituto de Educación Secundaria (IES),de Quiroga,27015189,Centro público,RU/Pereiro s/n                                                                  ,27320,982828274
-27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Centro Público,Mestre José Rábade Arias,27011615,Centro público,AV/de Portugal s/n,27370,982828584
-27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Colexio de Educación Infantil e Primaria,Otero Pedrayo,27011639,Centro público,RU/Rosalia de Castro s/n,27370,982870661
+27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Centro Público,Mestre José Rábade Arias,27011615,Centro público,AV/de Portugal s/n,27370,
+27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Colexio de Educación Infantil e Primaria,Otero Pedrayo,27011639,Centro público,RU/Rosalia de Castro s/n ,27370,
 27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Escola Pública de Música,Municipal de Rábade,27020896,Centro público,RU/Alcalde José Penas s/n,00000,
-27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Instituto de Educación Secundaria (IES),Río Miño,27016613,Centro público,RU/Rosalia de Castro s/n                                                        ,27370,982870652
+27056,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Rábade,Instituto de Educación Secundaria (IES),Río Miño,27016613,Centro público,RU/Rosalia de Castro s/n                                                        ,27370,
 27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Centro Privado,Sagrado Corazón de Jesús,27010911,Centro concertado,RU/Carlos III 4,27700,982128415
-27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Colexio de Educación Infantil e Primaria,Gregorio Sanz,27010891,Centro público,AV/Luarca 1,27700,982870704
+27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Colexio de Educación Infantil e Primaria,Gregorio Sanz,27010891,Centro público,AV/Luarca 1 ,27700,
 27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Escola Oficial de Idiomas,de Ribadeo,27020690,Centro público,CS/Casa do Óptico,27700,982129657
 27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Escola Pública de Música,Municipal de Ribadeo,27016546,Centro público,RU/CLEMENTE MARTINEZ PASARON 10                                                 ,27700,982130856
 27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo,Instituto de Educación Secundaria (IES),de Ribadeo Dionisio Gamallo,27020902,Centro público,AV/América 1                                                                    ,27700,982870666
 27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribadeo (Santa María),Centro Integrado de Formación Profesional,Porta da Auga,27020793,Centro público,AV/LUARCA                                                                       ,27700,982128894
+27052,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribas De Sil (San Clodio),Colexio de Educación Infantil e Primaria,de San Clodio,27011032,Centro público,"EDA/de San Pedro, s/n (San Clodio)  ",27310,
 27010,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Ribeiras De Lea(San Xoan),Instituto de Educación Secundaria (IES),da Terra Chá José Trapero Pardo,27015891,Centro público,"AV/da Terra Cha, s/n (Castro)                                                   ",27260,982870144
 27055,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Samos,Colexio de Educación Infantil e Primaria,de Samos,27014240,Centro público,99/<Sin Especificar>,27620,982828259
-27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,San Cibrao,Instituto de Educación Secundaria (IES),Marqués de Sargadelos,27016509,Centro público,RU/A Veiga (San Cibrao) s/n                                                     ,27890,982870193
-27059,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,San Martiño,Colexio de Educación Infantil e Primaria,Virxe do Carme,27012474,Centro público,"CÑ/do Pazo, s/n (Sober)",27460,982870841
+27013,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,San Cibrao,Instituto de Educación Secundaria (IES),Marqués de Sargadelos,27016509,Centro público,RU/A Veiga (San Cibrao) s/n ,27890,
+27059,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,San Martiño,Colexio de Educación Infantil e Primaria,Virxe do Carme,27012474,Centro público,"CÑ/do Pazo, s/n (Sober)",27460,
 27012,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,San Román,Centro Público Integrado,de Cervantes,27002353,Centro público,RU/dos Colexios s/n,27664,982828940
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Centro Privado,La Merced,27011998,Centro concertado,AV/da Merce 58                                                                  ,27600,982532357
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Centro Privado,Ntra. Sra. de la Asunción,27011974,Centro concertado,RU/DA ASUNCION 34,27600,982531981
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Centro Privado Autorizado Elemental de Música,Profesional  Cantiga,27011767,Centro privado,AV/da Merced 58                                                                 ,27600,630773232
-27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Colexio de Educación Infantil e Primaria,Frei Luís de Granada,27012012,Centro público,PRA/de Galicia,27600,982870838
+27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Colexio de Educación Infantil e Primaria,Frei Luís de Granada,27012012,Centro público,PRA/de Galicia  ,27600,
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Escola de Educación Infantil,de Sarria,27014082,Centro público,RU/Marques de Ugena,27600,982828616
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Escola Pública de Música,Municipal de Sarria,27020525,Centro público,"RU/ Marqués de Ugena, s/n - Casa da cultura 00                                  ",27600,
 27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Escuela Hogar,ESCUELA HOGAR DE Sarria,27012024,Centro público,CTRA.DE SAMOS S/N,27690,
-27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Instituto de Educación Secundaria (IES),Gregorio Fernández,27012036,Centro público,RU/Castelao s/n                                                                 ,27600,982870790
-27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Instituto de Educación Secundaria (IES),Xograr Afonso Gómez de Sarria,27012048,Centro público,"RU/Ánxel Fole, s/n (Zona escolar)                                               ",27600,982870801
-27017,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Seoane do Courel,Centro Público Integrado,Poeta Uxío Novoneyra,27003655,Centro público,99/Seoane,27324,982828168
+27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Instituto de Educación Secundaria (IES),Gregorio Fernández,27012036,Centro público,RU/Castelao s/n ,27600,
+27057,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sarria,Instituto de Educación Secundaria (IES),Xograr Afonso Gómez de Sarria,27012048,Centro público,"RU/Ánxel Fole, s/n (Zona escolar)  ",27600,
+27017,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Seoane do Courel,Centro Público Integrado,Poeta Uxío Novoneyra,27003655,Centro público,99/Seoane  ,27324,
 27059,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Sober,Escuela Pública de Música,ESCUELA MUNICIPAL DE MUSICA DE SOBER,27016637,Centro público,C.SOCIO CULT.JUVENT.Y TER.EDAD.PZA.AYTO.,27460,982460513
-27060,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Taboada,Centro Público Integrado,San Tomé do Carballo,27012504,Centro público,RU/do Conde s/n,27550,982870851
+27060,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Taboada,Centro Público Integrado,San Tomé do Carballo,27012504,Centro público,RU/do Conde s/n ,27550,
 27061,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Trabada,Colexio de Educación Infantil e Primaria,Celso Currás,27012607,Centro público,RU/Serra da Cadeira s/n,27765,982870856
-27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Trasmonte das Chousas,Colexio de Educación Infantil e Primaria,Fondo Nois,27004519,Centro público,"RU/Nois, 2 (Fondo de Nois)",27893,982870331
-27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilaframil(San Lourenzo),Escola de Capacitación Agraria,Pedro Murias,27010921,Centro público,99/Vilaframil                                                                   ,27797,982828550
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Colexio de Educación Infantil e Primaria,Antonio Insua Bermúdez,27013338,Centro público,RU/QUART DE POBLET s/n,27800,982828151
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Colexio de Educación Infantil e Primaria,Manuel Mato Vizoso,27013296,Centro público,RU/Cuart de Poblet s/n,27800,982870888
+27019,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Trasmonte das Chousas,Colexio de Educación Infantil e Primaria,Fondo Nois,27004519,Centro público,"RU/Nois, 2 (Fondo de Nois)",27893,
+27051,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilaframil(San Lourenzo),Escola de Capacitación Agraria,Pedro Murias,27010921,Centro público,99/Vilaframil                                                                   ,27797,
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Colexio de Educación Infantil e Primaria,Antonio Insua Bermúdez,27013338,Centro público,RU/QUART DE POBLET s/n ,27800,
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Colexio de Educación Infantil e Primaria,Manuel Mato Vizoso,27013296,Centro público,RU/Cuart de Poblet s/n ,27800,
 27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Conservatorio Elemental de Música,Profesional de  Vilalba,27016251,Centro público,RU/As Pedreiras s/n                                                             ,27800,982512888
 27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Escola de Educación Infantil,de Vilalba,27014094,Centro público,RU/Quart de Poblet s/n,27800,982828155
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Instituto de Educación Secundaria (IES),Santiago Basanta Silva,27013314,Centro público,99/Cidade Cultural M. Fraga Iribarne                                            ,27800,982870872
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba(Santa María),Instituto de Educación Secundaria (IES),Lois Peña Novo,27013326,Centro público,RU/Quart de Poblet s/n                                                          ,27800,982870860
-27043,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilarmosteiro,Colexio de Educación Infantil e Primaria,do Páramo,27016492,Centro público,ZO/O Paramo S/N,27363,982828305
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba,Instituto de Educación Secundaria (IES),Santiago Basanta Silva,27013314,Centro público,99/Cidade Cultural M. Fraga Iribarne                                            ,27800,
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilalba(Santa María),Instituto de Educación Secundaria (IES),Lois Peña Novo,27013326,Centro público,RU/Quart de Poblet s/n                                                          ,27800,
+27043,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Vilarmosteiro,Colexio de Educación Infantil e Primaria,do Páramo,27016492,Centro público,ZO/O Paramo S/N ,27363,
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Centro Privado,Landro,27013624,Centro concertado,RU/Nicolas Cora 60,27850,982560906
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Centro Privado Autorizado de Enseñanzas Deportivas,Tándem,27020926,Centro privado,AV/Cervantes s/n,27850,677015620
-27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Colexio de Educación Primaria,Luís Tobío,27016674,Centro público,AV/Martin Ledesma s/n,27850,982870942
+27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Colexio de Educación Primaria,Luís Tobío,27016674,Centro público,AV/Martin Ledesma s/n ,27850,
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Conservatorio Elemental de Música,Profesional de Viveiro,27016285,Centro público,RU/da Marina s/n                                                                ,27850,982560486
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Escola de Educación Infantil,San Roque,27014100,Centro público,RU/Benito Galceran 26/28,27850,982870957
-27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Instituto de Educación Secundaria (IES),María Sarmiento,27013636,Centro público,RU/Misericordia 58                                                              ,27850,982870916
+27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Instituto de Educación Secundaria (IES),María Sarmiento,27013636,Centro público,RU/Misericordia 58 ,27850,
 27066,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Viveiro,Instituto de Educación Secundaria (IES),Vilar Ponte,27013648,Centro público,RU/Antonio Ledesma 20,27850,982870901
-27021,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xermade,Colexio de Educación Infantil e Primaria,de Xermade,27014859,Centro público,AV/das Pontes s/n,27833,982870970
-27025,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xove,Colexio de Educación Infantil e Primaria,Pedro Caselles Rollán,27005691,Centro público,RU/Agramonte 23,27870,982870985
+27021,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xermade,Colexio de Educación Infantil e Primaria,de Xermade,27014859,Centro público,AV/das Pontes s/n ,27833,
+27025,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xove,Colexio de Educación Infantil e Primaria,Pedro Caselles Rollán,27005691,Centro público,RU/Agramonte 23 ,27870,
 27025,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xove,Escola Pública de Música,Municipal de Xove,27020872,Centro público,CÑ/Real,00000,982592001
-27025,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xove(San Bartolo),Instituto de Educación Secundaria (IES),Illa de Sarón,27016625,Centro público,RU/Agramonte                                                                    ,27870,982870973
-27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xunto Á Irexa,Colexio de Educación Infantil e Primaria,Terra Chá,27015827,Centro público,99/<Sin Especificar>                                                            ,27841,982511402
+27025,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xove(San Bartolo),Instituto de Educación Secundaria (IES),Illa de Sarón,27016625,Centro público,RU/Agramonte  ,27870,
+27065,COMUNIDAD AUTÓNOMA DE GALICIA,Lugo,Xunto Á Irexa,Colexio de Educación Infantil e Primaria,Terra Chá,27015827,Centro público,99/<Sin Especificar>  ,27841,
 28002,COMUNIDAD DE MADRID,Madrid,Ajalvir,Colegio de Educación Infantil Primaria y Primer Ciclo de ESO,SAN BLAS,28000029,Centro público,CALLE Víctor Hurtado s/n                                                        ,28864,
 28002,COMUNIDAD DE MADRID,Madrid,Ajalvir,Escuela Infantil,LA ESPIGA,28071152,Centro público,CALLE Abedul 4                                                                  ,28864,918843964
 28162,COMUNIDAD DE MADRID,Madrid,Alalpardo,Centro Privado de Educación Infantil,BAJO EL MAR,28071516,Centro privado,CALLE Egidos 7,28130,
@@ -21027,11 +21026,11 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Docente Privado Extranjero,Interational Montessori School Caracoliris (IMSC),29019460,Centro privado,"de la Música, 120                                                               ",29130,606064429
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,Buddies,29019356,Centro privado,"Jumilla,13 bis. Urb. El Lagar",29130,659112532
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,Carol,29020474,Centro privado,"de las Américas, 6                                                              ",29130,628850719
-29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El árbol de las emociones,29016872,Centro privado,"de las Américas, 1, nave B-9                                                    ",29130,677095110
+29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El árbol de las emociones,29016872,Centro privado,"de las Américas, s/n, nave B-9                                                  ",29130,677095110
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El Garabato,29020760,Centro privado,"Goleta, 30                                                                      ",29130,
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El Pupitre,29017037,Centro privado,"Jumilla, 1. Urbanización El Lagar",29130,648706780
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El Rinconcito de Ana,29019745,Centro privado,"Las Eras, 20, Local 10                                                          ",29130,644000155
-29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,El Salón de los Peques,29005096,Centro privado,"Molino de Romero, 7",29130,627830959
+29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,La Casita de Vivaldi,29005096,Centro privado,"Molino de Romero, 7                                                             ",29130,627830959
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,Novainfancia,29008255,Centro privado,"Teba, parcela 615-B. Urb. Pinos de Alhaurín",29130,952963798
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,Petete,29017979,Centro privado,"Manzanilla, 76 - Urb. El Lagar",29130,663396292
 29007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Alhaurín de la Torre,Centro Privado de Educación Infantil,Retamar,29016801,Centro privado,"Jumilla, 13",29130,952412568
@@ -21085,7 +21084,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29011,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Almogía,Instituto de Educación Secundaria,Diego Gaitán,29700989,Centro público,"Rehoyada, s/n                                                                   ",29150,951298929
 29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Centro de Educación de Adultos,Álora,29500630,Centro público,"Negrillos, 8                                                                    ",29500,951268545
 29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Centro Docente Privado,La Gavia,29000712,Centro privado,"Lugar Llano Jaral, nº 4 (Polígono 11 Parcela 9) - Barriada Bellavista",29510,638489100
-29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Centro Docente Privado,Los Padilla,29000751,Centro privado,Los Padilla                                                                     ,29500,952424021
 29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Centro Privado de Educación Infantil,La Escuela de Petete Álora,29019541,Centro privado,"Flores, 4. Urb. Santa Ana",29500,663396292
 29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Colegio de Educación Infantil y Primaria,El Hacho,29000682,Centro público,"Suspiros, s/n                                                                   ",29500,951269574
 29012,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Álora,Colegio de Educación Infantil y Primaria,Los Llanos,29000785,Centro público,"Pablo Ruiz Picasso, s/n",29500,951269729
@@ -21426,6 +21424,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Docente Privado,Torreblanca,29018807,Centro privado,"Torreblanca, 9                                                                  ",29640,652823001
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Docente Privado Extranjero,Colegio Sueco de la Costa del Sol,29003026,Centro privado,"Acapulco, 11                                                                    ",29640,600261383
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Docente Privado Extranjero,Escuela Finlandesa,29602578,Centro privado,"Jose Salik, 4",29640,952476193
+29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Docente Privado Extranjero,Montessori Fuengirola Children's House,29020929,Centro privado,"Santa Gema, 26                                                                  ",29640,
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Privado de Educación Infantil,Baby Suel,29019861,Centro privado,"San Antonio, 7",29640,951109428
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Privado de Educación Infantil,Bubu,29017153,Centro privado,"Miguel Márquez, 64",29640,952585844
 29054,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Fuengirola,Centro Privado de Educación Infantil,Érase una vez...,29019371,Centro privado,"Antonio Chenel ""Antoñete"", 11",29640,652243619
@@ -21686,7 +21685,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Garabato 4,29017906,Centro privado,"Jane Bowles, 2, local 3 B",29011,625560660
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Gibralfaro,29016689,Centro privado,"de Sancha, 43",29016,952224321
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Green Tree,29019794,Centro privado,"Samaria, 3",29018,678375262
-29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Gugulandia,29013408,Centro privado,"Arganda, 60",29002,952361387
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Hola Don Pepito,29013469,Centro privado,"Ibrahim, 9                                                                      ",29010,659297857
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Institución Miramar,29012477,Centro privado,"de Miramar, 3",29016,952214481
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,La Casita de Pepa,29015557,Centro privado,"Gregorio Diego, Local 50",29004,952174086
@@ -21704,10 +21702,10 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mamá Oca,29002460,Centro privado,"Pepita Durán, 5",29010,952618934
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mamá Oca II,29018251,Centro privado,"Carril de la Cordobesa, 13",29002,951251275
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,María Eugenia,29019125,Centro privado,"Manuel del Palacio, 13",29017,952290150
-29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Maypi,29017128,Centro privado,"Camino del Orozco, 13",29190,691302772
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mil Sonrisas,29019757,Centro privado,"Romero, 11 (Bda. Santa Rosalía)                                                 ",29591,654159754
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mimositos,29018194,Centro privado,"Doctor Marañón, Bloque torre, 51                                                ",29009,675558543
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mis Luceritos,29016781,Centro privado,"Carril del Conde, 29. Bda. de la Luz                                            ",29004,633342421
+29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Mis Muñecos,29013408,Centro privado,"Arganda, 60                                                                     ",29002,952361387
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Montessori I,29017141,Centro privado,"González Anaya, 6",29009,952612540
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Montessori II,29012775,Centro privado,"Lorenzo Silva, 42",29010,952617064
 29067,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Málaga,Centro Privado de Educación Infantil,Montessori Málaga,29020073,Centro privado,"Godino, 3, Local 3",29009,952912105
@@ -22260,7 +22258,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Centro Privado de Educación Infantil,Parquesol II,29003051,Centro privado,"Carlos Cano, 4                                                                  ",29700,952507535
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Centro Privado de Educación Infantil,Salpin,29019393,Centro privado,"Villa de Madrid, 70, Bajo                                                       ",29700,676582623
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Centro Privado de Educación Infantil,Santa María de la Villa,29015521,Centro privado,"San Antonio, 2",29700,952503302
-29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Centro Privado de Educación Infantil,Vocales,29019095,Centro privado,"Plateros, 16,  Edificio Alcázar",29700,952503758
+29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Centro Privado de Educación Infantil,Vocales,29019095,Centro privado,"Plateros, 16,  Edificio Alcázar                                                 ",29700,952503758
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Colegio de Educación Infantil y Primaria,Andalucía,29010316,Centro público,"Alcalde Manuel Reyna, s/n                                                       ",29700,951289969
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Colegio de Educación Infantil y Primaria,Augusto Santiago Bellido,29008589,Centro público,"Reñidero, 9                                                                     ",29700,951289942
 29094,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Málaga,Vélez-Málaga,Colegio de Educación Infantil y Primaria,El Romeral,29009600,Centro público,"Parque del Romeral, 19                                                          ",29700,951289967
@@ -27461,7 +27459,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Docente Privado Extranjero,Crianza Montessori School,41023788,Centro privado,"Pinsapo, 32                                                                     ",41500,
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Colorines,41021512,Centro privado,"Rafael Castaño, 30",41500,620255758
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Don Peke,41019360,Centro privado,"Matrona María Castro Toro, 2, local 3",41500,637480416
-41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Duendes,41021287,Centro privado,"Madueño de los Aires, 11, bajo izq.",41500,652848727
+41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Duendes,41021287,Centro privado,"Madueño de los Aires, 11, bajo izq.                                             ",41500,652848727
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,El Principito,41021469,Centro privado,"Padre Flores, 47",41500,610359007
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,El tren de los niños,41019347,Centro privado,"Picó Limón, locales 8 y 9",41500,609905358
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,La Aldea de los Pitufos,41020091,Centro privado,"Santa Lucía, 16. Local A",41500,649487747
@@ -27473,7 +27471,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Pin Pon,41017648,Centro privado,"Santa Lucía, 20, locales 1, 2 y 3",41500,955688460
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Pin Pon 2,41022012,Centro privado,"Santa Lucía, 22, locales 4-5",41540,955688460
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Snoopy-Alcalá,41020350,Centro privado,"Pepe Corzo, 1",41500,955613357
-41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Zacatín,41017569,Centro privado,"del Mediterráneo, 9, local 1",41500,955315747
+41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Centro Privado de Educación Infantil,Zacatín,41017569,Centro privado,"del Mediterráneo, 9, local 1                                                    ",41500,955315747
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Colegio de Educación Infantil y Primaria,Alcalde Joaquín García,41000296,Centro público,"Escultor Esteban Domínguez, s/n                                                 ",41500,955622736
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Colegio de Educación Infantil y Primaria,Ángeles Martín Mateo,41000181,Centro público,"de la Liebre, s/n                                                               ",41500,955623285
 41004,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Alcalá de Guadaíra,Colegio de Educación Infantil y Primaria,Antonio Machado,41000156,Centro público,"Francisco Calatrava Jurado, 2                                                   ",41500,955622665
@@ -27615,7 +27613,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41018,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Brenes,Colegio de Educación Infantil y Primaria,"Miguel Hernández ""La Cigüeña""",41602508,Centro público,"de Córdoba, 26                                                                  ",41310,955622669
 41018,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Brenes,Colegio de Educación Infantil y Primaria,Vicente Aleixandre,41000673,Centro público,"Santo Domingo Savio, s/n                                                        ",41310,955622872
 41018,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Brenes,Escuela Infantil,Chavalines,41018082,Centro público,"Velázquez, s/n",41310,955653519
-41018,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Brenes,Instituto de Educación Secundaria,Jacarandá,41700853,Centro público,"Diamantino García, s/n                                                          ",41310,955622585
+41018,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Brenes,Instituto de Educación Secundaria,Jacarandá,41700853,Centro público,"Diamantino García, S/N                                                          ",41310,955622585
 41019,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Burguillos,Centro de Educación de Adultos,La Madroña,41500931,Centro público,"Real , 2                                                                        ",41220,955739623
 41019,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Burguillos,Centro Privado de Educación Infantil,Pio's School,41017880,Centro privado,"Cruz de la Ermita, 65                                                           ",41220,954120647
 41019,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Burguillos,Centro Privado de Educación Infantil,Polo' s School,41018550,Centro privado,"Juan Gris, 4",41220,635371719
@@ -27701,7 +27699,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41028,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de Guzmán,Escuela Infantil,Castilleja de Guzmán,41016280,Centro público,"de Andalucía, s/n                                                               ",41908,955720874
 41028,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de Guzmán,Escuela Municipal de Música,Armonía,41018057,Centro público,"Doctor Ramiro Rivera, s/n                                                       ",41908,955721731
 41028,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de Guzmán,Instituto de Educación Secundaria,Dama de Marfil,41023326,Centro público,"Miguel de Cervantes, s/n                                                        ",41908,
-41029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de la Cuesta,Centro de Educación de Adultos,Castilleja de la Cuesta,41500050,Centro público,Diputación s/n  (Centro Servicios Sociales Comunitarios)                        ,41950,671536357
+41029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de la Cuesta,Centro de Educación de Adultos,Castilleja de la Cuesta,41500050,Centro público,"de la Unidad, 5                                                                 ",41950,671536357
 41029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de la Cuesta,Centro Docente Privado,Bienaventurada Virgen María,41001197,Centro concertado,"Real, 85                                                                        ",41950,954164104
 41029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de la Cuesta,Centro Docente Privado,Yago School,41018586,Centro privado,"Real, 2                                                                         ",41950,955511234
 41029,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Castilleja de la Cuesta,Centro Privado de Educación Infantil,Anita,41017983,Centro privado,"Virgen de Guía, 11                                                              ",41950,667730789
@@ -27731,6 +27729,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41039,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Cerro Perea,Colegio de Educación Infantil y Primaria,La Milagrosa,41001793,Centro público,"Virgen Milagrosa, 8                                                             ",41409,954832433
 41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Centro de Educación de Adultos,Constantina,41500797,Centro público,"Hermosa Baja, s/n. Apdo. Correos 88                                             ",41450,955881829
 41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Centro Docente Privado,Sagrado Corazón de Jesús,41001355,Centro concertado,"Nuestra Señora de la Amargura, 2                                                ",41450,955881359
+41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Centro Privado de Educación Infantil,Sagrado Corazón de Jesús,41024057,Centro privado,"Mártires, 1                                                                     ",41450,
 41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Colegio de Educación Infantil y Primaria,Valle de la Osa,41000697,Centro público,"Arzobispo, s/n                                                                  ",41450,955889541
 41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Escuela Infantil,El Dado,41017211,Centro público,"Lorenzo Irizarri, s/n",41450,955881055
 41033,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Constantina,Escuela Oficial de Idiomas,Sierra Norte,41015287,Centro público,"Cuesta Blanca, 1                                                                ",41450,955889677
@@ -27816,7 +27815,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Mi Mundo,41019943,Centro privado,"Tajo, 17                                                                        ",41702,647189976
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,"Mi Mundo, La Isla",41018136,Centro privado,"Acueducto, 24, Escalera 03, Puerta 5. P.I. La Isla                              ",41700,637230363
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Mimos,41015524,Centro privado,"Cerro del Marchal, 10",41089,954123692
-41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Mis Pollitos,41022139,Centro privado,"de España, 34",41700,627536583
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Monkey,41021238,Centro privado,"de la Libertad, 16                                                              ",41700,955670371
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Monkey 2,41022620,Centro privado,"19 de abril, 33                                                                 ",41701,675528106
 41038,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Dos Hermanas,Centro Privado de Educación Infantil,Montequinto,41015639,Centro privado,"Setúbal, 13. Urb. Montequinto                                                   ",41089,651833757
@@ -28059,7 +28057,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro de Educación de Adultos,Azahar,41500025,Centro público,Las Moreras                                                                     ,41980,955623381
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,Educaluna,41018677,Centro privado,"Primero de Mayo, 77                                                             ",41980,954118203
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,El Gato Pirulí,41021020,Centro privado,"Teresa la Matrona, 5, Bloque 3, Esc. 2, planta baja                             ",41980,664766935
-41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,La Pecera,41022127,Centro privado,"Juan Molina, 28",41980,658503240
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,La Ranita,41022164,Centro privado,"Sánchez Cotán, 8, local 3                                                       ",41980,697766892
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,Los Duendes,41019694,Centro privado,"Andrés Molina Moles, 24",41980,647589420
 41007,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,La Algaba,Centro Privado de Educación Infantil,Pipo,41022103,Centro privado,"Peligro, s/n",41980,617561894
@@ -28224,7 +28221,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,Cinco lobitos tiene la loba,41020271,Centro privado,"Vereda de San Agustín, 68                                                       ",41510,635303067
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,El Tobogán,41021718,Centro privado,"Mariano José de Larra, 27-local",41510,605044136
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,La Abejita Traviesa 2,41022681,Centro privado,"San Juan, 14, Puerta 6",41510,670815632
-41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,Mis Primeros Pasos,41018318,Centro privado,"Alconchel, esquina c/ Encina, s/n",41510,637481485
+41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,Mis Primeros Pasos,41018318,Centro privado,"Alconchel, esquina c/ Encina, s/n                                               ",41510,637481485
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,Piolín,41019657,Centro privado,"Benajete, 3 y 5",41510,687587853
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Centro Privado de Educación Infantil,Popiz,41022176,Centro privado,"Antonio Machado, 61",41510,629443304
 41058,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Mairena del Alcor,Colegio de Educación Infantil y Primaria,Antonio González Álvarez,41602326,Centro público,"Jaén, s/n                                                                       ",41510,955649510
@@ -28632,8 +28629,8 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrada Familia,41005002,Centro concertado,"Pozo, 4                                                                         ",41003,954370245
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrada Familia de Urgel,41006134,Centro concertado,"Marqués de Nervión, 13                                                          ",41005,954581470
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrado Corazón,41005129,Centro concertado,"Virgen de los Buenos Libros, 2                                                  ",41002,954220994
-41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrado Corazón de Jesús,41006560,Centro concertado,"Previsión, 4                                                                    ",41008,954354800
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrado Corazón de Jesús,41006146,Centro concertado,"Rico Cejudo, 15                                                                 ",41005,954572561
+41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Sagrado Corazón de Jesús,41006560,Centro concertado,"Previsión, 4                                                                    ",41008,954354800
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Salesianos de San Pedro,41005440,Centro concertado,"Condes de Bustillo, 17                                                          ",41010,954331488
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,Salesianos Santísima Trinidad,41005208,Centro concertado,"María Auxiliadora, 18                                                           ",41008,954410109
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Docente Privado,San Agustín,41006456,Centro concertado,"Salto de Alvarado, 36                                                           ",41007,954514166
@@ -28746,7 +28743,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Fresa,41017961,Centro privado,"Afán de Ribera, 145",41006,655379711
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Fresa Triana,41022255,Centro privado,"de Coria, 27, Local",41010,655379711
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Fresa 2,41018768,Centro privado,"Ntra. Sra. de los Dolores, 27, Local                                            ",41006,655379711
-41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Full Moon,41019712,Centro privado,"Valladares, 4 y 6",41010,954331231
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Futuritos,41015007,Centro privado,"Doctor Hermosilla Molina, 2, local 2",41020,955272972
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Gente Menuda,41004678,Centro privado,"Andalucía Residencial  2ª Fase, Bloque 1, Bajo A                                ",41020,954404687
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Gente Menuda 2,41015573,Centro privado,"Campo de la Verdad, local 5                                                     ",41020,954476284
@@ -28806,7 +28802,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mary Poppins,41011063,Centro privado,"Vicente Aleixandre, s/n",41013,645994600
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mary Poppins 2,41020568,Centro privado,"Cardenal Bueno Monreal, 32. Acc. B",41013,645994600
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Más de Mil Sonrisas,41023570,Centro privado,"Carretera de Carmona, 30                                                        ",41008,
-41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Menudo Mundo,41022486,Centro privado,"Gustavo Gallardo, 10-12",41013,625840051
+41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Menudo Mundo,41022486,Centro privado,"Gustavo Gallardo, 10-12                                                         ",41013,625840051
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mi Bombón,41018719,Centro privado,"Mallorca, 34                                                                    ",41014,609356236
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mi Cole Buhaira,41023201,Centro privado,"Blanco White, 7, Planta Baja, Local A (A1)                                      ",41018,680324763
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mi Cole Buhaira 2,41023223,Centro privado,"Blanco White, 7, planta baja, local A (A2)                                      ",41018,680324763
@@ -28819,6 +28815,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mil Sonrisas,41021135,Centro privado,"Dinastía Músicos Palatín, 7, local 5",41008,653412354
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Miniclub Pumuky,41022221,Centro privado,"Esperanza de Triana, 29-31",41010,628761066
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mis Mochuelos,41023417,Centro privado,"El Gordito, 1                                                                   ",41007,
+41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mis Raíces,41017065,Centro privado,"Mar Menor, 17-18                                                                ",41015,648513556
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mis Sueños,41021861,Centro privado,"Alonso Cano, 10",41005,954105589
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mis Sueños 2,41022541,Centro privado,"Doña María de Molina, 43",41005,955265517
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Mundo Mágico,41020192,Centro privado,"Ildefonso Marañón Lavín, 21, Acc. A",41019,675400217
@@ -28866,7 +28863,6 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Smile Ronda Histórica,41020349,Centro privado,"San Alonso de Orozco, 3",41003,954541272
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Snoopy,41022735,Centro privado,"Marqués de Paradas, 29                                                          ",41001,656946601
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Snoopy Burbujas,41023995,Centro privado,"Marqués de Paradas,29  (local 2)                                                ",41001,
-41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Snoopy II,41017065,Centro privado,"Mar Menor, 17-18",41015,648513556
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Snoopy 6,41018331,Centro privado,"Sábalo, 5",41015,954905010
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Snoopysol,41022085,Centro privado,"Camilo José Cela, 1, local 13A y 13B",41018,954644466
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Centro Privado de Educación Infantil,Soletes,41018823,Centro privado,"Dr. Nieto Barrera, Portal B-Bajo, pta. 1",41020,954409701
@@ -28951,7 +28947,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Miguel Hernández,41009093,Centro público,"Éfeso, 3. Polígono San Pablo, Barrio C",41007,671530030
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Ntra. Sra. de la Paz,41004447,Centro público,"General Merry, s/n                                                              ",41013,955623505
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Ntra. Sra. del Águila,41601711,Centro público,"Águila Marina, s/n                                                              ",41006,955623626
-41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,NUEVO,41023806,Centro público,"Manuel Luna. Políg. San Pablo, Barrio E, 3                                      ",41007,
+41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,NUEVO,41023806,Centro público,"Manuel Luna, 3                                                                  ",41007,
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Ortiz de Zúñiga,41010678,Centro público,"Ramón y Cajal, s/n                                                              ",41005,671537810
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Pablo Ruiz Picasso,41601553,Centro público,"Corral Barquillero, s/n                                                         ",41015,955623621
 41091,COMUNIDAD AUTÓNOMA DE ANDALUCÍA,Sevilla,Sevilla,Colegio de Educación Infantil y Primaria,Pablo VI,41004605,Centro público,"La Revoltosa, 1. Bda. Juan XXIII                                                ",41006,955623526
@@ -33776,7 +33772,7 @@ ine,COMUNIDAD AUTÓNOMA,PROVINCIA,localidad,DENOMINACIÓN GENÉRICA,DENOMINACIÓ
 48094,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Olabarri,Escuela Infantil,IGORREKO HAURRESKOLA-INAZIO ZUBIZARRETA,48016674,Centro público,Olabarri 33,48140,946315069
 48094,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Olabarri,Instituto de Educación Secundaria,ARRATIA,48008069,Centro público,Olabarri 32,48140,944287934
 48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Centro Privado de Educación Infantil,PLAZA GAIN IKASTOLA,48010404,Centro privado,"ERRIBERA, 9.",48700,946831416
-48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Centro Privado de Educación Infantil Primaria y Secundaria,ZUBI ZAHAR IKASTOLA,48006504,Centro concertado,"IBAIONDO,15",48700,946831416
+48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Centro Privado de Educación Infantil Primaria y Secundaria,ZUBI-ZAHAR IKASTOLA,48006504,Centro concertado,Ibaiondo 15                                                                     ,48700,946831416
 48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Centro Privado de Educación Secundaria,NUESTRA SEÑORA DE LA ANTIGUA,48006531,Centro privado,Kamiñazpi 13                                                                    ,48700,
 48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Colegio de Educación Infantil y Primaria,ZALDUPE,48010350,Centro público,Zaldubide 15,48700,946832004/946134008
 48073,COMUNIDAD AUTÓNOMA DEL PAÍS VASCO,Bizkaia,Ondarroa,Escuela Infantil,ONDARROAKO HAURRESKOLA,48016935,Centro público,San Ignazio 35,48700,946831268
