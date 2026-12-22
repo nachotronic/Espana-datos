@@ -6878,6 +6878,14 @@
 "files": 46,
 "h": "a567ae9169c61564bcb3a862a35582ae"
 },
+"nacionalitat/cens_seccio.csv.gz": {
+"files": 987492,
+"h": "1c99607b2e8d6e24b1bb8f452e8f8ce2",
+"p": "2026"
+},
+"nacionalitat/cens_taules.json": {
+"h": "73f0cc64adfef3d6effde3eed5d28e90"
+},
 "nacionalitat/edat_nacionalitat.csv.gz": {
 "files": 1952400,
 "h": "e677ebe2fc3f649237af9700d4217d32",
@@ -6944,6 +6952,11 @@
 },
 "provincia/ine_series.json": {
 "h": "238a359ea8714987b97f303aa401f5a9"
+},
+"rcp/rcp.csv": {
+"files": 6683,
+"h": "40e19d74d133d3cf5b77365d44cf5c81",
+"p": "2026-01"
 },
 "sidamun/detall.csv": {
 "files": 8129,

@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-22 06:10 UTC
+Última ejecución: 2026-12-22 08:18 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@
 | provincia — INE, sèries de la província | ok | 2026-12-16 02:37 | 2026-12-16 02:37 | mensual |
 | emex — Idescat, El municipi en xifres | — | — | — | anual |
 | educacio — Departament d'Educació i INE, cens 2021 | — | — | — | anual |
-| nacionalitat — INE i Idescat, població per nacionalitat | avís | — | 2026-12-10 14:55 | anual |
+| nacionalitat — INE i Idescat, població per nacionalitat | avís | — | 2026-12-22 08:12 | anual |
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
 | conjuntura — SEPE, atur i contractes | ok | 2026-12-16 11:29 | 2026-12-16 11:29 | mensual |
 | emergencies — Bombers, Agents Rurals i incendis forestals | — | — | — | mensual (Bombers) / anual |
@@ -63,7 +63,7 @@
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
-| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
+| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries i despesa en seguretat i policia local (Ministerio de Hacienda, CONPREL) | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
 | ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-16 03:02 | 2026-12-16 03:02 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | — | — | — | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-16 02:47 | 2026-12-16 02:47 | mensual |
@@ -84,13 +84,20 @@
 | sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-22 03:51 | 2026-12-22 03:51 | anual |
 | caixabank — CaixaBank Research, Economia en temps real: despesa amb targeta, habitatge, salaris i turisme | ok | 2026-12-21 12:19 | 2026-12-21 12:19 | mensual |
 | colegiats — INE, professionals sanitaris col·legiats (metges, infermers, farmacèutics i dentistes) per província | — | — | — | anual |
+| rcp — Registre Central de Personal: empleats públics, Guardia Civil, Policia Nacional i militars per província | — | — | — | semestral |
 
 ## Detalle de la última ejecución
 
-### sidamun: ok (8333 s)
+### Datos cambiados fuera del Action
+
+rcp
+
+### nacionalitat: avís (340 s)
 
 ```
-SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 8129 municipios (1380 nuevos, faltan 3)
+cens anual per secció (52 taules): 987492 files, anys 2026-2026, 36702 seccions, 8132 municipis
+idescat: ERROR HTTPError: 400 Client Error: 400 for url: https://api.idescat.cat/taules/v2/censph/6000?lang=ca
+tablas Girona: {'nacionalitats': [33578, 33588, 33658, 33688, 33694, 33700, 33706, 33712, 33718, 33724, 33730, 33736, 33742, 33748, 33754, 33760, 33766, 33772, 33778, 33784, 33790, 33796, 33802, 33808, 33814, 33820, 33826, 33832, 33838, 33844, 33850, 33856, 33862, 33868, 33874, 33880, 33886, 33892, 33898, 33904, 33910, 33916, 33922, 33928, 33934, 33940, 33946, 33952, 33958, 33964, 33970, 33976], 'edat_nacionalitat': [33577, 33587, 33657, 33687, 33693, 33699, 33705, 33711, 33717, 33723, 33729, 33735, 33741, 33747, 33753, 33759, 33765, 33771, 33777, 33783, 33789, 33795, 33801, 33807, 33813, 33819, 33825, 33831, 33837, 33843, 33849, 33855, 33861, 33867, 33873, 33879, 33885, 33891, 33897, 33903, 33909, 33915, 33921, 33927, 33933, 33939, 33945, 33951, 33957, 33963, 33969, 33975]}
 
-Novetat: revisio
+Novetat: nou
 ```
