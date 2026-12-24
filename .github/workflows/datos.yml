@@ -115,9 +115,18 @@ jobs:
           npm install --no-save --prefix /tmp/pw playwright@1.49.1
           /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
           NODE_PATH=/tmp/pw/node_modules node scripts/partir/compila.js web
+      # Una página corta por municipio (es/municipios/…), sitemap.xml, robots.txt y llms.txt, para que Google los encuentre
+      - name: Páginas por municipio para buscadores
+        continue-on-error: true
+        run: |
+          cd "$RUNNER_TEMP" && npm pack --silent maplibre-gl@4.7.1 && tar xzf maplibre-gl-4.7.1.tgz && cd "$GITHUB_WORKSPACE"
+          MAPLIBRE_DIST="$RUNNER_TEMP/package/dist" NODE_PATH=/tmp/pw/node_modules node scripts/referencia/fitxes_estatiques.mjs web https://nachotronic.github.io/Espana-datos/
+          du -sh web/es
       - name: Textos fijos de la página
         run: |
           sed -i 's/Girona en xifres/España en cifras/g; s/dels 221 municipis de la província de Girona/dels municipis d'"'"'Espanya/g; s/com és cada poble de Girona/cómo es cada pueblo de España/g; s#nachotronic.github.io/girona-dades#nachotronic.github.io/Espana-datos#g; s#github.com/nachotronic/girona-dades#github.com/nachotronic/Espana-datos#g' web/*.html
+          # Cabecera en castellano para Google y al compartir (título, descripción, imagen de España en cifras)
+          if [ -f scripts/referencia/capcalera.py ]; then python scripts/referencia/capcalera.py web espana https://nachotronic.github.io/Espana-datos/; fi
           sed -i -E "s/(href|src)=\"([a-z0-9-]+\.(css|js))\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" web/*.html
           sed -i -E "s/fetch\(([\"\`])(datos\/[^\"\`?]+)\1/fetch(\1\2?v=${GITHUB_SHA::8}\1/g" web/*.js
           du -sh web web/datos
