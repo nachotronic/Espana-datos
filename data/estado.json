@@ -136,12 +136,12 @@
  },
  "energia": {
   "estat": "ok",
-  "intent": "2026-12-22T16:08:44Z",
-  "ok": "2026-12-22T16:08:44Z",
+  "intent": "2026-12-28T11:52:47Z",
+  "ok": "2026-12-28T11:52:47Z",
   "falla": 0,
   "falla_des": null,
   "durada": 14,
-  "resum": "cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)"
+  "resum": "recarga (DGT): 12246 estaciones, 36443 puntos de carga, 99.8% con municipio, 5378 de 50 kW o más\ncobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)\n\nNovetat: nou"
  },
  "estudis_cens": {
   "estat": "ok",
@@ -242,6 +242,15 @@
   "durada": 292,
   "resum": "709, 'MU': 8105}\nE20091: 238064 filas de votos, zonas {'SE': 35544, 'MU': 8108}\nE20141: 325232 filas de votos, zonas {'SE': 36137, 'MU': 8115}\nE20191: 300851 filas de votos, zonas {'SE': 36296, 'MU': 8130}\nE20241: 281851 filas de votos, zonas {'SE': 36490, 'MU': 8131}\nM20071: 23030 filas de votos, zonas {'MU': 8074}\nM20111: 188555 filas de votos, zonas {'SE': 35922, 'MU': 8079}\nM20151: 211596 filas de votos, zonas {'SE': 36200, 'MU': 8088}\nM20191: 215338 filas de votos, zonas {'SE': 36291, 'MU': 8121}\nM20231: 210773 filas de votos, zonas {'SE': 36415, 'MU': 8086}\nG19771: 39980 filas de votos, zonas {'MU': 7984}\nG19791: 40455 filas de votos, zonas {'MU': 7994}\nG19821: 46591 filas de votos, zonas {'MU': 7906}\nG19861: 41267 filas de votos, zonas {'MU': 8038}\nG19891: 41839 filas de votos, zonas {'MU': 8060}\nG19931: 41208 filas de votos, zonas {'MU': 8082}\nG19961: 34158 filas de votos, zonas {'MU': 8090}\nG20001: 36259 filas de votos, zonas {'MU': 8102}\nE19871: 49356 filas de votos, zonas {'MU': 8054}\nE19891: 47792 filas de votos, zonas {'MU': 8057}\nE19941: 45635 filas de votos, zonas {'MU': 8087}\nE19991: 43342 filas de votos, zonas {'MU': 8097}\nM19791: 16874 filas de votos, zonas {'MU': 7644}\nM19831: 18368 filas de votos, zonas {'MU': 7760}\nM19871: 20292 filas de votos, zonas {'MU': 7941}\nM19911: 21461 filas de votos, zonas {'MU': 8025}\nM19951: 21318 filas de votos, zonas {'MU': 8044}\nM19991: 21663 filas de votos, zonas {'MU': 8031}\nM20031: 22109 filas de votos, zonas {'MU': 8067}"
  },
+ "medi_ambient": {
+  "estat": "ok",
+  "intent": "2026-12-28T12:38:22Z",
+  "ok": "2026-12-28T12:38:22Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 160,
+  "resum": "aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']\n\nNovetat: revisio"
+ },
  "mitma": {
   "estat": "ok",
   "intent": "2026-12-22T14:10:21Z",
@@ -313,6 +322,15 @@
   "falla_des": null,
   "durada": 10,
   "resum": "Registro Central de Personal: 14 boletines (2019-07 a 2026-01), 52 provincias\nJaén 2026-01: 42,955 empleados públicos, 1,407 guardias civiles, 522 policías nacionales"
+ },
+ "risc_incendi": {
+  "estat": "ok",
+  "intent": "2026-12-28T12:36:13Z",
+  "ok": "2026-12-28T12:36:13Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 129,
+  "resum": "EFFIS: 9569 incendios 2016-2026, 1,599,219 ha\nquemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio\n\nNovetat: nou"
  },
  "sidamun": {
   "estat": "ok",

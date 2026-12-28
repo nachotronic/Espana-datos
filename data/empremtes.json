@@ -1263,6 +1263,10 @@
 "h": "bcdd01d5c1780eeb99a04bc3120f2446",
 "p": "2025"
 },
+"energia/recarrega.csv": {
+"files": 12246,
+"h": "ea0f083e9088433cc6faefd537df6b8f"
+},
 "estudis_cens/estudis.csv.gz": {
 "files": 521478,
 "h": "a74bcb8ef7e95cb8068da4b464a30227",
@@ -1338,6 +1342,18 @@
 "files": 1272,
 "h": "39ee7a3a25269aed55f778558c6dd081",
 "p": "2025-07"
+},
+"incendis/cremat.csv": {
+"files": 11483,
+"h": "2a3a61b42e4fdb0be2f41c8d9e4c398e",
+"p": "2026"
+},
+"incendis/cremat_unio.csv": {
+"files": 5795,
+"h": "cd787de032bc86e78d9fad93bfd5e18d"
+},
+"incendis/perimetres.geojson": {
+"h": "40ce0e4caaa69598ac0928750d80d7b1"
 },
 "ine/atlas_renta/31016_01.csv.gz": {
 "files": 22380,
@@ -4395,6 +4411,20 @@
 "mapaelectoral/vots_M20231.csv.gz": {
 "files": 210773,
 "h": "9906b338fcb2ba1b9d2a8fdfe503be6b"
+},
+"medi_ambient/aire_anual.csv": {
+"files": 7208,
+"h": "216992d64e4f631bd6d2dabecf295c96",
+"p": "2024"
+},
+"medi_ambient/aire_estacions.csv": {
+"files": 628,
+"h": "c15eb6037d79805a43699da229a380a4"
+},
+"medi_ambient/aire_mensual.csv": {
+"files": 85123,
+"h": "9e2756ac80e11de1e1f75f883eabd9af",
+"p": "2024-12"
 },
 "mitma/32100500_tabla-3-1.csv": {
 "files": 71,
