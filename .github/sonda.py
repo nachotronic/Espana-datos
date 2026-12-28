@@ -6,8 +6,8 @@ def g(u, **k):
         r = s.get(u, timeout=240, **k); print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content)); return r
     except Exception as e:
         print("ERR", e)
-r = g("https://nap.dgt.es/datex2/v3/miterd/EnergyInfrastructureTablePublication/electrolineras.xml")
-if r is not None and r.ok:
+if 0: r = g("https://nap.dgt.es/datex2/v3/miterd/EnergyInfrastructureTablePublication/electrolineras.xml")
+if 0:
     t = r.text; print(t[:4000]); print("sites", t.count("energyInfrastructureSite>"))
     i = t.find("energyInfrastructureSite", 6000); print(t[i:i+6000])
 r = g("https://forest-fire.emergency.copernicus.eu/downloads/data.request.form/effis_layer.zip")
@@ -15,9 +15,9 @@ if r is not None and r.ok and r.content[:2] == b"PK":
     z = zipfile.ZipFile(io.BytesIO(r.content)); print(z.namelist())
     import geopandas as gpd
     open("/tmp/e.zip", "wb").write(r.content)
-    df = gpd.read_file("/tmp/e.zip")
+    df = gpd.read_file("/vsizip//tmp/e.zip/effis_layer/modis.ba.poly.shp"); print(z.read("effis_layer/readme.txt").decode(errors="replace")[:3000])
     print(df.columns.tolist(), len(df), df.crs); es = df[df["COUNTRY"] == "ES"] if "COUNTRY" in df else df
-    print(len(es)); print(es.drop(columns="geometry").head(10).to_string())
+    print(len(es)); print(es.drop(columns="geometry").head(10).to_string()); print(es.drop(columns="geometry").describe(include="all").to_string()[:3000])
     for c in es.columns:
         if "DATE" in c.upper(): print(c, es[c].astype(str).str[:4].value_counts().sort_index().to_dict())
 for u in ["https://sdi.eea.europa.eu/catalogue/srv/api/records/30e5d599-6bc1-408d-9e65-a10e433b81ef/formatters/json",
