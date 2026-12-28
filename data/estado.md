@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-28 12:24 UTC
+Última ejecución: 2026-12-28 12:41 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@
 | demografia — Naixements, defuncions i causes de mort (INE), defuncions per ABS (CatSalut) i noms dels nadons (Idescat) | ok | 2026-12-22 14:31 | 2026-12-22 14:31 | setmanal/mensual |
 | transit — Accidents de trànsit: Servei Català de Trànsit, DGT (vies urbanes) i Mossos | — | — | — | anual/mensual |
 | cultura — Cultura: biblioteques públiques (DadesBib), equipaments, entitats, arxius, llibreries, Programa.cat i agenda cultural | — | — | — | anual |
-| medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | ok | 2026-12-28 11:54 | 2026-12-28 11:54 | diari/anual |
+| medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | ok | 2026-12-28 12:38 | 2026-12-28 12:38 | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
 | energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-28 11:52 | 2026-12-28 11:52 | setmanal/anual |
 | carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | — | — | — | diari |
@@ -59,7 +59,7 @@
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
-| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | ok | 2026-12-28 12:22 | 2026-12-28 12:22 | anual |
+| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | ok | 2026-12-28 12:36 | 2026-12-28 12:36 | anual |
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
@@ -88,11 +88,19 @@
 
 ## Detalle de la última ejecución
 
-### risc_incendi: ok (132 s)
+### risc_incendi: ok (129 s)
 
 ```
 EFFIS: 9569 incendios 2016-2026, 1,599,219 ha
 quemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio
 
 Novetat: nou
+```
+
+### medi_ambient: ok (160 s)
+
+```
+aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']
+
+Novetat: revisio
 ```

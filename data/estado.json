@@ -244,12 +244,12 @@
  },
  "medi_ambient": {
   "estat": "ok",
-  "intent": "2026-12-28T11:54:32Z",
-  "ok": "2026-12-28T11:54:32Z",
+  "intent": "2026-12-28T12:38:22Z",
+  "ok": "2026-12-28T12:38:22Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 118,
-  "resum": "aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']\n\nNovetat: nou"
+  "durada": 160,
+  "resum": "aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']\n\nNovetat: revisio"
  },
  "mitma": {
   "estat": "ok",
@@ -325,11 +325,11 @@
  },
  "risc_incendi": {
   "estat": "ok",
-  "intent": "2026-12-28T12:22:12Z",
-  "ok": "2026-12-28T12:22:12Z",
+  "intent": "2026-12-28T12:36:13Z",
+  "ok": "2026-12-28T12:36:13Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 132,
+  "durada": 129,
   "resum": "EFFIS: 9569 incendios 2016-2026, 1,599,219 ha\nquemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio\n\nNovetat: nou"
  },
  "sidamun": {

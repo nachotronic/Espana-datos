@@ -14,7 +14,7 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 03014009,Alacant - Rabassa,Alicante/Alacant,03014,industrial,suburbana,38.35111,-0.51389,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 03031002,Benidorm,Benidorm,03031,background,suburbana,38.57139,-0.14667,2022-01-01,2024-12-31,NO2 O3,CCAA Com. Valenciana
 03065006,Elx-Agroalimentari,Elche/Elx,03065,background,suburbana,38.24222,-0.68278,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
-03065007,Elx-Parc De Bombers,Elche/Elx,03065,traffic,urbana,38.25917,-0.7175,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+03065007,Elx-Parc de Bombers,Elche/Elx,03065,traffic,urbana,38.25917,-0.7175,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 03066003,Elda-Lacy,Elda,03066,background,suburbana,38.45472,-0.80333,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 03099002,Orihuela,Orihuela,03099,background,suburbana,38.08472,-0.85278,2022-01-01,2024-12-31,CO NO2 O3 PM2.5 SO2,CCAA Com. Valenciana
 03105001,El Pinós,Pinoso,03105,background,rural,38.45167,-1.06472,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
@@ -22,12 +22,12 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 03140001,Villena Parque Feria,Villena,03140,background,urbana,38.63943,-0.87241,2023-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Com. Valenciana
 04013004,Mediterráneo,Almería,04013,traffic,urbana,36.84133,-2.44672,2022-01-03,2024-12-31,CO NO2 O3 PM10 PM2.5,CCAA Andalucía
 04013005,El Boticario,Almería,04013,background,suburbana,36.86495,-2.3905,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Andalucía
-04013006,Puerto De Almería,Almería,04013,industrial,urbana,36.8368,-2.4779,2024-01-01,2024-12-31,PM10,CCAA Andalucía
+04013006,Puerto de Almería,Almería,04013,industrial,urbana,36.8368,-2.4779,2024-01-01,2024-12-31,PM10,CCAA Andalucía
 04022001,Bédar,Bédar,04022,background,suburbana,37.19299,-1.97908,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 04024001,Benahadux,Benahadux,04024,industrial,urbana,36.9231,-2.46322,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
-04032005,Pza. Del Castillo,Carboneras,04032,industrial,urbana,36.9968,-1.8954,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
-04035002,Palomares,Cuevas Del Almanzora,04035,industrial,rural,37.255,-1.7817,2022-01-01,2023-12-31,NO2 SO2,CCAA Andalucía
-04035003,Villaricos Cc,Cuevas Del Almanzora,04035,industrial,urbana,37.2661,-1.7699,2023-01-01,2023-12-31,PM10,CCAA Andalucía
+04032005,Pza. del Castillo,Carboneras,04032,industrial,urbana,36.9968,-1.8954,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
+04035002,Palomares,Cuevas del Almanzora,04035,industrial,rural,37.255,-1.7817,2022-01-01,2023-12-31,NO2 SO2,CCAA Andalucía
+04035003,Villaricos Cc,Cuevas del Almanzora,04035,industrial,urbana,37.2661,-1.7699,2023-01-01,2023-12-31,PM10,CCAA Andalucía
 04066003,Rodalquilar,Níjar,04066,industrial,suburbana,36.84745,-2.03819,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Andalucía
 04066007,La Joya,Níjar,04066,industrial,rural,36.95,-1.96148,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
 04066009,La Granatilla,Níjar,04066,industrial,suburbana,36.9581,-2.1592,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Andalucía
@@ -35,83 +35,83 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 05019002,Ávila 2,Ávila,05019,background,suburbana,40.66472,-4.70083,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 06015001,Badajoz,Badajoz,06015,background,urbana,38.88759,-7.01139,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Extremadura
 06016999,Barcarrota,Barcarrota,06016,background,rural,38.47278,-6.92333,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-06022001,Burguillos Del Cerro,Burguillos Del Cerro,06022,background,suburbana,38.37031,-6.58865,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
-06070001,Jerez De Los Caballeros,Jerez De Los Caballeros,06070,background,suburbana,38.32656,-6.75742,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
-06081001,Medina De Las Torres,Medina De Las Torres,06081,background,suburbana,38.33897,-6.41548,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
+06022001,Burguillos del Cerro,Burguillos del Cerro,06022,background,suburbana,38.37031,-6.58865,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
+06070001,Jerez de los Caballeros,Jerez de los Caballeros,06070,background,suburbana,38.32656,-6.75742,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
+06081001,Medina de las Torres,Medina de las Torres,06081,background,suburbana,38.33897,-6.41548,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Extremadura
 06083001,Merida,Mérida,06083,background,urbana,38.90622,-6.33923,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Extremadura
 06158001,Zafra,Zafra,06158,background,suburbana,38.42795,-6.39735,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Extremadura
 07003001,S'Albufera,Alcúdia,07003,background,rural,39.79117,3.07525,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
-07003004,Alcudia I,Alcúdia,07003,background,rural,39.83482,3.14543,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07003004,Alcudia i,Alcúdia,07003,background,rural,39.83482,3.14543,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
 07010001,Hospital Joan March,Bunyola,07010,background,rural,39.67883,2.68778,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Baleares
-07015001,Ciutadella De Menorca,Ciutadella De Menorca,07015,background,suburbana,40.01061,3.85758,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Baleares
+07015001,Ciutadella de Menorca,Ciutadella de Menorca,07015,background,suburbana,40.01061,3.85758,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Baleares
 07019001,Menut,Escorca,07019,background,rural,39.83025,2.90072,2022-01-01,2024-12-31,O3,CCAA Islas Baleares
 07026001,Can Misses,Eivissa,07026,industrial,urbana,38.91503,1.41542,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
 07026002,Dalt Vila,Eivissa,07026,industrial,urbana,38.90719,1.43489,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Islas Baleares
 07032002,Pous,Mahón,07032,industrial,urbana,39.89092,4.25297,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
-07032003,Port De Mao,Mahón,07032,industrial,suburbana,39.89259,4.25703,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07032003,Port de Mao,Mahón,07032,industrial,suburbana,39.89259,4.25703,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
 07032999,Mahón,Mahón,07032,background,rural,39.87611,4.32389,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-07040002,Foners,Palma De Mallorca,07040,traffic,urbana,39.57125,2.65703,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Baleares
-07040003,Bellver,Palma De Mallorca,07040,background,suburbana,39.56453,2.62169,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
-07040004,Uib-Parc Bit,Palma De Mallorca,07040,background,rural,39.63556,2.64806,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Islas Baleares
-07040005,La Misericòrdia,Palma De Mallorca,07040,background,urbana,39.57439,2.64761,2022-03-08,2024-11-06,PM2.5,CCAA Islas Baleares
-07040006,Sant Joan De Déu,Palma De Mallorca,07040,industrial,urbana,39.54769,2.70111,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
-07040007,Son Llatzer,Palma De Mallorca,07040,industrial,suburbana,39.5727,2.7031,2024-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07040002,Foners,Palma de Mallorca,07040,traffic,urbana,39.57125,2.65703,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Baleares
+07040003,Bellver,Palma de Mallorca,07040,background,suburbana,39.56453,2.62169,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07040004,Uib-Parc Bit,Palma de Mallorca,07040,background,rural,39.63556,2.64806,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Islas Baleares
+07040005,La Misericòrdia,Palma de Mallorca,07040,background,urbana,39.57439,2.64761,2022-03-08,2024-11-06,PM2.5,CCAA Islas Baleares
+07040006,Sant Joan de Déu,Palma de Mallorca,07040,industrial,urbana,39.54769,2.70111,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07040007,Son Llatzer,Palma de Mallorca,07040,industrial,suburbana,39.5727,2.7031,2024-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
 07042001,Can Llompart,Pollença,07042,background,rural,39.8408,3.0282,2022-01-01,2023-11-27,NO2 O3 PM10 SO2,CCAA Islas Baleares
 07044001,Sa Pobla,Pobla (Sa),07044,background,rural,39.74847,3.016,2022-01-04,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
-07046001,Sant Antoni De Portmany,Sant Antoni De Portmany,07046,background,suburbana,38.99439,1.31014,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Islas Baleares
-07054001,Torrent-Santa Eulalia,Santa Eulalia Del Río,07054,background,rural,38.9358,1.43291,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
+07046001,Sant Antoni de Portmany,Sant Antoni de Portmany,07046,background,suburbana,38.99439,1.31014,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Islas Baleares
+07054001,Torrent-Santa Eulalia,Santa Eulalia del Río,07054,background,rural,38.9358,1.43291,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Baleares
 08014001,Aiguafreda (Can Bellit),Aiguafreda,08014,background,rural,41.7711,2.2507,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
 08015021,Badalona (Mont-Roig - Ausiàs March),Badalona,08015,background,urbana,41.44398,2.23788,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Cataluña
-08015023,Badalona (Assemblea De Catalunya),Badalona,08015,background,urbana,41.45131,2.24824,2022-01-06,2024-12-31,PM10,CCAA Cataluña
+08015023,Badalona (Assemblea de Catalunya),Badalona,08015,background,urbana,41.45131,2.24824,2022-01-06,2024-12-31,PM10,CCAA Cataluña
 08019004,Barcelona (El Poblenou),Barcelona,08019,background,urbana,41.40388,2.20452,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
-08019028,Barcelona (Pl. De La Universitat),Barcelona,08019,traffic,urbana,41.3874,2.1649,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
+08019028,Barcelona (Pl. de la Universitat),Barcelona,08019,traffic,urbana,41.3874,2.1649,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
 08019042,Barcelona (Sants),Barcelona,08019,background,urbana,41.3788,2.1331,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
 08019043,Barcelona (L'Eixample),Barcelona,08019,traffic,urbana,41.3853,2.1538,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Cataluña
 08019044,Barcelona (Gràcia - Sant Gervasi),Barcelona,08019,traffic,urbana,41.39958,2.15239,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Cataluña
 08019045,Barcelona (Zona Universitària),Barcelona,08019,background,urbana,41.3849,2.1196,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
 08019050,Barcelona (Ciutadella),Barcelona,08019,background,urbana,41.3864,2.1874,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
 08019052,Barcelona (El Port Vell),Barcelona,08019,industrial,suburbana,41.37494,2.18684,2022-01-01,2024-12-31,PM10,CCAA Cataluña
-08019054,Barcelona (Parc De La Vall D'Hebron),Barcelona,08019,background,urbana,41.42608,2.14799,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
+08019054,Barcelona (Parc de la Vall D'Hebron),Barcelona,08019,background,urbana,41.42608,2.14799,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
 08019055,Barcelona (Ies Verdaguer),Barcelona,08019,background,urbana,41.3872,2.1867,2022-01-11,2024-12-31,PM10,CCAA Cataluña
 08019057,Barcelona (Palau Reial),Barcelona,08019,background,urbana,41.3875,2.1151,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Cataluña
 08019058,Barcelona (Observatori Fabra),Barcelona,08019,background,suburbana,41.4189,2.1237,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
 08022006,Berga (Poliesportiu),Berga,08022,background,suburbana,42.09791,1.84824,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
-08054001,Castellbisbal (Ceip Mare De Déu De Montserrat),Castellbisbal,08054,background,suburbana,41.47338,1.98202,2022-01-03,2024-12-31,PM10,CCAA Cataluña
+08054001,Castellbisbal (Ceip Mare de Déu de Montserrat),Castellbisbal,08054,background,suburbana,41.47338,1.98202,2022-01-03,2024-12-31,PM10,CCAA Cataluña
 08074005,Cubelles (Poliesportiu),Cubelles,08074,industrial,suburbana,41.2022,1.6722,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
-08089005,Gavà (Parc Del Mil·Leni),Gavà,08089,background,suburbana,41.30311,1.99152,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
+08089005,Gavà (Parc del Mil·Leni),Gavà,08089,background,suburbana,41.30311,1.99152,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
 08096014,Granollers (Francesc Macià),Granollers,08096,traffic,urbana,41.59867,2.28712,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
-08101001,L'Hospitalet De Llobregat (Av. Del Torrent Gornal),Hospitalet De Llobregat (L'),08101,background,urbana,41.3705,2.11497,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
+08101001,L'Hospitalet de Llobregat (Av. del Torrent Gornal),Hospitalet de Llobregat (L'),08101,background,urbana,41.3705,2.11497,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
 08102005,Igualada (La Masuca),Igualada,08102,industrial,suburbana,41.5776,1.6259,2022-01-01,2024-12-31,CO NO2 SO2,CCAA Cataluña
 08112003,Manlleu (Hospital Comarcal),Manlleu,08112,background,suburbana,42.00328,2.28727,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cataluña
-08113002,Manresa (Ceip La Font),Manresa,08113,traffic,suburbana,41.7277,1.8385,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
+08113002,Manresa (Ceip la Font),Manresa,08113,traffic,suburbana,41.7277,1.8385,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
 08113007,Manresa (Pl. D'Espanya),Manresa,08113,traffic,urbana,41.73028,1.82531,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
 08114006,Martorell (Poliesportiu Municipal),Martorell,08114,background,suburbana,41.4756,1.9232,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Cataluña
 08121013,Mataró (Passeig Dels Molins),Mataró,08121,background,urbana,41.54716,2.44325,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Cataluña
 08121014,Mataró (Laboratori D'Aigües),Mataró,08121,background,suburbana,41.55186,2.43729,2022-01-04,2024-12-31,PM10 PM2.5,CCAA Cataluña
-08123001,Molins De Rei (Ajuntament),Molins De Rei,08123,background,urbana,41.4136,2.016,2022-01-03,2023-12-31,PM10,CCAA Cataluña
-08124009,Mollet Del Vallès (Ap7 Km. 139),Mollet Del Vallès,08124,traffic,suburbana,41.5492,2.2121,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
-08125002,Montcada I Reixac (Pl. De Lluís Companys),Montcada I Reixac,08125,traffic,suburbana,41.4821,2.1885,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
-08125012,Montcada I Reixac (Ajuntament),Montcada I Reixac,08125,industrial,suburbana,41.47996,2.18727,2022-01-01,2024-12-28,PM10,CCAA Cataluña
-08125013,Montcada I Reixac (Can Sant Joan),Montcada I Reixac,08125,industrial,suburbana,41.4698,2.18423,2022-01-02,2024-12-31,PM10,CCAA Cataluña
-08136003,Montornès Del Vallès (Ceip Marinada),Montornès Del Vallès,08136,background,suburbana,41.55242,2.26525,2022-01-03,2023-12-31,PM10,CCAA Cataluña
+08123001,Molins de Rei (Ajuntament),Molins de Rei,08123,background,urbana,41.4136,2.016,2022-01-03,2023-12-31,PM10,CCAA Cataluña
+08124009,Mollet del Vallès (Ap7 Km. 139),Mollet del Vallès,08124,traffic,suburbana,41.5492,2.2121,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
+08125002,Montcada i Reixac (Pl. de Lluís Companys),Montcada i Reixac,08125,traffic,suburbana,41.4821,2.1885,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
+08125012,Montcada i Reixac (Ajuntament),Montcada i Reixac,08125,industrial,suburbana,41.47996,2.18727,2022-01-01,2024-12-28,PM10,CCAA Cataluña
+08125013,Montcada i Reixac (Can Sant Joan),Montcada i Reixac,08125,industrial,suburbana,41.4698,2.18423,2022-01-02,2024-12-31,PM10,CCAA Cataluña
+08136003,Montornès del Vallès (Ceip Marinada),Montornès del Vallès,08136,background,suburbana,41.55242,2.26525,2022-01-03,2023-12-31,PM10,CCAA Cataluña
 08137001,Montseny (La Castanya),Montseny,08137,background,rural,41.77934,2.35802,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
-08157003,Pallejà (Roca De Vilana),Pallejà,08157,industrial,suburbana,41.4153,1.9905,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
-08169008,El Prat De Llobregat (Jardins De La Pau),Prat De Llobregat (El),08169,background,suburbana,41.3215,2.09773,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
-08169009,El Prat De Llobregat (Cem Sagnier),Prat De Llobregat (El),08169,background,suburbana,41.32177,2.08214,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
+08157003,Pallejà (Roca de Vilana),Pallejà,08157,industrial,suburbana,41.4153,1.9905,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
+08169008,El Prat de Llobregat (Jardins de la Pau),Prat de Llobregat (El),08169,background,suburbana,41.3215,2.09773,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
+08169009,El Prat de Llobregat (Cem Sagnier),Prat de Llobregat (El),08169,background,suburbana,41.32177,2.08214,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
 08184006,Rubí (Ca N'Oriol),Rubí,08184,background,urbana,41.49208,2.0425,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
 08187012,Sabadell (Gran Via),Sabadell,08187,traffic,urbana,41.56118,2.10141,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
-08194008,Sant Adrià De Besòs (Olímpic),Sant Adrià De Besòs,08194,traffic,urbana,41.4256,2.2222,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
-08196001,Sant Andreu De La Barca (Ceip Josep Pla),Sant Andreu De La Barca,08196,traffic,urbana,41.4508,1.9749,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
+08194008,Sant Adrià de Besòs (Olímpic),Sant Adrià de Besòs,08194,traffic,urbana,41.4256,2.2222,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
+08196001,Sant Andreu de la Barca (Ceip Josep Pla),Sant Andreu de la Barca,08196,traffic,urbana,41.4508,1.9749,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
 08202001,Sant Celoni (Carles Damm),Sant Celoni,08202,background,suburbana,41.68905,2.49575,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cataluña
-08205002,Sant Cugat Del Vallès (Parc De Sant Francesc),Sant Cugat Del Vallès,08205,background,urbana,41.47677,2.08898,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Cataluña
-08245012,Santa Coloma De Gramenet (Balldovina),Santa Coloma De Gramenet,08245,background,urbana,41.44735,2.20951,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
-08251002,Santa Margarida I Els Monjos (Els Monjos),Santa Margarida I Els Monjos,08251,industrial,suburbana,41.32052,1.6642,2022-01-01,2024-12-31,PM10,CCAA Cataluña
-08251003,Santa Margarida I Els Monjos (La Ràpita),Santa Margarida I Els Monjos,08251,industrial,rural,41.3084,1.64734,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
-08252006,Barberà Del Vallès (Moragues - Montserrat),Barberà Del Vallès,08252,background,urbana,41.51268,2.12538,2022-01-01,2024-12-31,NO2,CCAA Cataluña
-08259002,Santa Maria De Palautordera (Martí Boada),Santa Maria De Palautordera,08259,background,rural,41.69127,2.44094,2022-01-01,2024-12-31,O3 PM2.5,CCAA Cataluña
-08260010,Santa Perpètua De Mogoda (Onze De Setembre),Santa Perpètua De Mogoda,08260,traffic,suburbana,41.52671,2.1838,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
+08205002,Sant Cugat del Vallès (Parc de Sant Francesc),Sant Cugat del Vallès,08205,background,urbana,41.47677,2.08898,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Cataluña
+08245012,Santa Coloma de Gramenet (Balldovina),Santa Coloma de Gramenet,08245,background,urbana,41.44735,2.20951,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Cataluña
+08251002,Santa Margarida i Els Monjos (Els Monjos),Santa Margarida i Els Monjos,08251,industrial,suburbana,41.32052,1.6642,2022-01-01,2024-12-31,PM10,CCAA Cataluña
+08251003,Santa Margarida i Els Monjos (La Ràpita),Santa Margarida i Els Monjos,08251,industrial,rural,41.3084,1.64734,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
+08252006,Barberà del Vallès (Moragues - Montserrat),Barberà del Vallès,08252,background,urbana,41.51268,2.12538,2022-01-01,2024-12-31,NO2,CCAA Cataluña
+08259002,Santa Maria de Palautordera (Martí Boada),Santa Maria de Palautordera,08259,background,rural,41.69127,2.44094,2022-01-01,2024-12-31,O3 PM2.5,CCAA Cataluña
+08260010,Santa Perpètua de Mogoda (Onze de Setembre),Santa Perpètua de Mogoda,08260,traffic,suburbana,41.52671,2.1838,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
 08263001,Sant Vicenç Dels Horts (Ribot - Sant Miquel),Sant Vicenç Dels Horts,08263,background,suburbana,41.39216,2.0098,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cataluña
-08263006,Sant Vicenç Dels Horts (Ceip Mare De Déu Del Rocio),Sant Vicenç Dels Horts,08263,industrial,suburbana,41.3988,2.0021,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
+08263006,Sant Vicenç Dels Horts (Ceip Mare de Déu del Rocio),Sant Vicenç Dels Horts,08263,industrial,suburbana,41.3988,2.0021,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
 08263007,Sant Vicenç Dels Horts (Àlaba),Sant Vicenç Dels Horts,08263,industrial,suburbana,41.40077,1.99963,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
 08274004,Súria (Ceip Francesc Macià),Súria,08274,traffic,rural,41.831,1.7553,2022-01-03,2024-12-31,PM10,CCAA Cataluña
 08279011,Terrassa (Pare Alegre),Terrassa,08279,traffic,urbana,41.55612,2.0074,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
@@ -120,32 +120,32 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 08298008,Vic (Estadi),Vic,08298,background,suburbana,41.93567,2.23857,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Cataluña
 08298010,Vic (Masferrer),Vic,08298,background,urbana,41.92928,2.2573,2022-01-04,2024-12-30,PM10,CCAA Cataluña
 08301004,Viladecans (Atrium),Viladecans,08301,background,suburbana,41.31348,2.01382,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
-08305006,Vilafranca Del Penedès (Zona Esportiva),Vilafranca Del Penedès,08305,background,suburbana,41.34682,1.68658,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
-08307006,Vilanova I La Geltrú (Ajuntament),Vilanova I La Geltrú,08307,background,urbana,41.22409,1.72629,2022-01-03,2024-12-31,PM10 PM2.5,CCAA Cataluña
-08307012,Vilanova I La Geltrú (Pl. De Les Danses De Vilanova),Vilanova I La Geltrú,08307,traffic,suburbana,41.21904,1.72125,2022-01-01,2024-12-31,CO NO2 SO2,CCAA Cataluña
-09018002,Aranda De Duero 2,Aranda De Duero,09018,traffic,urbana,41.66556,-3.68889,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Castilla y León
+08305006,Vilafranca del Penedès (Zona Esportiva),Vilafranca del Penedès,08305,background,suburbana,41.34682,1.68658,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
+08307006,Vilanova i la Geltrú (Ajuntament),Vilanova i la Geltrú,08307,background,urbana,41.22409,1.72629,2022-01-03,2024-12-31,PM10 PM2.5,CCAA Cataluña
+08307012,Vilanova i la Geltrú (Pl. de Les Danses de Vilanova),Vilanova i la Geltrú,08307,traffic,suburbana,41.21904,1.72125,2022-01-01,2024-12-31,CO NO2 SO2,CCAA Cataluña
+09018002,Aranda de Duero 2,Aranda de Duero,09018,traffic,urbana,41.66556,-3.68889,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Castilla y León
 09059003,Burgos 1,Burgos,09059,traffic,urbana,42.3508,-3.6756,2022-01-01,2023-12-31,CO NO2 PM10 SO2,CCAA Castilla y León
 09059006,Burgos 4,Burgos,09059,background,urbana,42.33611,-3.63611,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Castilla y León
 09059008,Burgos 6,Burgos,09059,traffic,urbana,42.3477,-3.6878,2024-02-21,2024-12-31,CO NO2 PM10 SO2,CCAA Castilla y León
-09209001,Medina De Pomar,Medina De Pomar,09209,background,rural,42.9519,-3.4753,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
-09219002,Miranda De Ebro 2,Miranda De Ebro,09219,industrial,urbana,42.68806,-2.94056,2022-01-01,2024-12-30,NO2 O3 PM10 SO2,CCAA Castilla y León
+09209001,Medina de Pomar,Medina de Pomar,09209,background,rural,42.9519,-3.4753,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
+09219002,Miranda de Ebro 2,Miranda de Ebro,09219,industrial,urbana,42.68806,-2.94056,2022-01-01,2024-12-30,NO2 O3 PM10 SO2,CCAA Castilla y León
 10037001,Cáceres,Cáceres,10037,background,urbana,39.4838,-6.34243,2022-01-01,2024-10-07,CO NO2 O3 PM10 SO2,CCAA Extremadura
 10148001,Plasencia,Plasencia,10148,background,suburbana,40.04374,-6.08481,2022-01-01,2024-12-31,CO NO2 O3 PM10,CCAA Extremadura
 10182001,Monfragüe,Toril,10182,background,rural,39.84375,-5.94301,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Extremadura
 11004006,E4:Rinconcillo,Algeciras,11004,industrial,urbana,36.1617,-5.4426,2022-01-01,2024-12-31,NO2 PM2.5 SO2,CCAA Andalucía
 11004007,Algeciras Eps,Algeciras,11004,industrial,urbana,36.13623,-5.45343,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-11006001,Arcos,Arcos De La Frontera,11006,industrial,suburbana,36.73975,-5.74372,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
+11006001,Arcos,Arcos de la Frontera,11006,industrial,suburbana,36.73975,-5.74372,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
 11008001,Los Barrios,Barrios (Los),11008,industrial,suburbana,36.17538,-5.48083,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 11008003,Colegio (S1),Barrios (Los),11008,industrial,urbana,36.18562,-5.48893,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
 11008006,Palmones (S5),Barrios (Los),11008,industrial,urbana,36.1747,-5.43277,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
 11008008,Cortijillos,Barrios (Los),11008,industrial,suburbana,36.19048,-5.43576,2022-01-01,2024-12-31,CO NO2 O3 PM2.5 SO2,CCAA Andalucía
 11008009,E2: Alcornocales,Barrios (Los),11008,background,rural,36.23386,-5.6635,2022-01-01,2024-12-27,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 11012002,Avda. Marconi,Cádiz,11012,traffic,urbana,36.50602,-6.26857,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-11020003,Cartuja,Jerez De La Frontera,11020,industrial,suburbana,36.66086,-6.11449,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
-11020004,Jerez-Chapmn,Jerez De La Frontera,11020,background,urbana,36.68855,-6.11724,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
-11022005,La Línea,Línea De La Concepción (La),11022,industrial,urbana,36.15937,-5.34836,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-11022007,E7:El Zabal,Línea De La Concepción (La),11022,background,urbana,36.17315,-5.34194,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
-11026001,Prado Rey,Prado Del Rey,11026,industrial,rural,36.79449,-5.53162,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+11020003,Cartuja,Jerez de la Frontera,11020,industrial,suburbana,36.66086,-6.11449,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
+11020004,Jerez-Chapmn,Jerez de la Frontera,11020,background,urbana,36.68855,-6.11724,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
+11022005,La Línea,Línea de la Concepción (La),11022,industrial,urbana,36.15937,-5.34836,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+11022007,E7:El Zabal,Línea de la Concepción (La),11022,background,urbana,36.17315,-5.34194,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
+11026001,Prado Rey,Prado del Rey,11026,industrial,rural,36.79449,-5.53162,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 11028001,Rio San Pedro,Puerto Real,11028,background,urbana,36.52283,-6.22517,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Andalucía
 11031001,San Fernando,San Fernando,11031,background,suburbana,36.46059,-6.20307,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 11033003,San Roque (S6),San Roque,11033,industrial,suburbana,36.21204,-5.43027,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Andalucía
@@ -162,26 +162,26 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 12028001,Benicassim,Benicasim/Benicàssim,12028,industrial,suburbana,40.06222,0.07278,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 12032001,Burriana,Burriana,12032,industrial,rural,39.89222,-0.065,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 12032005,Burriana Residencia,Burriana,12032,industrial,urbana,39.895,-0.08778,2022-01-01,2024-12-26,PM10 PM2.5,CCAA Com. Valenciana
-12040008,Castelló-Penyeta,Castellón De La Plana/Castelló De La Plana,12040,industrial,suburbana,40.01278,-0.05722,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Com. Valenciana
-12040009,Castelló-Ermita,Castellón De La Plana/Castelló De La Plana,12040,industrial,suburbana,39.95917,-0.03611,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
-12040010,Castelló-Grau,Castellón De La Plana/Castelló De La Plana,12040,industrial,suburbana,39.98194,0.01056,2022-01-01,2024-12-30,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-12040015,Castelló-Patronat D'Esports,Castellón De La Plana/Castelló De La Plana,12040,traffic,urbana,39.98889,-0.02611,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
-12040016,Castelló - Itc,Castellón De La Plana/Castelló De La Plana,12040,background,urbana,39.99583,-0.065,2022-01-01,2024-12-30,PM2.5,CCAA Com. Valenciana
-12040020,Castello Ceip La Marina,Castellón De La Plana/Castelló De La Plana,12040,industrial,suburbana,39.9694,0.0089,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+12040008,Castelló-Penyeta,Castellón de la Plana/Castelló de la Plana,12040,industrial,suburbana,40.01278,-0.05722,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Com. Valenciana
+12040009,Castelló-Ermita,Castellón de la Plana/Castelló de la Plana,12040,industrial,suburbana,39.95917,-0.03611,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
+12040010,Castelló-Grau,Castellón de la Plana/Castelló de la Plana,12040,industrial,suburbana,39.98194,0.01056,2022-01-01,2024-12-30,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+12040015,Castelló-Patronat D'Esports,Castellón de la Plana/Castelló de la Plana,12040,traffic,urbana,39.98889,-0.02611,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
+12040016,Castelló - Itc,Castellón de la Plana/Castelló de la Plana,12040,background,urbana,39.99583,-0.065,2022-01-01,2024-12-30,PM2.5,CCAA Com. Valenciana
+12040020,Castello Ceip la Marina,Castellón de la Plana/Castelló de la Plana,12040,industrial,suburbana,39.9694,0.0089,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 12046001,Cirat,Cirat,12046,background,rural,40.05417,-0.46833,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 12080007,Morella,Morella,12080,industrial,rural,40.63722,-0.09111,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Com. Valenciana
 12084003,Onda,Onda,12084,industrial,suburbana,39.96278,-0.23333,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Com. Valenciana
-12093004,Coratxar,Pobla De Benifassà (La),12093,industrial,rural,40.69167,0.08472,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
+12093004,Coratxar,Pobla de Benifassà (La),12093,industrial,rural,40.69167,0.08472,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
 12099001,Sant Jordi,San Jorge,12099,background,rural,40.55472,0.37278,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Com. Valenciana
 12120001,Torre Endomenech,Torre Endoménech,12120,background,rural,40.26944,-0.07889,2022-01-01,2024-12-31,CO NO2 O3 PM2.5 SO2,CCAA Com. Valenciana
 12124001,Vall D'Alba Pm,Vall D'Alba,12124,industrial,urbana,40.175,-0.03444,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Com. Valenciana
 12126003,La Vall D'Uixó,Vall D'Uixó (La),12126,background,suburbana,39.82361,-0.24444,2022-01-01,2024-12-31,CO NO2 O3 PM2.5 SO2,CCAA Com. Valenciana
-12129001,Vilafranca,Villafranca Del Cid,12129,background,suburbana,40.41667,-0.24917,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
+12129001,Vilafranca,Villafranca del Cid,12129,background,suburbana,40.41667,-0.24917,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Com. Valenciana
 12135004,Vila-Real-Pm,Villarreal/Vila-Real,12135,industrial,urbana,39.94167,-0.10583,2022-01-06,2024-12-29,PM10 PM2.5,CCAA Com. Valenciana
 12140002,Viver,Viver,12140,background,suburbana,39.93056,-0.60333,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-12141002,Zorita,Zorita Del Maestrazgo,12141,background,rural,40.735,-0.16944,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+12141002,Zorita,Zorita del Maestrazgo,12141,background,rural,40.735,-0.16944,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 13034002,Ciudad Real,Ciudad Real,13034,background,suburbana,38.9939,-3.9378,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cast. la Mancha
-13071015,Campo De Fútbol,Puertollano,13071,industrial,suburbana,38.682,-4.0886,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cast. la Mancha
+13071015,Campo de Fútbol,Puertollano,13071,industrial,suburbana,38.682,-4.0886,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cast. la Mancha
 13071017,Barrio 630,Puertollano,13071,industrial,suburbana,38.7027,-4.112,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cast. la Mancha
 13071018,Rampas Mecánicas,Puertollano,13071,traffic,urbana,38.69,-4.1134,2022-01-01,2024-12-31,NO2 SO2,CCAA Cast. la Mancha
 13071019,Almacén Municipal,Puertollano,13071,industrial,suburbana,38.6791,-4.1078,2022-01-01,2024-12-31,NO2 O3 PM2.5 SO2,CCAA Cast. la Mancha
@@ -201,7 +201,7 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 15024006,Monte Xalo,Cerceda,15024,industrial,rural,43.20364,-8.41414,2024-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Galicia
 15030001,Corlab 1,Coruña (A),15030,traffic,urbana,43.3671,-8.4206,2022-02-10,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 15030021,La Grela,Coruña (A),15030,industrial,urbana,43.3542,-8.4249,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Galicia
-15030027,Torre De Hércules,Coruña (A),15030,background,suburbana,43.3828,-8.4092,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+15030027,Torre de Hércules,Coruña (A),15030,background,suburbana,43.3828,-8.4092,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 15030028,San Pedro (Air Liquide),Coruña (A),15030,industrial,suburbana,43.3774,-8.4369,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Galicia
 15032001,Teixeiro,Curtis,15032,industrial,suburbana,43.1407,-8.0331,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5,CCAA Galicia
 15034008,Dumbria,Dumbría,15034,industrial,rural,43.0089,-9.1189,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Galicia
@@ -212,21 +212,21 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 15055003,Xubia (Megasa),Neda,15055,industrial,suburbana,43.5197,-8.1502,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Galicia
 15057999,Noia,Noia,15057,background,rural,42.72081,-8.92347,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,EMEP/VAG/CAMP
 15059004,Buscás,Ordes,15059,industrial,rural,43.116,-8.3513,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Galicia
-15070002,Magdalena (B-1),Pontes De García Rodríguez (As),15070,industrial,suburbana,43.4539,-7.8478,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
-15070006,Fraga Redonda (F-2),Pontes De García Rodríguez (As),15070,industrial,rural,43.4054,-7.9886,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
-15070010,Maciñeira,Pontes De García Rodríguez (As),15070,industrial,rural,43.4454,-7.9181,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Galicia
-15070011,Marraxón,Pontes De García Rodríguez (As),15070,industrial,rural,43.4708,-7.8398,2022-01-01,2023-12-31,NO2 SO2,CCAA Galicia
-15078005,Campo De Fútbol,Santiago De Compostela,15078,industrial,suburbana,42.9092,-8.5068,2022-01-01,2024-12-31,PM10,CCAA Galicia
-15078007,Compostela,Santiago De Compostela,15078,background,suburbana,42.876,-8.5591,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
-15078008,San Caetano,Santiago De Compostela,15078,traffic,urbana,42.8878,-8.5311,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+15070002,Magdalena (B-1),Pontes de García Rodríguez (As),15070,industrial,suburbana,43.4539,-7.8478,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+15070006,Fraga Redonda (F-2),Pontes de García Rodríguez (As),15070,industrial,rural,43.4054,-7.9886,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+15070010,Maciñeira,Pontes de García Rodríguez (As),15070,industrial,rural,43.4454,-7.9181,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Galicia
+15070011,Marraxón,Pontes de García Rodríguez (As),15070,industrial,rural,43.4708,-7.8398,2022-01-01,2023-12-31,NO2 SO2,CCAA Galicia
+15078005,Campo de Fútbol,Santiago de Compostela,15078,industrial,suburbana,42.9092,-8.5068,2022-01-01,2024-12-31,PM10,CCAA Galicia
+15078007,Compostela,Santiago de Compostela,15078,background,suburbana,42.876,-8.5591,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+15078008,San Caetano,Santiago de Compostela,15078,traffic,urbana,42.8878,-8.5311,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 16078001,Cuenca,Cuenca,16078,background,suburbana,40.0619,-2.1297,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cast. la Mancha
 17001002,Agullana (Dipòsits D'Aigua),Agullana,17001,background,rural,42.39198,2.84214,2022-01-01,2024-12-31,O3,CCAA Cataluña
-17013001,Begur (Centre D'Estudis Del Mar),Begur,17013,background,rural,41.95868,3.21285,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
+17013001,Begur (Centre D'Estudis del Mar),Begur,17013,background,rural,41.95868,3.21285,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
 17022002,La Bisbal D'Empordà (Ajuntament),Bisbal D'Empordà (La),17022,background,suburbana,41.95933,3.03743,2022-01-01,2024-12-31,PM10 PM2.5,CCAA Cataluña
-17027003,Breda (Centre De Dia),Breda,17027,background,suburbana,41.75,2.56,2022-01-05,2023-12-31,PM10,CCAA Cataluña
-17032999,Cabo De Creus,Cadaqués,17032,background,rural,42.31917,3.31556,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-17044006,Cassà De La Selva (Ajuntament),Cassà De La Selva,17044,background,suburbana,41.8849,2.8742,2022-01-01,2023-12-31,PM10,CCAA Cataluña
-17079003,Girona (Escola De Música),Girona,17079,traffic,urbana,41.97639,2.81655,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
+17027003,Breda (Centre de Dia),Breda,17027,background,suburbana,41.75,2.56,2022-01-05,2023-12-31,PM10,CCAA Cataluña
+17032999,Cabo de Creus,Cadaqués,17032,background,rural,42.31917,3.31556,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
+17044006,Cassà de la Selva (Ajuntament),Cassà de la Selva,17044,background,suburbana,41.8849,2.8742,2022-01-01,2023-12-31,PM10,CCAA Cataluña
+17079003,Girona (Escola de Música),Girona,17079,traffic,urbana,41.97639,2.81655,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cataluña
 17125001,Pardines (Ajuntament),Pardines,17125,background,rural,42.3121,2.213,2022-01-01,2024-12-31,O3,CCAA Cataluña
 17141001,Puigcerdà (Museu Cerdà),Puigcerdà,17141,background,suburbana,42.43381,1.93039,2024-01-09,2024-12-31,PM10 PM2.5,CCAA Cataluña
 17184001,Santa Pau (Can Jordà),Santa Pau,17184,background,rural,42.14326,2.51021,2022-01-01,2024-12-31,NO2 O3,CCAA Cataluña
@@ -235,7 +235,7 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 18087010,Palacio Congresos,Granada,18087,background,urbana,37.16568,-3.6001,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 18140001,Motril,Motril,18140,background,urbana,36.74312,-3.5173,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
 18189999,Víznar,Víznar,18189,background,rural,37.23694,-3.55056,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-19046002,Azuqueca - Ies,Azuqueca De Henares,19046,background,suburbana,40.5684,-3.2702,2022-01-01,2024-12-31,NO2 O3 PM2.5 SO2,CCAA Cast. la Mancha
+19046002,Azuqueca - Ies,Azuqueca de Henares,19046,background,suburbana,40.5684,-3.2702,2022-01-01,2024-12-31,NO2 O3 PM2.5 SO2,CCAA Cast. la Mancha
 19061999,Campisábalos,Campisábalos,19061,background,rural,41.27417,-3.1425,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
 19130001,Guadalajara,Guadalajara,19130,background,urbana,40.6298,-3.1716,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cast. la Mancha
 20009001,Andoain,Andoain,20009,traffic,urbana,43.2213,-2.02328,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA País Vasco
@@ -259,41 +259,41 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 21041008,La Orden,Huelva,21041,industrial,urbana,37.27964,-6.93807,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Andalucía
 21041010,Los Rosales,Huelva,21041,industrial,urbana,37.2602,-6.9255,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Andalucía
 21041012,Romeralejo,Huelva,21041,industrial,suburbana,37.26725,-6.91905,2022-01-01,2024-12-31,PM10 SO2,CCAA Andalucía
-21041015,Marismas Del Titán,Huelva,21041,industrial,urbana,37.25258,-6.94219,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Andalucía
+21041015,Marismas del Titán,Huelva,21041,industrial,urbana,37.25258,-6.94219,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Andalucía
 21041016,Pozo Dulce,Huelva,21041,traffic,urbana,37.25336,-6.93514,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Andalucía
-21041017,Campus Del Carmen,Huelva,21041,industrial,urbana,37.27168,-6.92529,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+21041017,Campus del Carmen,Huelva,21041,industrial,urbana,37.27168,-6.92529,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 21050001,Moguer,Moguer,21050,industrial,suburbana,37.28156,-6.83384,2022-01-03,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 21050002,El Arenosillo,Moguer,21050,background,rural,37.1041,-6.7341,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
 21050003,Mazagon,Moguer,21050,industrial,suburbana,37.13379,-6.80745,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
 21053003,Niebla,Niebla,21053,industrial,urbana,37.3613,-6.6769,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
-21055004,La Rábida,Palos De La Frontera,21055,industrial,suburbana,37.19977,-6.92027,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-21055005,Palos,Palos De La Frontera,21055,industrial,suburbana,37.21925,-6.88858,2022-01-01,2024-12-30,NO2 PM10 SO2,CCAA Andalucía
-21055007,Torrearenilla,Palos De La Frontera,21055,industrial,suburbana,37.19033,-6.90453,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
+21055004,La Rábida,Palos de la Frontera,21055,industrial,suburbana,37.19977,-6.92027,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+21055005,Palos,Palos de la Frontera,21055,industrial,suburbana,37.21925,-6.88858,2022-01-01,2024-12-30,NO2 PM10 SO2,CCAA Andalucía
+21055007,Torrearenilla,Palos de la Frontera,21055,industrial,suburbana,37.19033,-6.90453,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
 21060002,Punta Umbría,Punta Umbría,21060,industrial,urbana,37.18568,-6.96414,2022-01-03,2024-12-31,NO2 O3 PM10 SO2,CCAA Andalucía
-21064002,San Juán Del Puerto,San Juan Del Puerto,21064,industrial,urbana,37.3154,-6.84463,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
+21064002,San Juán del Puerto,San Juan del Puerto,21064,industrial,urbana,37.3154,-6.84463,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Andalucía
 22125001,Huesca,Huesca,22125,traffic,urbana,42.13611,-0.40389,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Aragón
 22158002,Monzón Centro,Monzón,22158,background,urbana,41.91614,0.1911,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Aragón
-22190001,Torrelisa,Pueyo De Araguás (El),22190,background,rural,42.4578,0.1819,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Aragón
+22190001,Torrelisa,Pueyo de Araguás (El),22190,background,rural,42.4578,0.1819,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Aragón
 22213001,Sariñena Escuelas,Sariñena,22213,industrial,urbana,41.79778,-0.15611,2022-01-01,2024-12-31,PM10,CCAA Aragón
 23010002,Bailén,Bailén,23010,industrial,urbana,38.09293,-3.78392,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-23050003,Ronda Del Valle,Jaén,23050,background,urbana,37.78255,-3.78157,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+23050003,Ronda del Valle,Jaén,23050,background,urbana,37.78255,-3.78157,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 23050004,Las Fuentezuelas,Jaén,23050,background,suburbana,37.78444,-3.81032,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
-23097001,Villanueva Del Arzobispo,Villanueva Del Arzobispo,23097,industrial,urbana,38.1744,-3.01022,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5,CCAA Andalucía
+23097001,Villanueva del Arzobispo,Villanueva del Arzobispo,23097,industrial,urbana,38.1744,-3.01022,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5,CCAA Andalucía
 24025001,Lario,Burón,24025,background,rural,43.0414,-5.0897,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 24038001,Carracedelo,Carracedelo,24038,industrial,rural,42.5586,-6.7256,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
-24064001,Cubillos Del Sil-Fese,Cubillos Del Sil,24064,industrial,rural,42.61797,-6.56827,2022-03-24,2024-12-31,O3 PM10 PM2.5,CCAA Castilla y León
+24064001,Cubillos del Sil-Fese,Cubillos del Sil,24064,industrial,rural,42.61797,-6.56827,2022-03-24,2024-12-31,O3 PM10 PM2.5,CCAA Castilla y León
 24089006,Barrio Pinilla,León,24089,traffic,urbana,42.6039,-5.5872,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Castilla y León
 24089010,León 4,León,24089,background,suburbana,42.5753,-5.5664,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Castilla y León
 24115015,Ponferrada 4,Ponferrada,24115,industrial,suburbana,42.54278,-6.58472,2022-01-01,2022-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 24115017,Ponferrada 6,Ponferrada,24115,traffic,urbana,42.5507,-6.6036,2023-02-24,2024-12-31,CO NO2 PM10 SO2,CCAA Castilla y León
 24134006,La Robla,Robla (La),24134,industrial,suburbana,42.8028,-5.6236,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 24181001,Valderas,Valderas,24181,background,suburbana,42.0797,-5.4489,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
-25051001,Bellver De Cerdanya (Ceip Mare De Déu De Talló),Bellver De Cerdanya,25051,background,rural,42.3683,1.7768,2022-01-01,2023-04-12,NO2 O3 PM10 PM2.5,CCAA Cataluña
-25119002,Juneda (Pla Del Molí),Juneda,25119,background,rural,41.5441,0.82993,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Cataluña
-25120001,Lleida (Irurita - Pius Xii),Lleida,25120,traffic,urbana,41.6158,0.6157,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Cataluña
+25051001,Bellver de Cerdanya (Ceip Mare de Déu de Talló),Bellver de Cerdanya,25051,background,rural,42.3683,1.7768,2022-01-01,2023-04-12,NO2 O3 PM10 PM2.5,CCAA Cataluña
+25119002,Juneda (Pla del Molí),Juneda,25119,background,rural,41.5441,0.82993,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Cataluña
+25120001,Lleida (Irurita - Pius XII),Lleida,25120,traffic,urbana,41.6158,0.6157,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Cataluña
 25172001,Ponts (Ponent),Ponts,25172,background,rural,41.90665,1.19297,2022-01-01,2024-12-31,O3 PM10,CCAA Cataluña
-25196001,Montsec (Oam),Sant Esteve De La Sarga,25196,background,rural,42.05134,0.72956,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
-25209001,Sort (Escola De Caiac),Sort,25209,background,rural,42.40538,1.13,2022-01-01,2024-12-31,O3 PM10 PM2.5,CCAA Cataluña
+25196001,Montsec (Oam),Sant Esteve de la Sarga,25196,background,rural,42.05134,0.72956,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cataluña
+25209001,Sort (Escola de Caiac),Sort,25209,background,rural,42.40538,1.13,2022-01-01,2024-12-31,O3 PM10 PM2.5,CCAA Cataluña
 25224999,Els Torms,Torms (Els),25224,background,rural,41.39333,0.73417,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
 26011001,Alfaro,Alfaro,26011,industrial,rural,42.176,-1.744,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA La Rioja
 26019001,Arrúbal,Arrúbal,26019,industrial,rural,42.44,-2.239,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA La Rioja
@@ -310,76 +310,76 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 27057002,Sur,Sarria,27057,industrial,rural,42.71528,-7.44944,2024-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 27058999,O Saviñao,Saviñao (O),27058,background,rural,42.63472,-7.70458,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
 27065004,Mourence (C-9),Vilalba,27065,industrial,rural,43.313,-7.6937,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Galicia
-27902002,Escola De Música,Burela,27902,background,urbana,43.6591,-7.3632,2022-01-01,2024-12-31,PM10 PM2.5 SO2,CCAA Galicia
-28005002,Alcalá De Henares,Alcalá De Henares,28005,traffic,urbana,40.47933,-3.37795,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Madrid
+27902002,Escola de Música,Burela,27902,background,urbana,43.6591,-7.3632,2022-01-01,2024-12-31,PM10 PM2.5 SO2,CCAA Galicia
+28005002,Alcalá de Henares,Alcalá de Henares,28005,traffic,urbana,40.47933,-3.37795,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Madrid
 28006004,Alcobendas,Alcobendas,28006,traffic,urbana,40.54035,-3.64525,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
 28007004,Alcorcón,Alcorcón,28007,background,urbana,40.3419,-3.8337,2022-01-01,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
 28009001,Algete,Algete,28009,background,suburbana,40.5997,-3.5033,2022-01-01,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
 28013002,Aranjuez,Aranjuez,28013,background,suburbana,40.03327,-3.5914,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
-28014002,Arganda Del Rey,Arganda Del Rey,28014,industrial,urbana,40.30069,-3.45883,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
+28014002,Arganda del Rey,Arganda del Rey,28014,industrial,urbana,40.30069,-3.45883,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
 28016001,El Atazar,Atazar (El),28016,background,rural,40.909,-3.4679,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Madrid
 28045002,Colmenar Viejo,Colmenar Viejo,28045,traffic,urbana,40.6646,-3.7739,2022-01-01,2024-12-31,CO NO2 O3 PM10,CCAA Madrid
 28047002,Collado Villalba,Collado Villalba,28047,traffic,urbana,40.6339,-4.01425,2022-01-01,2024-12-31,NO2 O3 PM2.5 SO2,CCAA Madrid
 28049003,Coslada,Coslada,28049,traffic,urbana,40.4306,-3.5424,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
 28058004,Fuenlabrada,Fuenlabrada,28058,industrial,urbana,40.28151,-3.80095,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
 28065014,Getafe,Getafe,28065,traffic,urbana,40.31452,-3.71687,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
-28067001,Guadalix De La Sierra,Guadalix De La Sierra,28067,background,rural,40.78063,-3.70215,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
+28067001,Guadalix de la Sierra,Guadalix de la Sierra,28067,background,rural,40.78063,-3.70215,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
 28074007,Leganés,Leganés,28074,traffic,urbana,40.3397,-3.7545,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
-28079004,Plaza De España,Madrid,28079,traffic,urbana,40.42417,-3.71222,2022-03-25,2024-12-31,CO NO2 SO2,Ayto Madrid
+28079004,Plaza de España,Madrid,28079,traffic,urbana,40.42417,-3.71222,2022-03-25,2024-12-31,CO NO2 SO2,Ayto Madrid
 28079008,Escuelas Aguirre,Madrid,28079,traffic,urbana,40.42167,-3.68222,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,Ayto Madrid
-28079011,Ramón Y Cajal,Madrid,28079,traffic,urbana,40.45167,-3.67722,2022-01-01,2024-12-31,NO2,Ayto Madrid
+28079011,Ramón y Cajal,Madrid,28079,traffic,urbana,40.45167,-3.67722,2022-01-01,2024-12-31,NO2,Ayto Madrid
 28079016,Arturo Soria,Madrid,28079,background,urbana,40.44,-3.63917,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
 28079017,Villaverde,Madrid,28079,background,urbana,40.34694,-3.705,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
 28079018,Farolillo,Madrid,28079,background,urbana,40.39472,-3.73194,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,Ayto Madrid
-28079024,Casa De Campo,Madrid,28079,background,suburbana,40.42,-3.74917,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,Ayto Madrid
+28079024,Casa de Campo,Madrid,28079,background,suburbana,40.42,-3.74917,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,Ayto Madrid
 28079027,Barajas - Pueblo,Madrid,28079,background,urbana,40.47472,-3.575,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
-28079035,Plaza Del Carmen,Madrid,28079,background,urbana,40.41917,-3.70333,2022-01-01,2024-12-31,CO NO2 O3 SO2,Ayto Madrid
+28079035,Plaza del Carmen,Madrid,28079,background,urbana,40.41917,-3.70333,2022-01-01,2024-12-31,CO NO2 O3 SO2,Ayto Madrid
 28079036,Moratalaz,Madrid,28079,traffic,urbana,40.40806,-3.64528,2022-01-01,2024-12-31,NO2 PM10 SO2,Ayto Madrid
 28079038,Cuatro Caminos-Pablo Iglesias,Madrid,28079,traffic,urbana,40.44528,-3.70639,2022-01-01,2024-12-31,NO2 PM10 PM2.5,Ayto Madrid
-28079039,Barrio Del Pilar,Madrid,28079,traffic,urbana,40.47833,-3.71139,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
-28079040,Puente De Vallecas,Madrid,28079,background,urbana,40.38806,-3.65139,2022-01-01,2024-12-31,NO2 PM10,Ayto Madrid
+28079039,Barrio del Pilar,Madrid,28079,traffic,urbana,40.47833,-3.71139,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
+28079040,Puente de Vallecas,Madrid,28079,background,urbana,40.38806,-3.65139,2022-01-01,2024-12-31,NO2 PM10,Ayto Madrid
 28079044,Centro Cultural Alfredo Krauss,Madrid,28079,background,urbana,40.49083,-3.72111,2022-01-03,2024-12-30,PM2.5,Ayto Madrid
-28079045,Junta Municipal De Moratalaz,Madrid,28079,background,urbana,40.39861,-3.63694,2022-01-03,2024-12-30,PM2.5,Ayto Madrid
+28079045,Junta Municipal de Moratalaz,Madrid,28079,background,urbana,40.39861,-3.63694,2022-01-03,2024-12-30,PM2.5,Ayto Madrid
 28079047,Mendez Alvaro,Madrid,28079,background,urbana,40.39806,-3.68667,2022-01-01,2024-12-31,NO2 PM10 PM2.5,Ayto Madrid
 28079048,Castellana,Madrid,28079,traffic,urbana,40.43972,-3.69028,2022-01-01,2024-12-31,NO2 PM10 PM2.5,Ayto Madrid
 28079049,Retiro,Madrid,28079,background,urbana,40.40972,-3.68556,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
 28079050,Plaza Castilla-Canal,Madrid,28079,traffic,urbana,40.46583,-3.68833,2022-01-01,2024-12-31,NO2 PM10 PM2.5,Ayto Madrid
-28079054,Ensanche De Vallecas,Madrid,28079,background,urbana,40.37278,-3.61194,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
+28079054,Ensanche de Vallecas,Madrid,28079,background,urbana,40.37278,-3.61194,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
 28079055,Urbanizacion Embajada,Madrid,28079,background,urbana,40.4625,-3.58056,2022-01-01,2024-12-31,NO2 PM10,Ayto Madrid
 28079056,Plaza Elíptica,Madrid,28079,traffic,urbana,40.3847,-3.7186,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5,Ayto Madrid
 28079057,Sanchinarro,Madrid,28079,background,urbana,40.49417,-3.66028,2022-01-01,2024-12-31,NO2 PM10 PM2.5,Ayto Madrid
 28079058,El Pardo,Madrid,28079,background,suburbana,40.51806,-3.77444,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
-28079059,Juan Carlos I,Madrid,28079,background,suburbana,40.465,-3.60889,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
+28079059,Juan Carlos i,Madrid,28079,background,suburbana,40.465,-3.60889,2022-01-01,2024-12-31,NO2 O3,Ayto Madrid
 28079060,Tres Olivos,Madrid,28079,background,urbana,40.50056,-3.68972,2022-01-01,2024-12-31,NO2 O3 PM10,Ayto Madrid
 28080003,Majadahonda,Majadahonda,28080,background,suburbana,40.4461,-3.8689,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
 28092005,Móstoles,Móstoles,28092,background,suburbana,40.3242,-3.87677,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Madrid
-28102001,Orusco De Tajuña,Orusco De Tajuña,28102,background,rural,40.2876,-3.2211,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Madrid
+28102001,Orusco de Tajuña,Orusco de Tajuña,28102,background,rural,40.2876,-3.2211,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Madrid
 28106001,Parla,Parla,28106,traffic,suburbana,40.23356,-3.7694,2023-08-03,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
-28115003,Pozuelo De Alarcón,Pozuelo De Alarcón,28115,traffic,suburbana,40.4491,-3.8037,2023-07-21,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
-28120001,Puerto De Cotos,Rascafría,28120,background,rural,40.8251,-3.9612,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
+28115003,Pozuelo de Alarcón,Pozuelo de Alarcón,28115,traffic,suburbana,40.4491,-3.8037,2023-07-21,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
+28120001,Puerto de Cotos,Rascafría,28120,background,rural,40.8251,-3.9612,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
 28123002,Rivas-Vaciamadrid,Rivas-Vaciamadrid,28123,background,suburbana,40.3597,-3.5429,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
-28127004,Las Rozas,Rozas De Madrid (Las),28127,traffic,suburbana,40.5014,-3.8862,2023-07-25,2024-12-31,NO2 O3 PM10,CCAA Madrid
-28133002,San Martin De Valdeiglesias,San Martín De Valdeiglesias,28133,background,rural,40.3677,-4.3981,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
-28134002,San Sebastian De Los Reyes,San Sebastián De Los Reyes,28134,background,suburbana,40.56067,-3.62562,2023-07-25,2024-12-31,NO2 O3 PM10,CCAA Madrid
-28148004,Torrejon De Ardoz,Torrejón De Ardoz,28148,background,suburbana,40.4495,-3.4776,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
+28127004,Las Rozas,Rozas de Madrid (Las),28127,traffic,suburbana,40.5014,-3.8862,2023-07-25,2024-12-31,NO2 O3 PM10,CCAA Madrid
+28133002,San Martin de Valdeiglesias,San Martín de Valdeiglesias,28133,background,rural,40.3677,-4.3981,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Madrid
+28134002,San Sebastian de los Reyes,San Sebastián de los Reyes,28134,background,suburbana,40.56067,-3.62562,2023-07-25,2024-12-31,NO2 O3 PM10,CCAA Madrid
+28148004,Torrejon de Ardoz,Torrejón de Ardoz,28148,background,suburbana,40.4495,-3.4776,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Madrid
 28161001,Valdemoro,Valdemoro,28161,background,suburbana,40.18524,-3.68027,2022-01-01,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
-28171001,Villa Del Prado,Villa Del Prado,28171,background,rural,40.2479,-4.2752,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Madrid
-28180001,Villarejo De Salvanes,Villarejo De Salvanés,28180,traffic,suburbana,40.1672,-3.2766,2022-01-01,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
+28171001,Villa del Prado,Villa del Prado,28171,background,rural,40.2479,-4.2752,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Madrid
+28180001,Villarejo de Salvanes,Villarejo de Salvanés,28180,traffic,suburbana,40.1672,-3.2766,2022-01-01,2024-12-31,NO2 O3 PM2.5,CCAA Madrid
 29032001,Campillos,Campillos,29032,background,rural,36.9623,-4.84483,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Andalucía
 29067005,El Atabal,Málaga,29067,background,suburbana,36.72956,-4.46553,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
 29067006,Carranque,Málaga,29067,background,urbana,36.71964,-4.4475,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 29067007,Campanillas Cifa,Málaga,29067,industrial,suburbana,36.72785,-4.56095,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
-29067008,Avenida Juan Xxiii,Málaga,29067,traffic,urbana,36.7073,-4.446,2022-01-01,2024-12-31,NO2 PM10,CCAA Andalucía
+29067008,Avenida Juan XXIII,Málaga,29067,traffic,urbana,36.7073,-4.446,2022-01-01,2024-12-31,NO2 PM10,CCAA Andalucía
 29067009,Málaga-Este,Málaga,29067,background,suburbana,36.7261,-4.35573,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
 29069002,Marbella Arco,Marbella,29069,traffic,urbana,36.511,-4.863,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
 30005002,Alcantarilla,Alcantarilla,30005,industrial,suburbana,37.9745,-1.2321,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Murcia
-30015001,Caravaca,Caravaca De La Cruz,30015,background,rural,38.1147,-1.8687,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Murcia
+30015001,Caravaca,Caravaca de la Cruz,30015,background,rural,38.1147,-1.8687,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Murcia
 30016001,Alumbres,Cartagena,30016,industrial,suburbana,37.60203,-0.91436,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Murcia
 30016018,La Aljorra,Cartagena,30016,industrial,suburbana,37.6925,-1.0659,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
 30016020,Mompean,Cartagena,30016,background,urbana,37.6018,-0.9762,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
-30016021,Valle De Escombreras,Cartagena,30016,industrial,suburbana,37.5744,-0.92654,2022-01-01,2024-11-11,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
+30016021,Valle de Escombreras,Cartagena,30016,industrial,suburbana,37.5744,-0.92654,2022-01-01,2024-11-11,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
 30024002,Lorca,Lorca,30024,industrial,suburbana,37.68784,-1.70278,2022-01-02,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
-30027002,Molina De Segura,Molina De Segura,30027,traffic,suburbana,38.05737,-1.20481,2024-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
+30027002,Molina de Segura,Molina de Segura,30027,traffic,suburbana,38.05737,-1.20481,2024-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
 30030007,San Basilio,Murcia,30030,traffic,suburbana,37.9923,-1.1459,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
 30030015,Ronda Sur,Murcia,30030,traffic,suburbana,37.9701,-1.1277,2024-01-31,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Murcia
 31010001,Altsasu,Altsasu/Alsasua,31010,background,suburbana,42.898,-2.173,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Navarra
@@ -393,59 +393,59 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 31216001,Sangüesa,Sangüesa/Zangoza,31216,industrial,suburbana,42.579,-1.284,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Navarra
 31232002,Tudela - Canraso,Tudela,31232,industrial,rural,42.074,-1.628,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Navarra
 31232003,Tudela - Centro,Tudela,31232,background,urbana,42.06,-1.601,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Navarra
-32032001,Xinzo De Limia,Xinzo De Limia,32032,traffic,suburbana,42.0607,-7.7299,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
+32032001,Xinzo de Limia,Xinzo de Limia,32032,traffic,suburbana,42.0607,-7.7299,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 32039001,Laza,Laza,32039,background,rural,42.0616,-7.4089,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 32054004,Gomez Franqueira,Ourense,32054,traffic,urbana,42.353,-7.8779,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 33004020,Llaranes,Avilés,33004,industrial,suburbana,43.5503,-5.8989,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Asturias
 33004021,Llanoponte,Avilés,33004,traffic,urbana,43.5512,-5.9197,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33004048,Matadero,Avilés,33004,industrial,suburbana,43.5792,-5.9273,2022-01-01,2024-12-31,PM10,CCAA Asturias
-33004049,Plaza De La Guitarra,Avilés,33004,traffic,urbana,43.5589,-5.9275,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
+33004049,Plaza de la Guitarra,Avilés,33004,traffic,urbana,43.5589,-5.9275,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
 33004052,Salinas,Avilés,33004,background,suburbana,43.5705,-5.9583,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5,CCAA Asturias
-33011001,Cangas Del Narcea,Cangas Del Narcea,33011,background,suburbana,43.1788,-6.5527,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
+33011001,Cangas del Narcea,Cangas del Narcea,33011,background,suburbana,43.1788,-6.5527,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33024024,Argentina,Gijón,33024,traffic,urbana,43.5388,-5.6989,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33024025,Constitución,Gijón,33024,traffic,urbana,43.5299,-5.6735,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
-33024027,Avenida De Castilla,Gijón,33024,traffic,urbana,43.5378,-5.6461,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
+33024027,Avenida de Castilla,Gijón,33024,traffic,urbana,43.5378,-5.6461,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
 33024031,Montevil,Gijón,33024,background,urbana,43.5166,-5.6707,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33024032,Santa Bárbara,Gijón,33024,background,suburbana,43.5229,-5.6895,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5,CCAA Asturias
 33024099,El Lauredal,Gijón,33024,industrial,suburbana,43.5427,-5.7093,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33031029,Meriñán,Langreo,33031,industrial,suburbana,43.3069,-5.7057,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Asturias
 33031030,La Felguera,Langreo,33031,industrial,urbana,43.3067,-5.6897,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
-33031032,Sama I,Langreo,33031,background,urbana,43.2941,-5.6796,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
+33031032,Sama i,Langreo,33031,background,urbana,43.2941,-5.6796,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33036999,Niembro,Llanes,33036,background,rural,43.43917,-4.84972,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-33037012,Jardines De Juan Xxiii,Mieres,33037,traffic,urbana,43.2561,-5.7759,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Asturias
-33044029,Plaza De Toros,Oviedo,33044,traffic,urbana,43.3583,-5.8664,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
-33044030,Palacio De Deportes,Oviedo,33044,traffic,urbana,43.3665,-5.833,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
+33037012,Jardines de Juan XXIII,Mieres,33037,traffic,urbana,43.2561,-5.7759,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Asturias
+33044029,Plaza de Toros,Oviedo,33044,traffic,urbana,43.3583,-5.8664,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
+33044030,Palacio de Deportes,Oviedo,33044,traffic,urbana,43.3665,-5.833,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33044032,Purificación Tomás,Oviedo,33044,background,urbana,43.3727,-5.8728,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33044033,Trubia Piscinas,Oviedo,33044,industrial,suburbana,43.3457,-5.9697,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
-33060003,Blimea,San Martín Del Rey Aurelio,33060,background,suburbana,43.2757,-5.596,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
+33060003,Blimea,San Martín del Rey Aurelio,33060,background,suburbana,43.2757,-5.596,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Asturias
 33066004,Lugones Instituto,Siero,33066,industrial,suburbana,43.4015,-5.8028,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Asturias
 33068001,Somiedo,Somiedo,33068,background,rural,43.0696,-6.1926,2022-01-01,2024-12-31,O3,CCAA Asturias
-34023003,Cementos Portland 1,Venta De Baños,34023,industrial,rural,41.93278,-4.47,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
-34023004,Cementos Portland 2,Venta De Baños,34023,industrial,rural,41.94806,-4.46583,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
+34023003,Cementos Portland 1,Venta de Baños,34023,industrial,rural,41.93278,-4.47,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
+34023004,Cementos Portland 2,Venta de Baños,34023,industrial,rural,41.94806,-4.46583,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 34080004,Guardo,Guardo,34080,industrial,urbana,42.79528,-4.84083,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 34120008,Palencia 3,Palencia,34120,traffic,urbana,42.0194,-4.5383,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Castilla y León
-34225001,Renault 4,Villamuriel De Cerrato,34225,industrial,suburbana,41.9614,-4.4944,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Castilla y León
+34225001,Renault 4,Villamuriel de Cerrato,34225,industrial,suburbana,41.9614,-4.4944,2022-01-01,2024-12-31,NO2 O3 PM10,CCAA Castilla y León
 35002001,Agüimes,Agüimes,35002,industrial,urbana,27.89764,-15.44503,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35004001,Arrecife,Arrecife,35004,industrial,urbana,28.97699,-13.54758,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35004002,Ciudad Deportiva-Arrecife,Arrecife,35004,background,urbana,28.96787,-13.55586,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35006001,Polideportivo Afonso-Arucas,Arucas,35006,background,suburbana,28.11127,-15.52092,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35016010,Jinámar Iii Fase,Palmas De Gran Canaria (Las),35016,industrial,urbana,28.03512,-15.41631,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35016011,Néstor Álamo,Palmas De Gran Canaria (Las),35016,industrial,urbana,28.03156,-15.40914,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35016012,Mercado Central,Palmas De Gran Canaria (Las),35016,traffic,urbana,28.13373,-15.43282,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35016014,San Nicolás,Palmas De Gran Canaria (Las),35016,background,urbana,28.1033,-15.4228,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35017001,Centro De Arte Juan Ismael,Puerto Del Rosario,35017,industrial,urbana,28.50026,-13.8524,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35017002,Parque De La Piedra,Puerto Del Rosario,35017,industrial,urbana,28.50276,-13.8537,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35017003,Casa Palacio-Puerto Del Rosario,Puerto Del Rosario,35017,background,urbana,28.49838,-13.86083,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35017004,Tefía-Puerto Del Rosario,Puerto Del Rosario,35017,background,rural,28.52722,-14.00444,2022-01-01,2024-12-31,O3 PM10,CCAA Islas Canarias
-35017005,El Charco-Pto Del Rosario,Puerto Del Rosario,35017,industrial,urbana,28.50616,-13.84898,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35017006,Edificio Polivalente-Portátil 5,Puerto Del Rosario,35017,industrial,urbana,28.502,-13.848,2022-01-01,2022-12-31,NO2 SO2,CCAA Islas Canarias
-35019001,San Agustín,San Bartolomé De Tirajana,35019,traffic,urbana,27.7726,-15.54188,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35019004,Castillo Del Romeral,San Bartolomé De Tirajana,35019,industrial,urbana,27.80128,-15.46116,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35022003,Itc,Santa Lucía De Tirajana,35022,industrial,urbana,27.8155,-15.4276,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35016010,Jinámar III Fase,Palmas de Gran Canaria (Las),35016,industrial,urbana,28.03512,-15.41631,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35016011,Néstor Álamo,Palmas de Gran Canaria (Las),35016,industrial,urbana,28.03156,-15.40914,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35016012,Mercado Central,Palmas de Gran Canaria (Las),35016,traffic,urbana,28.13373,-15.43282,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35016014,San Nicolás,Palmas de Gran Canaria (Las),35016,background,urbana,28.1033,-15.4228,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35017001,Centro de Arte Juan Ismael,Puerto del Rosario,35017,industrial,urbana,28.50026,-13.8524,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35017002,Parque de la Piedra,Puerto del Rosario,35017,industrial,urbana,28.50276,-13.8537,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35017003,Casa Palacio-Puerto del Rosario,Puerto del Rosario,35017,background,urbana,28.49838,-13.86083,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35017004,Tefía-Puerto del Rosario,Puerto del Rosario,35017,background,rural,28.52722,-14.00444,2022-01-01,2024-12-31,O3 PM10,CCAA Islas Canarias
+35017005,El Charco-Pto del Rosario,Puerto del Rosario,35017,industrial,urbana,28.50616,-13.84898,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35017006,Edificio Polivalente-Portátil 5,Puerto del Rosario,35017,industrial,urbana,28.502,-13.848,2022-01-01,2022-12-31,NO2 SO2,CCAA Islas Canarias
+35019001,San Agustín,San Bartolomé de Tirajana,35019,traffic,urbana,27.7726,-15.54188,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35019004,Castillo del Romeral,San Bartolomé de Tirajana,35019,industrial,urbana,27.80128,-15.46116,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35022003,Itc,Santa Lucía de Tirajana,35022,industrial,urbana,27.8155,-15.4276,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35024001,Costa Teguise,Teguise,35024,industrial,suburbana,28.99031,-13.51655,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35024002,Las Caletas-Teguise,Teguise,35024,traffic,suburbana,28.98287,-13.51403,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35026001,Pedro Lezcano,Telde,35026,industrial,urbana,28.02985,-15.41609,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-35026003,Parque De San Juan-Telde,Telde,35026,background,urbana,28.00365,-15.41185,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+35026003,Parque de San Juan-Telde,Telde,35026,background,urbana,28.00365,-15.41185,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 35026004,La Loma-Telde,Telde,35026,industrial,urbana,28.02632,-15.41466,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 36024001,Lalín,Lalín,36024,background,suburbana,42.6563,-8.1071,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 36038008,Areeiro,Pontevedra,36038,industrial,rural,42.4047,-8.6703,2022-01-01,2024-12-31,PM10 SO2,CCAA Galicia
@@ -455,12 +455,12 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 36057019,Arenal,Vigo,36057,traffic,urbana,42.219,-8.7421,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Galicia
 36057021,Estacion 1 (Este),Vigo,36057,industrial,urbana,42.21028,-8.73694,2022-01-01,2024-12-31,NO2 PM2.5 SO2,CCAA Galicia
 36057022,Estacion 2 (Oeste),Vigo,36057,industrial,urbana,42.2029,-8.747,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Galicia
-36057026,Lope De Vega,Vigo,36057,traffic,urbana,42.2224,-8.7111,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Galicia
+36057026,Lope de Vega,Vigo,36057,traffic,urbana,42.2224,-8.7111,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Galicia
 37177001,El Maillo,Maíllo (El),37177,background,rural,40.56972,-6.22389,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 37274010,Salamanca 5,Salamanca,37274,traffic,urbana,40.9792,-5.6653,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Castilla y León
 37274011,Salamanca 6,Salamanca,37274,background,suburbana,40.96083,-5.63972,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Castilla y León
 38004001,La Hidalga-Arafo,Arafo,38004,background,suburbana,28.33722,-16.39972,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38005001,San Miguel De Tajao,Arico,38005,industrial,suburbana,28.11137,-16.47163,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
+38005001,San Miguel de Tajao,Arico,38005,industrial,suburbana,28.11137,-16.47163,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
 38006001,Galletas,Arona,38006,background,urbana,28.00774,-16.65591,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 38006002,Buzanada,Arona,38006,background,suburbana,28.07255,-16.65302,2022-01-01,2022-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 38006003,El Río,Arona,38006,industrial,suburbana,28.14509,-16.52369,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
@@ -469,45 +469,45 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 38011004,Caletilla,Candelaria,38011,industrial,urbana,28.37671,-16.36193,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 38011005,Igueste,Candelaria,38011,industrial,suburbana,28.38054,-16.37199,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
 38011006,Barranco Hondo,Candelaria,38011,industrial,suburbana,28.39341,-16.3581,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38011007,Depósito La Guancha-Candelaria,Candelaria,38011,industrial,suburbana,28.38016,-16.36833,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38017001,Médano,Granadilla De Abona,38017,industrial,urbana,28.04733,-16.53605,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
-38017002,San Isidro,Granadilla De Abona,38017,industrial,urbana,28.08001,-16.55986,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
-38017003,Granadilla,Granadilla De Abona,38017,industrial,suburbana,28.11249,-16.57758,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
-38031001,Balsa De Zamora-Los Realejos,Realejos (Los),38031,background,rural,28.3831,-16.57067,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38033001,Las Balsas-S.Andrés Y Sauces,San Andrés Y Sauces,38033,background,rural,28.8051,-17.78255,2022-01-01,2024-12-31,O3 PM10,CCAA Islas Canarias
-38036001,Residencia Escolar-Ss Gomera,San Sebastián De La Gomera,38036,background,urbana,28.09905,-17.12051,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Canarias
-38036002,Las Galanas -Ss Gomera,San Sebastián De La Gomera,38036,industrial,urbana,28.09012,-17.1181,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38036004,Centro De Visitantes,San Sebastián De La Gomera,38036,industrial,urbana,28.0892,-17.1126,2022-01-01,2024-12-31,SO2,CCAA Islas Canarias
-38037001,El Pilar-Sta Cruz De La Palma,Santa Cruz De La Palma,38037,industrial,urbana,28.68598,-17.76459,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038010,Tome Cano,Santa Cruz De Tenerife,38038,industrial,urbana,28.4616,-16.2623,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038012,Casa Cuna,Santa Cruz De Tenerife,38038,industrial,urbana,28.45102,-16.27769,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038021,Vuelta Los Pájaros-Sta Cruz De Tf,Santa Cruz De Tenerife,38038,industrial,urbana,28.46179,-16.27662,2022-01-01,2024-11-20,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038022,Depósito Tristán-Sta Cruz De Tf,Santa Cruz De Tenerife,38038,background,urbana,28.45816,-16.27878,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038023,Piscina Municipal-Sta Cruz De Tf,Santa Cruz De Tenerife,38038,industrial,urbana,28.45795,-16.26333,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038024,Tena Artigas-Sta Cruz De Tenerife,Santa Cruz De Tenerife,38038,background,urbana,28.45538,-16.27675,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038025,García Escámez-Sta Cruz De Tf,Santa Cruz De Tenerife,38038,industrial,urbana,28.45666,-16.27184,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038026,Parque La Granja-Sta Cruz De Tf,Santa Cruz De Tenerife,38038,industrial,urbana,28.46301,-16.26488,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
-38038027,Tio Pino-Sta Cruz De Tenerife,Santa Cruz De Tenerife,38038,industrial,urbana,28.45931,-16.27021,2022-01-01,2024-12-31,O3 PM10 SO2,CCAA Islas Canarias
-38038035,Agencia Tributaria-Portatil 2,Santa Cruz De Tenerife,38038,traffic,urbana,28.4631,-16.2484,2022-01-01,2024-12-31,NO2 SO2,CCAA Islas Canarias
+38011007,Depósito la Guancha-Candelaria,Candelaria,38011,industrial,suburbana,28.38016,-16.36833,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38017001,Médano,Granadilla de Abona,38017,industrial,urbana,28.04733,-16.53605,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
+38017002,San Isidro,Granadilla de Abona,38017,industrial,urbana,28.08001,-16.55986,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
+38017003,Granadilla,Granadilla de Abona,38017,industrial,suburbana,28.11249,-16.57758,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Islas Canarias
+38031001,Balsa de Zamora-Los Realejos,Realejos (Los),38031,background,rural,28.3831,-16.57067,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38033001,Las Balsas-S.Andrés y Sauces,San Andrés y Sauces,38033,background,rural,28.8051,-17.78255,2022-01-01,2024-12-31,O3 PM10,CCAA Islas Canarias
+38036001,Residencia Escolar-Ss Gomera,San Sebastián de la Gomera,38036,background,urbana,28.09905,-17.12051,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Islas Canarias
+38036002,Las Galanas -Ss Gomera,San Sebastián de la Gomera,38036,industrial,urbana,28.09012,-17.1181,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38036004,Centro de Visitantes,San Sebastián de la Gomera,38036,industrial,urbana,28.0892,-17.1126,2022-01-01,2024-12-31,SO2,CCAA Islas Canarias
+38037001,El Pilar-Sta Cruz de la Palma,Santa Cruz de la Palma,38037,industrial,urbana,28.68598,-17.76459,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038010,Tome Cano,Santa Cruz de Tenerife,38038,industrial,urbana,28.4616,-16.2623,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038012,Casa Cuna,Santa Cruz de Tenerife,38038,industrial,urbana,28.45102,-16.27769,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038021,Vuelta los Pájaros-Sta Cruz de Tf,Santa Cruz de Tenerife,38038,industrial,urbana,28.46179,-16.27662,2022-01-01,2024-11-20,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038022,Depósito Tristán-Sta Cruz de Tf,Santa Cruz de Tenerife,38038,background,urbana,28.45816,-16.27878,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038023,Piscina Municipal-Sta Cruz de Tf,Santa Cruz de Tenerife,38038,industrial,urbana,28.45795,-16.26333,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038024,Tena Artigas-Sta Cruz de Tenerife,Santa Cruz de Tenerife,38038,background,urbana,28.45538,-16.27675,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038025,García Escámez-Sta Cruz de Tf,Santa Cruz de Tenerife,38038,industrial,urbana,28.45666,-16.27184,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038026,Parque la Granja-Sta Cruz de Tf,Santa Cruz de Tenerife,38038,industrial,urbana,28.46301,-16.26488,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Islas Canarias
+38038027,Tio Pino-Sta Cruz de Tenerife,Santa Cruz de Tenerife,38038,industrial,urbana,28.45931,-16.27021,2022-01-01,2024-12-31,O3 PM10 SO2,CCAA Islas Canarias
+38038035,Agencia Tributaria-Portatil 2,Santa Cruz de Tenerife,38038,traffic,urbana,28.4631,-16.2484,2022-01-01,2024-12-31,NO2 SO2,CCAA Islas Canarias
 38048001,Echedo-Valverde,Valverde,38048,background,suburbana,27.83177,-17.92167,2022-01-01,2024-12-31,O3 PM10,CCAA Islas Canarias
-39008001,Estación Del Mediterraneo,Astillero (El),39008,industrial,suburbana,43.40444,-3.84194,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cantabria
-39016003,Parque De Cross,Camargo,39016,industrial,urbana,43.42083,-3.84111,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cantabria
+39008001,Estación del Mediterraneo,Astillero (El),39008,industrial,suburbana,43.40444,-3.84194,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cantabria
+39016003,Parque de Cross,Camargo,39016,industrial,urbana,43.42083,-3.84111,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cantabria
 39020001,Castro Urdiales,Castro-Urdiales,39020,background,urbana,43.3825,-3.22056,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cantabria
-39025001,Los Corrales De Buelna,Corrales De Buelna (Los),39025,background,urbana,43.26444,-4.06278,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cantabria
+39025001,Los Corrales de Buelna,Corrales de Buelna (Los),39025,background,urbana,43.26444,-4.06278,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cantabria
 39059001,Reinosa,Reinosa,39059,background,urbana,43.01194,-4.13556,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cantabria
 39075005,Tetuán,Santander,39075,background,urbana,43.46778,-3.79028,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Cantabria
 39075006,Santander Centro,Santander,39075,traffic,urbana,43.46056,-3.80861,2022-01-01,2024-12-31,CO NO2 PM10 SO2,CCAA Cantabria
 39086001,Los Tojos,Tojos (Los),39086,background,rural,43.15333,-4.25306,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cantabria
 39087003,Zapatón,Torrelavega,39087,background,urbana,43.34639,-4.06417,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Cantabria
 39087004,Barreda,Torrelavega,39087,traffic,urbana,43.3675,-4.04278,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA Cantabria
-39087005,Escuela De Minas,Torrelavega,39087,background,urbana,43.35583,-4.06361,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cantabria
+39087005,Escuela de Minas,Torrelavega,39087,background,urbana,43.35583,-4.06361,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cantabria
 40194002,Segovia 2,Segovia,40194,traffic,urbana,40.95556,-4.11056,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
-41004006,Alcalá De Guadaira,Alcalá De Guadaira,41004,background,urbana,37.34246,-5.83372,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
-41004007,La Liebre 2,Alcalá De Guadaira,41004,industrial,suburbana,37.35944,-5.86911,2024-01-01,2024-12-31,PM10 PM2.5,CCAA Andalucía
+41004006,Alcalá de Guadaira,Alcalá de Guadaira,41004,background,urbana,37.34246,-5.83372,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
+41004007,La Liebre 2,Alcalá de Guadaira,41004,industrial,suburbana,37.35944,-5.86911,2024-01-01,2024-12-31,PM10 PM2.5,CCAA Andalucía
 41038001,Dos Hermanas,Dos Hermanas,41038,background,urbana,37.28449,-5.91384,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
-41049001,Cobre Las Cruces,Guillena,41049,industrial,rural,37.55502,-6.03616,2022-01-01,2024-12-18,CO NO2 O3 PM10 SO2,CCAA Andalucía
-41059001,Aljarafe,Mairena Del Aljarafe,41059,background,suburbana,37.34075,-6.04246,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Andalucía
-41088001,Sierra Norte,San Nicolás Del Puerto,41088,background,rural,37.99435,-5.66687,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
+41049001,Cobre las Cruces,Guillena,41049,industrial,rural,37.55502,-6.03616,2022-01-01,2024-12-18,CO NO2 O3 PM10 SO2,CCAA Andalucía
+41059001,Aljarafe,Mairena del Aljarafe,41059,background,suburbana,37.34075,-6.04246,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Andalucía
+41088001,Sierra Norte,San Nicolás del Puerto,41088,background,rural,37.99435,-5.66687,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 41091009,Torneo,Sevilla,41091,traffic,urbana,37.39452,-6.0031,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Andalucía
 41091010,La Ranilla,Sevilla,41091,traffic,urbana,37.38425,-5.95962,2022-01-01,2024-12-31,CO NO2 PM2.5 SO2,CCAA Andalucía
 41091015,Santa Clara,Sevilla,41091,background,suburbana,37.39831,-5.95165,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5,CCAA Andalucía
@@ -515,28 +515,28 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 41091017,San Jerónimo,Sevilla,41091,industrial,suburbana,37.42986,-5.98039,2022-01-01,2024-12-31,NO2 O3,CCAA Andalucía
 41091018,Bermejales,Sevilla,41091,background,urbana,37.34719,-5.97963,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Andalucía
 41091019,Centro,Sevilla,41091,background,urbana,37.38808,-5.99149,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Andalucía
-42124001,Muriel De La Fuente,Muriel De La Fuente,42124,background,rural,41.72361,-2.85694,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
+42124001,Muriel de la Fuente,Muriel de la Fuente,42124,background,rural,41.72361,-2.85694,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Castilla y León
 42173001,Soria,Soria,42173,traffic,urbana,41.7667,-2.4667,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Castilla y León
-43004005,Alcanar (Llar De Jubilats),Alcanar,43004,industrial,rural,40.55282,0.52998,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
+43004005,Alcanar (Llar de Jubilats),Alcanar,43004,industrial,rural,40.55282,0.52998,2022-01-01,2024-12-31,NO2 PM10,CCAA Cataluña
 43004006,Alcanar (Eb04 - Montecarlo),Alcanar,43004,industrial,rural,40.57987,0.55352,2022-01-01,2024-12-31,PM10,CCAA Cataluña
 43005002,Alcover (Mestral),Alcover,43005,industrial,rural,41.27838,1.17992,2022-01-01,2024-12-31,CO NO2 SO2,CCAA Cataluña
-43013001,L'Ametlla De Mar (Escola Nàutica),Ametlla De Mar (L'),43013,background,rural,40.88066,0.79918,2022-01-05,2024-12-31,PM10,CCAA Cataluña
-43013002,L'Ametlla De Mar (Deixalleria),Ametlla De Mar (L'),43013,background,rural,40.90269,0.8098,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
+43013001,L'Ametlla de Mar (Escola Nàutica),Ametlla de Mar (L'),43013,background,rural,40.88066,0.79918,2022-01-05,2024-12-31,PM10,CCAA Cataluña
+43013002,L'Ametlla de Mar (Deixalleria),Ametlla de Mar (L'),43013,background,rural,40.90269,0.8098,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
 43014001,Amposta (Sant Domènec - Itàlia),Amposta,43014,background,suburbana,40.7067,0.5817,2022-01-01,2024-08-13,NO2 O3,CCAA Cataluña
 43044003,La Sénia (Repetidor),Sénia (La),43044,background,rural,40.643,0.28845,2022-01-01,2024-12-31,O3 PM10 PM2.5,CCAA Cataluña
 43047001,Constantí (Gaudí),Constantí,43047,industrial,suburbana,41.15492,1.21772,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Cataluña
 43064001,Gandesa (Creu Roja),Gandesa,43064,background,rural,41.0582,0.43971,2022-01-01,2024-12-31,O3,CCAA Cataluña
-43070001,Els Guiamets (Camp De Futbol),Guiamets (Els),43070,background,rural,41.10069,0.7551,2022-01-01,2024-12-31,O3,CCAA Cataluña
+43070001,Els Guiamets (Camp de Futbol),Guiamets (Els),43070,background,rural,41.10069,0.7551,2022-01-01,2024-12-31,O3,CCAA Cataluña
 43103001,Perafort (Puigdelfí),Perafort,43103,industrial,rural,41.19359,1.2367,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
 43123005,Reus (El Tallapedra),Reus,43123,traffic,suburbana,41.15078,1.12017,2022-01-01,2024-12-31,CO NO2 PM10,CCAA Cataluña
 43148001,Tarragona (Sant Salvador),Tarragona,43148,traffic,suburbana,41.15945,1.2397,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
 43148003,Tarragona (Bonavista),Tarragona,43148,industrial,suburbana,41.11588,1.19198,2022-01-01,2024-12-31,NO2 SO2,CCAA Cataluña
 43148022,Tarragona (Universitat Laboral),Tarragona,43148,industrial,suburbana,41.10368,1.20077,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Cataluña
-43148028,Tarragona (Parc De La Ciutat),Tarragona,43148,background,urbana,41.11739,1.24165,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Cataluña
+43148028,Tarragona (Parc de la Ciutat),Tarragona,43148,background,urbana,41.11739,1.24165,2022-01-01,2024-12-31,CO NO2 O3 SO2,CCAA Cataluña
 43148030,Tarragona (Salut),Tarragona,43148,background,urbana,41.12006,1.25447,2022-01-03,2024-12-31,PM10 PM2.5,CCAA Cataluña
-43162001,Vandellòs I L'Hospitalet De L'Infant (Els Dedalts),Vandellòs I L'Hospitalet De L'Infant,43162,background,rural,41.00821,0.83108,2022-01-01,2024-12-31,NO2,CCAA Cataluña
-43162002,Vandellòs I L'Hospitalet De L'Infant (Viver),Vandellòs I L'Hospitalet De L'Infant,43162,industrial,rural,41.00951,0.91288,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
-43162005,Vandellòs I L'Hospitalet De L'Infant (Barranc Del Terme),Vandellòs I L'Hospitalet De L'Infant,43162,industrial,rural,40.93955,0.83134,2022-01-01,2024-12-31,NO2,CCAA Cataluña
+43162001,Vandellòs i L'Hospitalet de L'Infant (Els Dedalts),Vandellòs i L'Hospitalet de L'Infant,43162,background,rural,41.00821,0.83108,2022-01-01,2024-12-31,NO2,CCAA Cataluña
+43162002,Vandellòs i L'Hospitalet de L'Infant (Viver),Vandellòs i L'Hospitalet de L'Infant,43162,industrial,rural,41.00951,0.91288,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cataluña
+43162005,Vandellòs i L'Hospitalet de L'Infant (Barranc del Terme),Vandellòs i L'Hospitalet de L'Infant,43162,industrial,rural,40.93955,0.83134,2022-01-01,2024-12-31,NO2,CCAA Cataluña
 43171002,Vila-Seca (Ies Vila-Seca),Vila-Seca,43171,background,suburbana,41.10243,1.14955,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cataluña
 44013007,Alcañiz Capuchinos,Alcañiz,44013,industrial,urbana,41.05417,-0.13889,2022-01-01,2024-12-31,PM10,CCAA Aragón
 44051002,Monagrega,Calanda,44051,background,rural,40.94667,-0.29083,2022-01-01,2024-12-31,NO2 O3 SO2,CCAA Aragón
@@ -544,20 +544,20 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 44067001,Castelnou,Castelnou,44067,industrial,rural,41.22528,-0.36472,2022-01-01,2024-12-31,O3,CCAA Aragón
 44077001,La Cerollera,Cerollera (La),44077,industrial,rural,40.84194,-0.0575,2022-01-01,2022-12-31,O3,CCAA Aragón
 44216001,Teruel,Teruel,44216,background,urbana,40.33639,-1.10667,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Aragón
-45081004,Estación De La Sagra (Illescas),Illescas,45081,background,suburbana,40.1192,-3.8328,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cast. la Mancha
-45153999,San Pablo De Los Montes,San Pablo De Los Montes,45153,background,rural,39.54633,-4.35042,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-45165004,Talavera De La Reina - Pío Xii,Talavera De La Reina,45165,traffic,urbana,39.9638,-4.8257,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cast. la Mancha
+45081004,Estación de la Sagra (Illescas),Illescas,45081,background,suburbana,40.1192,-3.8328,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Cast. la Mancha
+45153999,San Pablo de los Montes,San Pablo de los Montes,45153,background,rural,39.54633,-4.35042,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
+45165004,Talavera de la Reina - Pío XII,Talavera de la Reina,45165,traffic,urbana,39.9638,-4.8257,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA Cast. la Mancha
 45168002,Toledo2,Toledo,45168,background,suburbana,39.8681,-4.0208,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Cast. la Mancha
 45200001,Los Yébenes,Yébenes (Los),45200,background,suburbana,39.5769,-3.8652,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Cast. la Mancha
 46010001,Albalat Dels Tarongers,Albalat Dels Tarongers,46010,industrial,suburbana,39.70528,-0.33667,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46017002,Alzira,Alzira,46017,background,suburbana,39.15,-0.45778,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-46028001,Algar De Palància,Algar De Palancia,46028,background,rural,39.78222,-0.35917,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46028001,Algar de Palància,Algar de Palancia,46028,background,rural,39.78222,-0.35917,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46062001,Beniganim,Benigánim,46062,background,suburbana,38.93472,-0.44139,2022-01-01,2024-12-29,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46077006,Buñol Cemex,Buñol,46077,industrial,suburbana,39.42722,-0.78389,2023-04-27,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46078004,Burjassot - Facultats,Burjassot,46078,traffic,urbana,39.50944,-0.41778,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Com. Valenciana
-46095001,Caudete De Las Fuentes,Caudete De Las Fuentes,46095,background,rural,39.55861,-1.28139,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-46099001,Cortes De Pallás,Cortes De Pallás,46099,background,rural,39.26083,-0.93444,2022-01-01,2024-12-31,O3,CCAA Com. Valenciana
-46102002,Quart De Poblet,Quart De Poblet,46102,traffic,urbana,39.48111,-0.44722,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46095001,Caudete de las Fuentes,Caudete de las Fuentes,46095,background,rural,39.55861,-1.28139,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46099001,Cortes de Pallás,Cortes de Pallás,46099,background,rural,39.26083,-0.93444,2022-01-01,2024-12-31,O3,CCAA Com. Valenciana
+46102002,Quart de Poblet,Quart de Poblet,46102,traffic,urbana,39.48111,-0.44722,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46131002,Gandía,Gandia,46131,traffic,urbana,38.96667,-0.19,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
 46184002,Ontinyent,Ontinyent,46184,background,suburbana,38.78806,-0.69722,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46190005,Paterna-Ceam,Paterna,46190,background,suburbana,39.55139,-0.46083,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
@@ -566,34 +566,34 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 46220010,Sagunt Cea,Sagunto/Sagunt,46220,industrial,suburbana,39.63417,-0.26583,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46242001,Torrebaja,Torrebaja,46242,background,rural,40.09944,-1.25389,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,CCAA Com. Valenciana
 46244003,Torrent-El Vedat,Torrent,46244,background,suburbana,39.42528,-0.4825,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-46250030,València-Pista De Silla,Valencia,46250,traffic,urbana,39.45611,-0.37583,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46250030,València-Pista de Silla,Valencia,46250,traffic,urbana,39.45611,-0.37583,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46250043,València-Vivers,Valencia,46250,background,urbana,39.47806,-0.36833,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46250046,València-Politècnic,Valencia,46250,background,suburbana,39.4803,-0.3364,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46250047,València - Avd. Francia,Valencia,46250,traffic,urbana,39.4575,-0.34278,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-46250048,València - Molí Del Sol,Valencia,46250,traffic,suburbana,39.4811,-0.4083,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46250048,València - Molí del Sol,Valencia,46250,traffic,suburbana,39.4811,-0.4083,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46250050,València - Bulevard Sud,Valencia,46250,traffic,urbana,39.45028,-0.39639,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA Com. Valenciana
 46250054,València-Centre,Valencia,46250,traffic,urbana,39.44833,-0.37647,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Com. Valenciana
 46250055,València Olivereta,Valencia,46250,traffic,urbana,39.46922,-0.40605,2023-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA Com. Valenciana
 46256001,Vilamarxant,Vilamarxant,46256,background,suburbana,39.56472,-0.62556,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
-46258001,Villar Del Arzobispo,Villar Del Arzobispo,46258,background,rural,39.70806,-0.83194,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
+46258001,Villar del Arzobispo,Villar del Arzobispo,46258,background,rural,39.70806,-0.83194,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Com. Valenciana
 46263999,Zarra,Zarra,46263,background,rural,39.08278,-1.10083,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,EMEP/VAG/CAMP
-47085003,Medina Del Campo,Medina Del Campo,47085,industrial,suburbana,41.31639,-4.90917,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Castilla y León
+47085003,Medina del Campo,Medina del Campo,47085,industrial,suburbana,41.31639,-4.90917,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Castilla y León
 47186022,Renault 1,Valladolid,47186,industrial,suburbana,41.6,-4.7325,2022-01-01,2024-12-28,NO2 O3,CCAA Castilla y León
 47186025,Energyworks-Va 1,Valladolid,47186,industrial,urbana,41.66639,-4.715,2022-01-01,2024-12-31,NO2 O3,CCAA Castilla y León
 47186026,Energyworks-Va 2,Valladolid,47186,industrial,suburbana,41.68333,-4.74111,2022-01-01,2024-12-31,NO2 O3,CCAA Castilla y León
-47186027,Arco De Ladrillo Ii,Valladolid,47186,traffic,urbana,41.6456,-4.7303,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5,CCAA Castilla y León
+47186027,Arco de Ladrillo II,Valladolid,47186,traffic,urbana,41.6456,-4.7303,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5,CCAA Castilla y León
 47186029,Vega Sicilia,Valladolid,47186,traffic,urbana,41.6206,-4.7467,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Castilla y León
 47186030,Puente Regueral,Valladolid,47186,industrial,urbana,41.6561,-4.7339,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5,CCAA Castilla y León
-47186031,La Rubia Ii,Valladolid,47186,traffic,urbana,41.63,-4.74056,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Castilla y León
+47186031,La Rubia II,Valladolid,47186,traffic,urbana,41.63,-4.74056,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA Castilla y León
 47186032,Valladolid Sur,Valladolid,47186,traffic,urbana,41.6142,-4.7722,2022-01-01,2024-12-31,NO2 O3,CCAA Castilla y León
-48002001,Abanto,Abanto Y Ciérvana/Abanto Zierbena,48002,industrial,suburbana,43.32052,-3.07414,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA País Vasco
-48002002,Las Carreras,Abanto Y Ciérvana/Abanto Zierbena,48002,industrial,urbana,43.31962,-3.0974,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA País Vasco
+48002001,Abanto,Abanto y Ciérvana/Abanto Zierbena,48002,industrial,suburbana,43.32052,-3.07414,2022-01-01,2024-12-31,NO2 PM10 SO2,CCAA País Vasco
+48002002,Las Carreras,Abanto y Ciérvana/Abanto Zierbena,48002,industrial,urbana,43.31962,-3.0974,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA País Vasco
 48003001,Zelaieta,Amorebieta-Etxano,48003,background,urbana,43.21901,-2.73453,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA País Vasco
 48013006,Barakaldo,Barakaldo,48013,background,urbana,43.2984,-2.9871,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA País Vasco
 48013007,Castrejana,Barakaldo,48013,industrial,suburbana,43.25811,-2.97344,2022-01-01,2024-12-31,O3,CCAA País Vasco
 48015002,Basauri,Basauri,48015,industrial,urbana,43.2411,-2.8837,2022-01-01,2024-12-31,NO2 PM10 PM2.5 SO2,CCAA País Vasco
 48020003,Parque Europa,Bilbao,48020,background,urbana,43.2549,-2.9023,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA País Vasco
-48020006,Dirección De Salud,Bilbao,48020,traffic,urbana,43.25883,-2.94565,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA País Vasco
+48020006,Dirección de Salud,Bilbao,48020,traffic,urbana,43.25883,-2.94565,2022-01-01,2024-12-31,NO2 PM10 PM2.5,CCAA País Vasco
 48020062,Mazarredo,Bilbao,48020,traffic,urbana,43.2675,-2.9352,2022-01-01,2024-12-31,CO NO2 PM10 PM2.5 SO2,CCAA País Vasco
 48020066,Arraiz,Bilbao,48020,background,suburbana,43.24558,-2.96048,2022-01-01,2024-12-31,NO2 O3 PM10 SO2,CCAA País Vasco
 48027001,Durango,Durango,48027,industrial,urbana,43.16832,-2.63794,2022-01-01,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA País Vasco
@@ -617,7 +617,7 @@ codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants,xarxa
 50067001,Calatayud,Calatayud,50067,background,rural,41.35457,-1.65257,2023-06-30,2024-12-31,NO2 O3 PM10 PM2.5 SO2,CCAA Aragón
 50101001,Escatrón,Escatrón,50101,industrial,urbana,41.28693,-0.32689,2022-01-01,2024-12-31,O3,CCAA Aragón
 50297026,El Picarral,Zaragoza,50297,traffic,suburbana,41.67028,-0.87111,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5,Ayto Zaragoza
-50297029,Roger De Flor,Zaragoza,50297,traffic,urbana,41.6514,-0.9161,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,Ayto Zaragoza
+50297029,Roger de Flor,Zaragoza,50297,traffic,urbana,41.6514,-0.9161,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,Ayto Zaragoza
 50297032,Jaime Ferrán,Zaragoza,50297,industrial,suburbana,41.67417,-0.86417,2022-01-01,2024-12-31,CO NO2 O3 PM10 SO2,Ayto Zaragoza
 50297036,Renovales,Zaragoza,50297,background,urbana,41.63528,-0.89361,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,Ayto Zaragoza
 50297037,Las Fuentes,Zaragoza,50297,traffic,urbana,41.64222,-0.86194,2022-01-01,2024-12-31,CO NO2 O3 PM10 PM2.5 SO2,Ayto Zaragoza
