@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-22 17:40 UTC
+Última ejecución: 2026-12-28 11:56 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -46,9 +46,9 @@
 | demografia — Naixements, defuncions i causes de mort (INE), defuncions per ABS (CatSalut) i noms dels nadons (Idescat) | ok | 2026-12-22 14:31 | 2026-12-22 14:31 | setmanal/mensual |
 | transit — Accidents de trànsit: Servei Català de Trànsit, DGT (vies urbanes) i Mossos | — | — | — | anual/mensual |
 | cultura — Cultura: biblioteques públiques (DadesBib), equipaments, entitats, arxius, llibreries, Programa.cat i agenda cultural | — | — | — | anual |
-| medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | — | — | — | diari/anual |
+| medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | ok | 2026-12-28 11:54 | 2026-12-28 11:54 | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
-| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-22 16:08 | 2026-12-22 16:08 | setmanal/anual |
+| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-28 11:52 | 2026-12-28 11:52 | setmanal/anual |
 | carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | — | — | — | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | — | — | — | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
@@ -59,7 +59,7 @@
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
-| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | — | — | — | anual |
+| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | error | — | 2026-12-28 11:53 | anual |
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
@@ -88,48 +88,37 @@
 
 ## Detalle de la última ejecución
 
-### nacionalitat: avís (214 s)
+### energia: ok (14 s)
 
 ```
-cens anual per secció (52 taules): 987492 files, anys 2026-2026, 36702 seccions, 8132 municipis
-idescat: ERROR HTTPError: 400 Client Error: 400 for url: https://api.idescat.cat/taules/v2/censph/6000?lang=ca
-tablas Girona: {'nacionalitats': [33578, 33588, 33658, 33688, 33694, 33700, 33706, 33712, 33718, 33724, 33730, 33736, 33742, 33748, 33754, 33760, 33766, 33772, 33778, 33784, 33790, 33796, 33802, 33808, 33814, 33820, 33826, 33832, 33838, 33844, 33850, 33856, 33862, 33868, 33874, 33880, 33886, 33892, 33898, 33904, 33910, 33916, 33922, 33928, 33934, 33940, 33946, 33952, 33958, 33964, 33970, 33976], 'edat_nacionalitat': [33577, 33587, 33657, 33687, 33693, 33699, 33705, 33711, 33717, 33723, 33729, 33735, 33741, 33747, 33753, 33759, 33765, 33771, 33777, 33783, 33789, 33795, 33801, 33807, 33813, 33819, 33825, 33831, 33837, 33843, 33849, 33855, 33861, 33867, 33873, 33879, 33885, 33891, 33897, 33903, 33909, 33915, 33921, 33927, 33933, 33939, 33945, 33951, 33957, 33963, 33969, 33975]}
+recarga (DGT): 12246 estaciones, 36443 puntos de carga, 99.8% con municipio, 5378 de 50 kW o más
+cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)
 
-Novetat: revisio
+Novetat: nou
 ```
 
-### sidamun: ok (181 s)
+### risc_incendi: error (86 s)
 
 ```
-SIDAMUN: 17 indicadores, 8127 municipios del ámbito; detalle de 8130 municipios (1 nuevos, faltan 2)
+Traceback (most recent call last):
+  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 306, in main
+    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py", line 335, in ejecutar
+    _perimetres_effis(Path(t), d, lineas)
+  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py", line 192, in _perimetres_effis
+    files += [{"ambit": "prov", "codi": "es", "any": int(r["any"]), "ha": round(r.geometry.area / 10_000, 2)} for r in pa.itertuples()]
+                                                         ~^^^^^^^
+TypeError: tuple indices must be integers or slices, not str
 
-Novetat: revisio
+
+Novetat: nou
 ```
 
-### caixabank: ok (8 s)
+### medi_ambient: ok (118 s)
 
 ```
-CaixaBank Research: gasto 69320 filas hasta 2026-11; vivienda hasta 2026-11, salarios hasta 2026-11, turismo hasta 2026-11
-```
+aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']
 
-### colegiats: ok (128 s)
-
-```
-Colegiados sanitarios (INE): 32 tablas, años 2018–2025, 53 zonas
-Jaén 2025: 2,963 médicos colegiados, 2,258 no jubilados
-```
-
-### rcp: ok (10 s)
-
-```
-Registro Central de Personal: 14 boletines (2019-07 a 2026-01), 52 provincias
-Jaén 2026-01: 42,955 empleados públicos, 1,407 guardias civiles, 522 policías nacionales
-```
-
-### nacionalitat: avís (181 s)
-
-```
-Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 47; última: 16777 oficinas en España, 3573 municipios del ámbito con oficina
-
-Novetat: revisio
+Novetat: nou
 ```
