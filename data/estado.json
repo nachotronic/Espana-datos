@@ -324,13 +324,13 @@
   "resum": "Registro Central de Personal: 14 boletines (2019-07 a 2026-01), 52 provincias\nJaén 2026-01: 42,955 empleados públicos, 1,407 guardias civiles, 522 policías nacionales"
  },
  "risc_incendi": {
-  "estat": "error",
-  "intent": "2026-12-28T11:53:06Z",
-  "ok": null,
-  "falla": 1,
-  "falla_des": "2026-12-28T11:53:06Z",
-  "durada": 86,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py\", line 306, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py\", line 335, in ejecutar\n    _perimetres_effis(Path(t), d, lineas)\n  File \"/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py\", line 192, in _perimetres_effis\n    files += [{\"ambit\": \"prov\", \"codi\": \"es\", \"any\": int(r[\"any\"]), \"ha\": round(r.geometry.area / 10_000, 2)} for r in pa.itertuples()]\n                                                         ~^^^^^^^\nTypeError: tuple indices must be integers or slices, not str\n\n\nNovetat: nou"
+  "estat": "ok",
+  "intent": "2026-12-28T12:22:12Z",
+  "ok": "2026-12-28T12:22:12Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 132,
+  "resum": "EFFIS: 9569 incendios 2016-2026, 1,599,219 ha\nquemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio\n\nNovetat: nou"
  },
  "sidamun": {
   "estat": "ok",

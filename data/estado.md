@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-28 11:56 UTC
+Última ejecución: 2026-12-28 12:24 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
-| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | error | — | 2026-12-28 11:53 | anual |
+| risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | ok | 2026-12-28 12:22 | 2026-12-28 12:22 | anual |
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
@@ -88,37 +88,11 @@
 
 ## Detalle de la última ejecución
 
-### energia: ok (14 s)
+### risc_incendi: ok (132 s)
 
 ```
-recarga (DGT): 12246 estaciones, 36443 puntos de carga, 99.8% con municipio, 5378 de 50 kW o más
-cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 8132 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 8132 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 8131 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)
-
-Novetat: nou
-```
-
-### risc_incendi: error (86 s)
-
-```
-Traceback (most recent call last):
-  File "/home/runner/work/Espana-datos/Espana-datos/scripts/actualizar.py", line 306, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py", line 335, in ejecutar
-    _perimetres_effis(Path(t), d, lineas)
-  File "/home/runner/work/Espana-datos/Espana-datos/fuentes/risc_incendi.py", line 192, in _perimetres_effis
-    files += [{"ambit": "prov", "codi": "es", "any": int(r["any"]), "ha": round(r.geometry.area / 10_000, 2)} for r in pa.itertuples()]
-                                                         ~^^^^^^^
-TypeError: tuple indices must be integers or slices, not str
-
-
-Novetat: nou
-```
-
-### medi_ambient: ok (118 s)
-
-```
-aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']
+EFFIS: 9569 incendios 2016-2026, 1,599,219 ha
+quemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio
 
 Novetat: nou
 ```
