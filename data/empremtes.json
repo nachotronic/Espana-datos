@@ -39,9 +39,9 @@
 "p": "2025"
 },
 "banca/credit_diposit.csv": {
-"files": 70765,
-"h": "aed3e93cfc0113e26eaf3733710e4349",
-"p": "2026-06"
+"files": 71251,
+"h": "83fb8ab98d1bfa7542c9abb70a9e193f",
+"p": "2026-09"
 },
 "banca/euribor.csv": {
 "files": 395,
@@ -1239,24 +1239,24 @@
 },
 "demografia/defuncions_abs.csv": {
 "files": 45074,
-"h": "c589278d2068c03ff8b6964a48a35533",
+"h": "8a4c463c33bf4c049ce91744f7724fa5",
 "p": "2026-12"
 },
 "demografia/defuncions_dia.csv": {
 "files": 7238,
-"h": "c91d92b883b7aa59f77079b7abc1a34f",
+"h": "ef0800b495198b56210ad8c2d54afc86",
 "p": "2026-12-18"
 },
 "demografia/defuncions_edat.csv": {
 "files": 4062,
-"h": "20aeb50b26b000c2db681e2a4e587394",
+"h": "5bececfe76680b543e15619265bbb4fa",
 "p": "2026-12"
 },
 "demografia/ine.json": {
-"h": "2c6f4261aded3ed9e568c535cafc0578"
+"h": "050d62c2100aabfe41df2d77a5db4588"
 },
 "demografia/noms.json": {
-"h": "1820f353e03f690fd449c4ab59b57fc3"
+"h": "d4a8e09cbd048b4005bb9547a775365b"
 },
 "energia/cobertura.csv.gz": {
 "files": 1421920,
@@ -1265,7 +1265,7 @@
 },
 "energia/recarrega.csv": {
 "files": 12246,
-"h": "ea0f083e9088433cc6faefd537df6b8f"
+"h": "b44593ac9acd163e92ed26d6653fdda5"
 },
 "estudis_cens/estudis.csv.gz": {
 "files": 521478,
