@@ -307,12 +307,12 @@
  },
  "placsp": {
   "estat": "ok",
-  "intent": "2026-12-30T08:24:53Z",
-  "ok": "2026-12-30T08:24:53Z",
+  "intent": "2026-12-30T11:00:51Z",
+  "ok": "2026-12-30T11:00:51Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 6531,
-  "resum": "643:202612: 25650 entradas (2403 s); total 21474\n1044:202612: 7097 entradas (2565 s); total 27750\n643:202611: 29608 entradas (4797 s); total 46842\n1044:202611: 10661 entradas (4927 s); total 53949\n643:202610: 29200 entradas (6530 s); total 71966\ntiempo agotado: quedan 35 periodos para la próxima vez\n\nNovetat: nou"
+  "durada": 6726,
+  "resum": "643:202612: 25650 entradas (1637 s); total 71966\n1044:202612: 7097 entradas (1714 s); total 71966\n1044:202610: 12070 entradas (1864 s); total 80096\n643:202609: 49796 entradas (4755 s); total 99914\n1044:202609: 16183 entradas (5062 s); total 106805\n643:202608: 25535 entradas (6725 s); total 118850\ntiempo agotado: quedan 31 periodos para la próxima vez\n\nNovetat: nou"
  },
  "provincia": {
   "estat": "ok",

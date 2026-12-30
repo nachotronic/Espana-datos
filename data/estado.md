@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-30 10:13 UTC
+Última ejecución: 2026-12-30 12:52 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | — | — | — | mensual/trimestral/semestral |
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-30 08:24 | 2026-12-30 08:24 | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-30 11:00 | 2026-12-30 11:00 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | mensual |
@@ -88,15 +88,16 @@
 
 ## Detalle de la última ejecución
 
-### placsp: ok (6531 s)
+### placsp: ok (6726 s)
 
 ```
-643:202612: 25650 entradas (2403 s); total 21474
-1044:202612: 7097 entradas (2565 s); total 27750
-643:202611: 29608 entradas (4797 s); total 46842
-1044:202611: 10661 entradas (4927 s); total 53949
-643:202610: 29200 entradas (6530 s); total 71966
-tiempo agotado: quedan 35 periodos para la próxima vez
+643:202612: 25650 entradas (1637 s); total 71966
+1044:202612: 7097 entradas (1714 s); total 71966
+1044:202610: 12070 entradas (1864 s); total 80096
+643:202609: 49796 entradas (4755 s); total 99914
+1044:202609: 16183 entradas (5062 s); total 106805
+643:202608: 25535 entradas (6725 s); total 118850
+tiempo agotado: quedan 31 periodos para la próxima vez
 
 Novetat: nou
 ```
