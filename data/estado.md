@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-28 12:41 UTC
+Última ejecución: 2026-12-29 20:53 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | — | — | — | mensual/trimestral/semestral |
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-29 19:11 | 2026-12-29 19:11 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | mensual |
@@ -88,19 +88,17 @@
 
 ## Detalle de la última ejecución
 
-### risc_incendi: ok (129 s)
+### placsp: ok (6123 s)
 
 ```
-EFFIS: 9569 incendios 2016-2026, 1,599,219 ha
-quemado al menos una vez: 1,493,874 ha; 2527 municipios y 3267 secciones con algún incendio
+202612: 801 entradas del ámbito (579 s); total 605
+202611: 1050 entradas del ámbito (1532 s); total 995
+202610: 1140 entradas del ámbito (2399 s); total 1350
+202609: 1700 entradas del ámbito (4040 s); total 1676
+202608: 707 entradas del ámbito (4800 s); total 1854
+202607: 1296 entradas del ámbito (5448 s); total 2275
+202606: 1304 entradas del ámbito (6122 s); total 2619
+tiempo agotado: quedan 13 periodos para la próxima vez
 
 Novetat: nou
-```
-
-### medi_ambient: ok (160 s)
-
-```
-aire (MITECO): 628 estaciones, 7208 filas anuales 2022-2024, hasta 2024-12-31; sin datos: ['2019 (sin fichero horario)', '2020 (sin fichero horario)', '2021 (sin fichero horario)', '2025 (sin fichero horario)', '2026 (sin fichero horario)']
-
-Novetat: revisio
 ```
