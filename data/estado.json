@@ -305,6 +305,15 @@
   "durada": 1,
   "resum": "EDPR 2026-11: ya estaba\nTRPR 2026-11: ya estaba"
  },
+ "placsp": {
+  "estat": "ok",
+  "intent": "2026-12-29T19:11:56Z",
+  "ok": "2026-12-29T19:11:56Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 6123,
+  "resum": "202612: 801 entradas del ámbito (579 s); total 605\n202611: 1050 entradas del ámbito (1532 s); total 995\n202610: 1140 entradas del ámbito (2399 s); total 1350\n202609: 1700 entradas del ámbito (4040 s); total 1676\n202608: 707 entradas del ámbito (4800 s); total 1854\n202607: 1296 entradas del ámbito (5448 s); total 2275\n202606: 1304 entradas del ámbito (6122 s); total 2619\ntiempo agotado: quedan 13 periodos para la próxima vez\n\nNovetat: nou"
+ },
  "provincia": {
   "estat": "ok",
   "intent": "2026-12-29T15:14:14Z",
