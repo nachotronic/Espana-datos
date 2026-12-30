@@ -7036,9 +7036,85 @@
 "h": "3b850711703cc190d35c41ef6bcf9b8c",
 "p": "2026-11"
 },
-"placsp/contractes.csv": {
-"files": 2672,
-"h": "154797a8ebfd227abee796b6fc733616"
+"placsp/es_0001.csv.gz": {
+"files": 3,
+"h": "cd8b58688667773999a0e0286d83cbce"
+},
+"placsp/es_0026.csv.gz": {
+"files": 2,
+"h": "4249dd7df085738f74d3ccd34621e83b"
+},
+"placsp/es_0036.csv.gz": {
+"files": 1,
+"h": "6eb44c4685dfb28c68e596c5a1dd2b43"
+},
+"placsp/es_0204.csv.gz": {
+"files": 1,
+"h": "4b4098ccaaaaa28b541616fec571cb1e"
+},
+"placsp/es_0206.csv.gz": {
+"files": 1,
+"h": "6ce9ab05706533219be63cae57b9905d"
+},
+"placsp/es_0226.csv.gz": {
+"files": 1,
+"h": "668997ddbec1e91bf92bcb772e7487a5"
+},
+"placsp/es_2011.csv.gz": {
+"files": 1,
+"h": "aec6bb5d73258395dcc2aa944c98933b"
+},
+"placsp/es_2015.csv.gz": {
+"files": 1,
+"h": "d4c9cd51f40bddac51f3de6669d7da4e"
+},
+"placsp/es_2016.csv.gz": {
+"files": 1,
+"h": "98868d8dc1371398faacf513dc1914a2"
+},
+"placsp/es_2017.csv.gz": {
+"files": 3,
+"h": "86188c522c67bae99062454ec525291b"
+},
+"placsp/es_2018.csv.gz": {
+"files": 13,
+"h": "7ec7aa1b7deb98c321b1f999f80ae475"
+},
+"placsp/es_2019.csv.gz": {
+"files": 39,
+"h": "e5bd2f8dc353c5ad85ac969776837631"
+},
+"placsp/es_2020.csv.gz": {
+"files": 76,
+"h": "bef12b2f23ac88700b7f8097a21abc18"
+},
+"placsp/es_2021.csv.gz": {
+"files": 299,
+"h": "770a8561b4fa775f0fcd5baae74e64e1"
+},
+"placsp/es_2022.csv.gz": {
+"files": 752,
+"h": "99e0a0175ee27c62730479d8e43d2487"
+},
+"placsp/es_2023.csv.gz": {
+"files": 1370,
+"h": "d49d8eb8e49baeb408089d3c8273d63a"
+},
+"placsp/es_2024.csv.gz": {
+"files": 2426,
+"h": "18a5cb1d554da8c3a27e76ed2b8153c7"
+},
+"placsp/es_2025.csv.gz": {
+"files": 3894,
+"h": "f0c29001dd35da369eba43008c967f09"
+},
+"placsp/es_2026.csv.gz": {
+"files": 55416,
+"h": "a59ed07bbd9a97526f5abce361e67aad"
+},
+"placsp/es_x.csv.gz": {
+"files": 7870,
+"h": "4cca8a6b6acf915fe4c11ebaa7c5cbe5"
 },
 "provincia/ine_series.json": {
 "h": "703517099a887bb5bf3be2f700fff557"

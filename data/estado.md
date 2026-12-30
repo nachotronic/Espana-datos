@@ -1,60 +1,60 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-29 20:53 UTC
+Última ejecución: 2026-12-30 10:13 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
-| territorio — Municipis i comarques (Idescat) | ok | 2026-12-22 13:19 | 2026-12-22 13:19 | fix |
+| territorio — Municipis i comarques (Idescat) | ok | 2026-12-29 13:57 | 2026-12-29 13:57 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | avís | 2026-12-10 10:43 | 2026-12-22 13:23 | anual |
-| mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-22 14:10 | 2026-12-22 14:10 | trimestral |
+| ine — INE, Atlas de distribució de renda | avís | 2026-12-10 10:43 | 2026-12-29 14:02 | anual |
+| mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-29 15:03 | 2026-12-29 15:03 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | — | — | — | semestral |
-| geometria — INE, seccionat censal 2024 | ok | 2026-12-22 13:19 | 2026-12-22 13:19 | fix |
+| geometria — INE, seccionat censal 2024 | ok | 2026-12-29 13:57 | 2026-12-29 13:57 | fix |
 | salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | — | — | — | setmanal/mensual |
 | policia — Mossos d'Esquadra, fets penals i delictes d'odi | — | — | — | mensual |
 | referencies — Valors de referència de Catalunya i Espanya | — | — | — | anual |
-| provincia — INE, sèries de la província | ok | 2026-12-22 14:18 | 2026-12-22 14:18 | mensual |
+| provincia — INE, sèries de la província | ok | 2026-12-29 15:14 | 2026-12-29 15:14 | mensual |
 | emex — Idescat, El municipi en xifres | — | — | — | anual |
 | educacio — Departament d'Educació i INE, cens 2021 | — | — | — | anual |
 | nacionalitat — INE i Idescat, població per nacionalitat | avís | — | 2026-12-22 17:36 | anual |
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
-| conjuntura — SEPE, atur i contractes | ok | 2026-12-22 14:16 | 2026-12-22 14:16 | mensual |
+| conjuntura — SEPE, atur i contractes | ok | 2026-12-29 15:12 | 2026-12-29 15:12 | mensual |
 | emergencies — Bombers, Agents Rurals i incendis forestals | — | — | — | mensual (Bombers) / anual |
 | afiliacio — Idescat, afiliació a la Seguretat Social | — | — | — | mensual |
-| dgt — DGT, matriculacions | ok | 2026-12-22 16:00 | 2026-12-22 16:00 | mensual |
+| dgt — DGT, matriculacions | ok | 2026-12-29 16:03 | 2026-12-29 16:03 | mensual |
 | transferencias — DGT, transferències de vehicles (segona mà) | — | — | — | mensual |
 | aena — Aena, passatgers de l'aeroport | — | — | — | mensual |
 | eleccions — Generalitat, processos electorals | — | — | — | per elecció |
-| mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | ok | 2026-12-22 16:09 | 2026-12-22 16:09 | per elecció |
-| vehicles — DGT, parc de vehicles per municipi | ok | 2026-12-22 15:59 | 2026-12-22 15:59 | anual |
+| mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | ok | 2026-12-29 17:51 | 2026-12-29 17:51 | per elecció |
+| vehicles — DGT, parc de vehicles per municipi | ok | 2026-12-29 16:03 | 2026-12-29 16:03 | anual |
 | aeat — Agencia Tributaria, IRPF per municipis | avís | — | 2026-12-10 08:15 | anual |
-| anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | ok | 2026-12-22 14:15 | 2026-12-22 14:15 | anual |
-| padro — INE, padró i empreses (DIRCE) | ok | 2026-12-22 13:20 | 2026-12-22 13:20 | anual |
+| anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | ok | 2026-12-29 15:10 | 2026-12-29 15:10 | anual |
+| padro — INE, padró i empreses (DIRCE) | ok | 2026-12-29 13:58 | 2026-12-29 13:58 | anual |
 | pressupostos — Generalitat, liquidació dels pressupostos municipals | — | — | — | anual |
-| tributs — Ministerio de Hacienda, tipus impositius municipals | ok | 2026-12-22 14:11 | 2026-12-22 14:11 | anual |
+| tributs — Ministerio de Hacienda, tipus impositius municipals | ok | 2026-12-29 15:05 | 2026-12-29 15:05 | anual |
 | llistes_espera — CatSalut, llistes d'espera per hospital | — | — | — | mensual |
-| cgpj — CGPJ, estadística judicial per partit judicial | avís | 2026-12-16 03:00 | 2026-12-22 14:45 | trimestral |
-| interior — Ministerio del Interior, Balance de Criminalidad | ok | 2026-12-22 14:43 | 2026-12-22 14:43 | trimestral |
-| condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | avís | 2026-12-10 14:47 | 2026-12-22 14:44 | anual |
+| cgpj — CGPJ, estadística judicial per partit judicial | ok | 2026-12-29 15:46 | 2026-12-29 15:46 | trimestral |
+| interior — Ministerio del Interior, Balance de Criminalidad | ok | 2026-12-29 15:43 | 2026-12-29 15:43 | trimestral |
+| condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | avís | 2026-12-10 14:47 | 2026-12-29 15:44 | anual |
 | comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
 | turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | avís | 2026-12-11 18:54 | 2026-12-22 16:13 | mensual |
-| cadastre — Catastro, estadístiques per municipi i districte censal | avís | — | 2026-12-22 16:00 | anual |
+| cadastre — Catastro, estadístiques per municipi i districte censal | error | — | 2026-12-29 16:03 | anual |
 | habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
-| exportacions — Comerç exterior: AEAT (Duanes), fitxers territorials per província, país i producte | ok | 2026-12-22 14:41 | 2026-12-22 14:41 | mensual |
-| demografia — Naixements, defuncions i causes de mort (INE), defuncions per ABS (CatSalut) i noms dels nadons (Idescat) | ok | 2026-12-22 14:31 | 2026-12-22 14:31 | setmanal/mensual |
+| exportacions — Comerç exterior: AEAT (Duanes), fitxers territorials per província, país i producte | ok | 2026-12-29 15:41 | 2026-12-29 15:41 | mensual |
+| demografia — Naixements, defuncions i causes de mort (INE), defuncions per ABS (CatSalut) i noms dels nadons (Idescat) | ok | 2026-12-29 15:30 | 2026-12-29 15:30 | setmanal/mensual |
 | transit — Accidents de trànsit: Servei Català de Trànsit, DGT (vies urbanes) i Mossos | — | — | — | anual/mensual |
 | cultura — Cultura: biblioteques públiques (DadesBib), equipaments, entitats, arxius, llibreries, Programa.cat i agenda cultural | — | — | — | anual |
 | medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | ok | 2026-12-28 12:38 | 2026-12-28 12:38 | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
-| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-28 11:52 | 2026-12-28 11:52 | setmanal/anual |
+| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-29 17:51 | 2026-12-29 17:51 | setmanal/anual |
 | carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | — | — | — | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | — | — | — | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | — | — | — | setmanal/anual |
-| urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | ok | 2026-12-22 14:16 | 2026-12-22 14:16 | anual |
-| notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | ok | 2026-12-22 14:37 | 2026-12-22 14:37 | mensual/trimestral |
+| urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | ok | 2026-12-29 15:12 | 2026-12-29 15:12 | anual |
+| notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | ok | 2026-12-29 15:37 | 2026-12-29 15:37 | mensual/trimestral |
 | xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | — | — | — | mensual |
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
@@ -63,18 +63,18 @@
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
-| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries i despesa en seguretat i policia local (Ministerio de Hacienda, CONPREL) | ok | 2026-12-22 15:25 | 2026-12-22 15:25 | anual |
-| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-22 15:48 | 2026-12-22 15:48 | anual |
+| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries i despesa en seguretat i policia local (Ministerio de Hacienda, CONPREL) | ok | 2026-12-29 15:49 | 2026-12-29 15:49 | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-29 15:49 | 2026-12-29 15:49 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | — | — | — | mensual |
-| imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-22 14:31 | 2026-12-22 14:31 | mensual |
-| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-22 14:36 | 2026-12-22 14:36 | anual |
-| banca — Banco de España (crèdits i dipòsits per província) i Banc Central Europeu (Euríbor) | ok | 2026-12-22 14:36 | 2026-12-22 14:36 | trimestral/mensual |
-| pensions — Seguridad Social: pensions contributives en vigor per província, classe, sexe i import | ok | 2026-12-22 14:31 | 2026-12-22 14:31 | mensual |
-| hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | ok | 2026-12-22 15:59 | 2026-12-22 15:59 | anual |
+| imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-29 15:30 | 2026-12-29 15:30 | mensual |
+| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-29 15:36 | 2026-12-29 15:36 | anual |
+| banca — Banco de España (crèdits i dipòsits per província) i Banc Central Europeu (Euríbor) | ok | 2026-12-29 15:36 | 2026-12-29 15:36 | trimestral/mensual |
+| pensions — Seguridad Social: pensions contributives en vigor per província, classe, sexe i import | ok | 2026-12-29 15:30 | 2026-12-29 15:30 | mensual |
+| hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | ok | 2026-12-29 16:02 | 2026-12-29 16:02 | anual |
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | — | — | — | mensual/trimestral/semestral |
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-29 19:11 | 2026-12-29 19:11 | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-30 08:24 | 2026-12-30 08:24 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | mensual |
@@ -88,17 +88,15 @@
 
 ## Detalle de la última ejecución
 
-### placsp: ok (6123 s)
+### placsp: ok (6531 s)
 
 ```
-202612: 801 entradas del ámbito (579 s); total 605
-202611: 1050 entradas del ámbito (1532 s); total 995
-202610: 1140 entradas del ámbito (2399 s); total 1350
-202609: 1700 entradas del ámbito (4040 s); total 1676
-202608: 707 entradas del ámbito (4800 s); total 1854
-202607: 1296 entradas del ámbito (5448 s); total 2275
-202606: 1304 entradas del ámbito (6122 s); total 2619
-tiempo agotado: quedan 13 periodos para la próxima vez
+643:202612: 25650 entradas (2403 s); total 21474
+1044:202612: 7097 entradas (2565 s); total 27750
+643:202611: 29608 entradas (4797 s); total 46842
+1044:202611: 10661 entradas (4927 s); total 53949
+643:202610: 29200 entradas (6530 s); total 71966
+tiempo agotado: quedan 35 periodos para la próxima vez
 
 Novetat: nou
 ```
