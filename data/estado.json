@@ -306,13 +306,13 @@
   "resum": "EDPR 2026-11: ya estaba\nTRPR 2026-11: ya estaba"
  },
  "placsp": {
-  "estat": "ok",
-  "intent": "2026-12-30T11:00:51Z",
+  "estat": "avís",
+  "intent": "2027-01-01T07:41:11Z",
   "ok": "2026-12-30T11:00:51Z",
-  "falla": 0,
-  "falla_des": null,
-  "durada": 6726,
-  "resum": "643:202612: 25650 entradas (1637 s); total 71966\n1044:202612: 7097 entradas (1714 s); total 71966\n1044:202610: 12070 entradas (1864 s); total 80096\n643:202609: 49796 entradas (4755 s); total 99914\n1044:202609: 16183 entradas (5062 s); total 106805\n643:202608: 25535 entradas (6725 s); total 118850\ntiempo agotado: quedan 31 periodos para la próxima vez\n\nNovetat: nou"
+  "falla": 1,
+  "falla_des": "2027-01-01T07:41:11Z",
+  "durada": 14197,
+  "resum": "\n643:202406: 24490 entradas (10455 s); total 604730\n1044:202406: 7974 entradas (10492 s); total 608595\n643:202405: 23559 entradas (10660 s); total 619938\n1044:202405: 9731 entradas (10691 s); total 624949\n643:202404: 22591 entradas (10889 s); total 636269\n1044:202404: 7213 entradas (10916 s); total 639559\n643:202403: 19717 entradas (11050 s); total 649712\n1044:202403: 7870 entradas (11085 s); total 653269\n643:202402: 22153 entradas (11263 s); total 664547\n1044:202402: 7173 entradas (11293 s); total 668084\n643:202401: 20157 entradas (11515 s); total 678777\n1044:202401: 7292 entradas (11543 s); total 682288\n643:202312: 24191 entradas (11750 s); total 694441\n1044:202312: 8922 entradas (11778 s); total 698326\n643:202311: 26497 entradas (12018 s); total 711007\n1044:202311: 10340 entradas (12052 s); total 715838\n643:202310: 24043 entradas (12436 s); total 727372\n1044:202310: 10053 entradas (12468 s); total 731371\n643:202309: 21515 entradas (12777 s); total 741537\n1044:202309: 7255 entradas (12814 s); total 744835\n643:202308: 19224 entradas (13078 s); total 753642\n1044:202308: 6181 entradas (13113 s); total 756154\n643:202307: 22482 entradas (13429 s); total 766378\n1044:202307: 8120 entradas (13460 s); total 769978\n643:202306: 24358 entradas (13741 s); total 781330\n1044:202306: 8986 entradas (13786 s); total 785539\n643:202305: 24472 entradas (14161 s); total 797014\n1044:202305: 8470 entradas (14196 s); total 800823\ntiempo agotado: quedan 128 periodos para la próxima vez\n\nNovetat: nou"
  },
  "provincia": {
   "estat": "ok",
