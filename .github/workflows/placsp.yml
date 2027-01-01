@@ -56,6 +56,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/processed/placsp data/estado.md data/estado.json $(ls data/novetats.json 2>/dev/null)
+          git add data/processed/placsp data/estado.md data/estado.json $(ls data/novetats.json data/empremtes.json 2>/dev/null)
           git commit -m "Licitaciones: más meses" || { echo "Sin cambios"; exit 0; }
-          for i in 1 2 3; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && break; sleep 20; done
+          # Lo que quede sin añadir no debe impedir el rebase (el 31-dic se perdió así una vuelta entera)
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && exit 0; sleep 20; done
+          echo "No se pudieron subir los datos"; exit 1
