@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2027-01-01 15:47 UTC
+Última ejecución: 2027-01-01 23:41 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | — | — | — | mensual/trimestral/semestral |
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | avís | 2026-12-30 11:00 | 2027-01-01 11:47 | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | avís | 2026-12-30 11:00 | 2027-01-01 20:37 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | — | — | — | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-22 16:47 | 2026-12-22 16:47 | mensual |
@@ -88,97 +88,137 @@
 
 ## Detalle de la última ejecución
 
-### placsp: avís (14357 s)
+### placsp: avís (11010 s)
 
 ```
 ERROR 643:202701: BadZipFile: File is not a zip file
 ERROR 1044:202701: BadZipFile: File is not a zip file
-643:202612: 27159 entradas (249 s); total 119657
-1044:202612: 7604 entradas (265 s); total 119969
-1044:202608: 8127 entradas (284 s); total 123942
-643:202607: 28674 entradas (547 s); total 140498
-1044:202607: 11553 entradas (573 s); total 147227
-643:202606: 32372 entradas (944 s); total 165485
-1044:202606: 10701 entradas (994 s); total 171446
-643:202605: 28860 entradas (1503 s); total 187373
-1044:202605: 9416 entradas (1544 s); total 192262
-643:202604: 26069 entradas (1927 s); total 207154
-1044:202604: 9006 entradas (1975 s); total 211952
-643:202603: 27118 entradas (2265 s); total 226545
-1044:202603: 11294 entradas (2295 s); total 233527
-643:202602: 24364 entradas (2556 s); total 247163
-1044:202602: 8890 entradas (2608 s); total 252474
-643:202601: 23239 entradas (2931 s); total 265512
-1044:202601: 9116 entradas (2962 s); total 271040
-643:202512: 30651 entradas (3437 s); total 288376
-1044:202512: 8934 entradas (3488 s); total 292950
-643:202511: 35479 entradas (4080 s); total 312377
-1044:202511: 10533 entradas (4143 s); total 317867
-643:202510: 27323 entradas (4662 s); total 331908
-1044:202510: 9229 entradas (4713 s); total 336629
-643:202509: 28378 entradas (5146 s); total 351125
-1044:202509: 9039 entradas (5182 s); total 356241
-643:202508: 22403 entradas (5475 s); total 367157
-1044:202508: 11647 entradas (5506 s); total 372894
-643:202507: 30882 entradas (5844 s); total 388123
-1044:202507: 11159 entradas (5883 s); total 391368
-643:202506: 29182 entradas (6350 s); total 405799
-1044:202506: 9060 entradas (6398 s); total 409304
-643:202505: 27193 entradas (6849 s); total 422586
-1044:202505: 10215 entradas (6888 s); total 428203
-643:202504: 23506 entradas (7218 s); total 439773
-1044:202504: 6636 entradas (7245 s); total 443162
-643:202503: 24744 entradas (7575 s); total 455656
-1044:202503: 8629 entradas (7605 s); total 459852
-643:202502: 21361 entradas (7910 s); total 470933
-1044:202502: 8488 entradas (7964 s); total 475069
-643:202501: 22084 entradas (8363 s); total 486729
-1044:202501: 8237 entradas (8393 s); total 491037
-643:202412: 27708 entradas (8637 s); total 504868
-1044:202412: 9365 entradas (8669 s); total 509422
-643:202411: 26689 entradas (8956 s); total 522871
-1044:202411: 9898 entradas (8995 s); total 527752
-643:202410: 29555 entradas (9285 s); total 542219
-1044:202410: 10159 entradas (9326 s); total 547043
-643:202409: 25203 entradas (9616 s); total 559396
-1044:202409: 7326 entradas (9649 s); total 562764
-643:202408: 20542 entradas (9876 s); total 572538
-1044:202408: 7032 entradas (9907 s); total 576072
-643:202407: 26772 entradas (10216 s); total 588787
-1044:202407: 9451 entradas (10250 s); total 592833
-643:202406: 24490 entradas (10493 s); total 604730
-1044:202406: 7974 entradas (10525 s); total 608595
-643:202405: 23559 entradas (10795 s); total 619938
-1044:202405: 9731 entradas (10829 s); total 624949
-643:202404: 22591 entradas (11037 s); total 636269
-1044:202404: 7213 entradas (11068 s); total 639559
-643:202403: 19717 entradas (11255 s); total 649712
-1044:202403: 7870 entradas (11298 s); total 653269
-643:202402: 22153 entradas (11492 s); total 664547
-1044:202402: 7173 entradas (11525 s); total 668084
-643:202401: 20157 entradas (11805 s); total 678777
-1044:202401: 7292 entradas (11834 s); total 682288
-643:202312: 24191 entradas (12052 s); total 694441
-1044:202312: 8922 entradas (12081 s); total 698326
-643:202311: 26497 entradas (12323 s); total 711007
-1044:202311: 10340 entradas (12356 s); total 715838
-643:202310: 24043 entradas (12581 s); total 727372
-1044:202310: 10053 entradas (12615 s); total 731371
-643:202309: 21515 entradas (12828 s); total 741537
-1044:202309: 7255 entradas (12859 s); total 744835
-643:202308: 19224 entradas (13024 s); total 753642
-1044:202308: 6181 entradas (13049 s); total 756154
-643:202307: 22482 entradas (13268 s); total 766378
-1044:202307: 8120 entradas (13298 s); total 769978
-643:202306: 24358 entradas (13555 s); total 781330
-1044:202306: 8986 entradas (13588 s); total 785539
-643:202305: 24472 entradas (13821 s); total 797014
-1044:202305: 8470 entradas (13852 s); total 800823
-643:202304: 19430 entradas (14070 s); total 810051
-1044:202304: 6720 entradas (14099 s); total 813205
-643:202303: 24763 entradas (14321 s); total 824957
-1044:202303: 12273 entradas (14355 s); total 832390
-tiempo agotado: quedan 124 periodos para la próxima vez
+643:202612: 27159 entradas (463 s); total 832390
+1044:202612: 7604 entradas (510 s); total 832390
+643:202302: 21062 entradas (834 s); total 842853
+1044:202302: 14679 entradas (871 s); total 854492
+643:202301: 19855 entradas (1109 s); total 864407
+1044:202301: 7053 entradas (1137 s); total 868332
+643:202212: 25281 entradas (1351 s); total 880326
+1044:202212: 9530 entradas (1399 s); total 885055
+643:202211: 26315 entradas (1665 s); total 897383
+1044:202211: 9079 entradas (1703 s); total 901604
+643:202210: 22960 entradas (1891 s); total 912994
+1044:202210: 8267 entradas (1918 s); total 917285
+643:202209: 21176 entradas (2086 s); total 927441
+1044:202209: 8020 entradas (2125 s); total 931346
+643:202208: 16920 entradas (2259 s); total 939729
+1044:202208: 5987 entradas (2296 s); total 942624
+643:202207: 20926 entradas (2482 s); total 953104
+1044:202207: 7924 entradas (2523 s); total 957073
+643:202206: 19978 entradas (2707 s); total 966673
+1044:202206: 8369 entradas (2740 s); total 970600
+643:202205: 20030 entradas (2871 s); total 980651
+1044:202205: 7495 entradas (2907 s); total 984277
+643:202204: 14570 entradas (2994 s); total 991504
+1044:202204: 6652 entradas (3027 s); total 994934
+643:202203: 18876 entradas (3143 s); total 1003856
+1044:202203: 7576 entradas (3189 s); total 1007553
+643:202202: 16138 entradas (3291 s); total 1015144
+1044:202202: 7163 entradas (3323 s); total 1018799
+643:202201: 15129 entradas (3437 s); total 1026660
+1044:202201: 6620 entradas (3475 s); total 1030039
+643:202112: 21615 entradas (3646 s); total 1040656
+1044:202112: 8524 entradas (3685 s); total 1044788
+643:202111: 21138 entradas (3901 s); total 1054797
+1044:202111: 8278 entradas (3942 s); total 1058455
+643:202110: 18650 entradas (4117 s); total 1067316
+1044:202110: 6818 entradas (4163 s); total 1070519
+643:202109: 17973 entradas (4335 s); total 1078681
+1044:202109: 6992 entradas (4375 s); total 1081878
+643:202108: 15100 entradas (4519 s); total 1089116
+1044:202108: 4942 entradas (4552 s); total 1091233
+643:202107: 17265 entradas (4716 s); total 1099491
+1044:202107: 7232 entradas (4748 s); total 1102880
+643:202106: 18938 entradas (4897 s); total 1112128
+1044:202106: 7250 entradas (4931 s); total 1115634
+643:202105: 16746 entradas (5130 s); total 1123772
+1044:202105: 7866 entradas (5173 s); total 1127945
+643:202104: 16024 entradas (5330 s); total 1135825
+1044:202104: 8469 entradas (5382 s); total 1140056
+643:202103: 17035 entradas (5545 s); total 1148185
+1044:202103: 7885 entradas (5583 s); total 1152260
+643:202102: 13044 entradas (5700 s); total 1158902
+1044:202102: 6582 entradas (5740 s); total 1162406
+643:202101: 12244 entradas (5865 s); total 1168774
+1044:202101: 6573 entradas (5905 s); total 1172298
+643:202012: 17729 entradas (6041 s); total 1180817
+1044:202012: 7823 entradas (6074 s); total 1184437
+643:202011: 17999 entradas (6226 s); total 1193037
+1044:202011: 6851 entradas (6262 s); total 1196133
+643:202010: 16342 entradas (6361 s); total 1203609
+1044:202010: 6942 entradas (6405 s); total 1207003
+643:202009: 14002 entradas (6545 s); total 1213937
+1044:202009: 6091 entradas (6585 s); total 1216752
+643:202008: 10674 entradas (6689 s); total 1222373
+1044:202008: 4751 entradas (6722 s); total 1224433
+643:202007: 15265 entradas (6859 s); total 1232802
+1044:202007: 6979 entradas (6896 s); total 1236125
+643:202006: 15562 entradas (6996 s); total 1244437
+1044:202006: 8042 entradas (7038 s); total 1249111
+643:202005: 14763 entradas (7141 s); total 1255071
+1044:202005: 4716 entradas (7176 s); total 1256720
+643:202004: 7122 entradas (7228 s); total 1259987
+1044:202004: 2953 entradas (7256 s); total 1261238
+643:202003: 12268 entradas (7339 s); total 1266230
+1044:202003: 4550 entradas (7371 s); total 1268486
+643:202002: 16589 entradas (7484 s); total 1275651
+1044:202002: 6427 entradas (7523 s); total 1279284
+643:202001: 16273 entradas (7639 s); total 1285836
+1044:202001: 5886 entradas (7676 s); total 1288852
+643:201912: 18553 entradas (7795 s); total 1295446
+1044:201912: 6135 entradas (7840 s); total 1298257
+643:201911: 20288 entradas (7931 s); total 1305194
+1044:201911: 6640 entradas (7969 s); total 1308228
+643:201910: 22190 entradas (8077 s); total 1315443
+1044:201910: 7130 entradas (8118 s); total 1318639
+643:201909: 18006 entradas (8192 s); total 1324922
+1044:201909: 5994 entradas (8231 s); total 1327969
+643:201908: 15048 entradas (8334 s); total 1332779
+1044:201908: 8633 entradas (8374 s); total 1337365
+643:201907: 20871 entradas (8494 s); total 1344090
+1044:201907: 6967 entradas (8542 s); total 1347202
+643:201906: 19109 entradas (8705 s); total 1353492
+1044:201906: 6269 entradas (8745 s); total 1356471
+643:201905: 21683 entradas (8887 s); total 1363187
+1044:201905: 9575 entradas (8930 s); total 1368995
+643:201904: 17918 entradas (9061 s); total 1374412
+1044:201904: 7987 entradas (9106 s); total 1377658
+643:201903: 18800 entradas (9240 s); total 1383391
+1044:201903: 5756 entradas (9277 s); total 1386102
+643:201902: 16841 entradas (9387 s); total 1391782
+1044:201902: 6491 entradas (9426 s); total 1395034
+643:201901: 17491 entradas (9546 s); total 1401289
+1044:201901: 6215 entradas (9590 s); total 1404474
+643:201812: 17211 entradas (9688 s); total 1409951
+1044:201812: 5996 entradas (9726 s); total 1412727
+643:201811: 20250 entradas (9847 s); total 1418507
+1044:201811: 6423 entradas (9885 s); total 1421253
+643:201810: 19212 entradas (9993 s); total 1426558
+1044:201810: 6065 entradas (10035 s); total 1429254
+643:201809: 13609 entradas (10114 s); total 1433226
+1044:201809: 4751 entradas (10154 s); total 1435394
+643:201808: 12748 entradas (10233 s); total 1438676
+1044:201808: 4061 entradas (10271 s); total 1440422
+643:201807: 13519 entradas (10348 s); total 1444232
+1044:201807: 5060 entradas (10386 s); total 1446214
+643:201806: 12182 entradas (10476 s); total 1449853
+1044:201806: 5452 entradas (10516 s); total 1451999
+643:201805: 10284 entradas (10583 s); total 1455222
+1044:201805: 5577 entradas (10619 s); total 1457375
+643:201804: 7170 entradas (10670 s); total 1460030
+1044:201804: 4258 entradas (10711 s); total 1461653
+643:201803: 10459 entradas (10780 s); total 1464083
+1044:201803: 5584 entradas (10825 s); total 1466070
+643:201802: 8167 entradas (10876 s); total 1468615
+1044:201802: 4055 entradas (10913 s); total 1470596
+643:201801: 8203 entradas (10971 s); total 1473798
+1044:201801: 3526 entradas (11006 s); total 1476065
 
-Novetat: nou
+Novetat: revisio
 ```

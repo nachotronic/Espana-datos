@@ -7036,133 +7036,101 @@
 "h": "3b850711703cc190d35c41ef6bcf9b8c",
 "p": "2026-11"
 },
-"placsp/es_0001.csv.gz": {
-"files": 3,
-"h": "cd8b58688667773999a0e0286d83cbce"
-},
-"placsp/es_0026.csv.gz": {
-"files": 2,
-"h": "4249dd7df085738f74d3ccd34621e83b"
-},
-"placsp/es_0036.csv.gz": {
-"files": 1,
-"h": "6eb44c4685dfb28c68e596c5a1dd2b43"
-},
-"placsp/es_0204.csv.gz": {
-"files": 1,
-"h": "4b4098ccaaaaa28b541616fec571cb1e"
-},
-"placsp/es_0206.csv.gz": {
-"files": 1,
-"h": "6ce9ab05706533219be63cae57b9905d"
-},
-"placsp/es_0226.csv.gz": {
-"files": 1,
-"h": "668997ddbec1e91bf92bcb772e7487a5"
-},
-"placsp/es_1926.csv.gz": {
-"files": 1,
-"h": "febb939e933b2ad0a99d6ffaed2d1929"
-},
-"placsp/es_1969.csv.gz": {
-"files": 1,
-"h": "c830c68455f70f758a8eab4ee5093b40"
-},
 "placsp/es_2000.csv.gz": {
-"files": 1,
-"h": "3e7dc2ac1c419cb4ecc781fd454930cd"
+"files": 3,
+"h": "392b8d6647bc2b275911dac70e732986"
 },
 "placsp/es_2001.csv.gz": {
-"files": 1,
-"h": "d5e6ec81340d2b0e61671ce7698ac30c"
+"files": 2,
+"h": "6e620c1edcf3d7f9c7df6f82e8bfe593"
 },
 "placsp/es_2002.csv.gz": {
-"files": 1,
-"h": "f29b99a51de8ba1f1ccf4acffcbb3879"
+"files": 2,
+"h": "95cf21fd0e6d6e2ae628e72c52f29f12"
 },
 "placsp/es_2003.csv.gz": {
 "files": 2,
 "h": "6b6fa161c8b2b928244bdf1a23c807dd"
 },
 "placsp/es_2004.csv.gz": {
-"files": 2,
-"h": "a485898b617667af273d2f399e6a73b0"
+"files": 4,
+"h": "d02d363386f3642473049fd6446a11ef"
 },
 "placsp/es_2005.csv.gz": {
-"files": 5,
-"h": "3887c83fd26d959c1c5ede27a581317e"
+"files": 6,
+"h": "75c8df16f33111ed7a1f8a6a5aa58a81"
 },
 "placsp/es_2006.csv.gz": {
 "files": 5,
 "h": "7adfbc23104c38595eaa3ad1316fb23c"
 },
 "placsp/es_2007.csv.gz": {
-"files": 5,
-"h": "97a873df5f0a1d15f507905d6b539c3e"
+"files": 6,
+"h": "b6893b14377564dcf8db0a4030984bfd"
 },
 "placsp/es_2008.csv.gz": {
 "files": 3,
 "h": "feae927ba342329c85c183a87011976b"
 },
 "placsp/es_2009.csv.gz": {
-"files": 6,
-"h": "d975bb3a7aeb09d3d123e3251b5bc309"
+"files": 7,
+"h": "4f393c66f0b1e10b25c0ce281a5754ac"
 },
 "placsp/es_2010.csv.gz": {
 "files": 108,
 "h": "7923516495f1411e85253b11c9258ad5"
 },
 "placsp/es_2011.csv.gz": {
-"files": 11,
-"h": "65e1c99015c2b05ebf4d51ac15fcf37c"
+"files": 13,
+"h": "e33ad4a9663e18bfad64e7c3b78b64c6"
 },
 "placsp/es_2012.csv.gz": {
-"files": 18,
-"h": "d31a8a76aec9b0f85e1a715ce0ec8402"
+"files": 39,
+"h": "e9bcd5d42e200d69447bbcaadf30e905"
 },
 "placsp/es_2013.csv.gz": {
-"files": 11,
-"h": "202fc71dc8a32bf4d71a508330f5c2d1"
+"files": 84,
+"h": "4b336ff28322d302b4026b84794d07a3"
 },
 "placsp/es_2014.csv.gz": {
-"files": 19,
-"h": "51bf2e4b2cf75089851c7f4fba4d2110"
+"files": 169,
+"h": "380b51120c990717e35f6eb5819713b9"
 },
 "placsp/es_2015.csv.gz": {
-"files": 22,
-"h": "670187b175e9a7d677a8878907e979a9"
+"files": 355,
+"h": "91914464f002e8c8861949ed945f7763"
 },
 "placsp/es_2016.csv.gz": {
-"files": 44,
-"h": "07c0efb3fe8f2df0b7f247fb85d1d991"
+"files": 946,
+"h": "1ae92902e1156bc8066216e54c419c97"
 },
 "placsp/es_2017.csv.gz": {
-"files": 166,
-"h": "77528aa84599599bc69b65614b7949c5"
+"files": 6156,
+"h": "03e025121eec7180a0675bc502e69ee2"
 },
 "placsp/es_2018.csv.gz": {
-"files": 646,
-"h": "be7e80b09f2788409e0d19dcead721b6"
+"files": 48258,
+"h": "68838ced13c82bf47e3ac2815af255f0"
 },
 "placsp/es_2019.csv.gz": {
-"files": 2198,
-"h": "a1e53b9e3415b2577ccfc1e4c0cb386a"
+"files": 73132,
+"h": "feea1276e6e81388ef20b2c80de0b81c"
 },
 "placsp/es_2020.csv.gz": {
-"files": 5205,
-"h": "4111cfebb20357f1165b65298d809bb3"
+"files": 83226,
+"h": "3c22c7314a4602c7fad94a438a3cde3c"
 },
 "placsp/es_2021.csv.gz": {
-"files": 10826,
-"h": "687280070654ae176c6afc86d067602d"
+"files": 100209,
+"h": "6a8c1618052507c4a84d7347f344a310"
 },
 "placsp/es_2022.csv.gz": {
-"files": 21013,
-"h": "b895adbe433a971b5fc74f9477506ce4"
+"files": 115861,
+"h": "407b69a01f25e156e27b98220059736b"
 },
 "placsp/es_2023.csv.gz": {
-"files": 123179,
-"h": "64e5ba7f48959ba7e2cc355dfaa45e18"
+"files": 130662,
+"h": "d5d5637d2d1ae317233e4d6ccfa3da1f"
 },
 "placsp/es_2024.csv.gz": {
 "files": 176252,
@@ -7185,8 +7153,8 @@
 "h": "c88ec589e6de405be6f23fecbcef54ac"
 },
 "placsp/es_x.csv.gz": {
-"files": 121444,
-"h": "bb3fca368d3816be31c69203d3d8b57c"
+"files": 371336,
+"h": "2c93c3146d4fe5cf6a0140c8856a50ab"
 },
 "provincia/ine_series.json": {
 "h": "703517099a887bb5bf3be2f700fff557"
