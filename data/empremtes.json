@@ -7121,48 +7121,48 @@
 "h": "d31a8a76aec9b0f85e1a715ce0ec8402"
 },
 "placsp/es_2013.csv.gz": {
-"files": 10,
-"h": "5cf2d6e6e593fdd53bea2e839a6f3e89"
+"files": 11,
+"h": "202fc71dc8a32bf4d71a508330f5c2d1"
 },
 "placsp/es_2014.csv.gz": {
-"files": 18,
-"h": "72950e1b174db461b43245ba7b6bcfb7"
+"files": 19,
+"h": "51bf2e4b2cf75089851c7f4fba4d2110"
 },
 "placsp/es_2015.csv.gz": {
-"files": 21,
-"h": "921db8e58227b99f1c655f6d0e46dd06"
+"files": 22,
+"h": "670187b175e9a7d677a8878907e979a9"
 },
 "placsp/es_2016.csv.gz": {
-"files": 43,
-"h": "4ac8cd944df50fada85a595fb9959805"
+"files": 44,
+"h": "07c0efb3fe8f2df0b7f247fb85d1d991"
 },
 "placsp/es_2017.csv.gz": {
-"files": 149,
-"h": "d0de7274ab5e851e88282903f34b1197"
+"files": 166,
+"h": "77528aa84599599bc69b65614b7949c5"
 },
 "placsp/es_2018.csv.gz": {
-"files": 606,
-"h": "954275dc8eb72f772e4324812c99dde4"
+"files": 646,
+"h": "be7e80b09f2788409e0d19dcead721b6"
 },
 "placsp/es_2019.csv.gz": {
-"files": 2013,
-"h": "c9033d13fed7cd656f2f5261223e2155"
+"files": 2198,
+"h": "a1e53b9e3415b2577ccfc1e4c0cb386a"
 },
 "placsp/es_2020.csv.gz": {
-"files": 4851,
-"h": "43c799537b9c01a2e02f00ffb554b967"
+"files": 5205,
+"h": "4111cfebb20357f1165b65298d809bb3"
 },
 "placsp/es_2021.csv.gz": {
-"files": 10000,
-"h": "898e506fc469367044e0ebb6a874033b"
+"files": 10826,
+"h": "687280070654ae176c6afc86d067602d"
 },
 "placsp/es_2022.csv.gz": {
-"files": 18542,
-"h": "2268a2825632f024537ab0d894152bef"
+"files": 21013,
+"h": "b895adbe433a971b5fc74f9477506ce4"
 },
 "placsp/es_2023.csv.gz": {
-"files": 108126,
-"h": "ae9a4cdced64be59777b570adbe836eb"
+"files": 123179,
+"h": "64e5ba7f48959ba7e2cc355dfaa45e18"
 },
 "placsp/es_2024.csv.gz": {
 "files": 176252,
@@ -7185,8 +7185,8 @@
 "h": "c88ec589e6de405be6f23fecbcef54ac"
 },
 "placsp/es_x.csv.gz": {
-"files": 108741,
-"h": "7c7c0f87822244ec9c6385151a9120c5"
+"files": 121444,
+"h": "bb3fca368d3816be31c69203d3d8b57c"
 },
 "provincia/ine_series.json": {
 "h": "703517099a887bb5bf3be2f700fff557"
