@@ -306,13 +306,13 @@
   "resum": "EDPR 2026-11: ya estaba\nTRPR 2026-11: ya estaba"
  },
  "placsp": {
-  "estat": "avís",
-  "intent": "2027-01-01T20:37:59Z",
-  "ok": "2026-12-30T11:00:51Z",
-  "falla": 2,
-  "falla_des": "2027-01-01T11:47:49Z",
-  "durada": 11010,
-  "resum": " 5756 entradas (9277 s); total 1386102\n643:201902: 16841 entradas (9387 s); total 1391782\n1044:201902: 6491 entradas (9426 s); total 1395034\n643:201901: 17491 entradas (9546 s); total 1401289\n1044:201901: 6215 entradas (9590 s); total 1404474\n643:201812: 17211 entradas (9688 s); total 1409951\n1044:201812: 5996 entradas (9726 s); total 1412727\n643:201811: 20250 entradas (9847 s); total 1418507\n1044:201811: 6423 entradas (9885 s); total 1421253\n643:201810: 19212 entradas (9993 s); total 1426558\n1044:201810: 6065 entradas (10035 s); total 1429254\n643:201809: 13609 entradas (10114 s); total 1433226\n1044:201809: 4751 entradas (10154 s); total 1435394\n643:201808: 12748 entradas (10233 s); total 1438676\n1044:201808: 4061 entradas (10271 s); total 1440422\n643:201807: 13519 entradas (10348 s); total 1444232\n1044:201807: 5060 entradas (10386 s); total 1446214\n643:201806: 12182 entradas (10476 s); total 1449853\n1044:201806: 5452 entradas (10516 s); total 1451999\n643:201805: 10284 entradas (10583 s); total 1455222\n1044:201805: 5577 entradas (10619 s); total 1457375\n643:201804: 7170 entradas (10670 s); total 1460030\n1044:201804: 4258 entradas (10711 s); total 1461653\n643:201803: 10459 entradas (10780 s); total 1464083\n1044:201803: 5584 entradas (10825 s); total 1466070\n643:201802: 8167 entradas (10876 s); total 1468615\n1044:201802: 4055 entradas (10913 s); total 1470596\n643:201801: 8203 entradas (10971 s); total 1473798\n1044:201801: 3526 entradas (11006 s); total 1476065\n\nNovetat: revisio"
+  "estat": "ok",
+  "intent": "2027-01-02T07:16:06Z",
+  "ok": "2027-01-02T07:16:06Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 599,
+  "resum": "643:202701: 19 entradas (27 s); total 1476067\n1044:202701: 252 entradas (53 s); total 1476067\n643:202612: 27159 entradas (544 s); total 1476067\n1044:202612: 7604 entradas (593 s); total 1476067\n\nNovetat: revisio"
  },
  "provincia": {
   "estat": "ok",
